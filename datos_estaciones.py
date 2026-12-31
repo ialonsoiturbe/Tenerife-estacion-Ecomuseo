@@ -7,8 +7,16 @@ from pathlib import Path
 carpeta = Path(__file__).resolve().parent / "data"
 
 #DataFrame de cada estación
-for archivo in carpeta.glob("*.csv"):
+estaciones = {}
 
-    globals()[f"df_{archivo.stem}"] = pd.read_csv(archivo)
+for archivo in sorted(carpeta.glob("*.csv")):
 
-    print(f"Estación cargada: {archivo.stem}")
+    df = pd.read_csv(
+        archivo,
+        parse_dates=["fecha_observacion"]
+    )
+
+    estaciones[archivo.stem] = df
+    globals()[f"df_{archivo.stem}"] = df
+
+lista_estaciones = list(estaciones.values())
