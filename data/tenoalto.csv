@@ -1,0 +1,2817 @@
+estacion_id,estacion_nombre,sensor_id,sensor_alias,sensor_nombre,fecha_observacion,metrica,valor
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-17,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-17,media,6.045833
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-17,minimo,5.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-17,maximo,8.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-18,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-18,media,6.276389
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-18,minimo,5.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-18,maximo,8.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-19,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-19,media,7.2256947
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-19,minimo,5.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-19,maximo,10.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-20,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-20,media,8.989583
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-20,minimo,7.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-20,maximo,11.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-21,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-21,media,8.863889
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-21,minimo,7.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-21,maximo,10.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-22,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-22,media,7.329167
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-22,minimo,5.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-22,maximo,9.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-23,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-23,media,7.4493055
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-23,minimo,5.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-23,maximo,10.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-24,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-24,media,8.96875
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-24,minimo,7.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-24,maximo,10.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-25,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-25,media,9.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-25,minimo,8.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-25,maximo,11.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-26,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-26,media,8.197917
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-26,minimo,5.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-26,maximo,11.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-27,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-27,media,4.710417
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-27,minimo,1.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-27,maximo,8.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-28,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-28,media,2.382639
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-28,minimo,0.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-28,maximo,3.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-29,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-29,media,4.7131944
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-29,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-29,maximo,7.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-30,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-30,media,6.5104165
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-30,minimo,4.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-30,maximo,8.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-31,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-31,media,3.2465277
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-31,minimo,0.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-07-31,maximo,8.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-01,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-01,media,3.98125
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-01,minimo,0.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-01,maximo,8.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-02,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-02,media,7.4263887
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-02,minimo,5.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-02,maximo,9.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-03,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-03,media,7.745139
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-03,minimo,5.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-03,maximo,10.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-04,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-04,media,10.436111
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-04,minimo,8.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-04,maximo,13.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-05,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-05,media,11.034028
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-05,minimo,8.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-05,maximo,13.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-06,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-06,media,9.136806
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-06,minimo,7.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-06,maximo,11.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-07,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-07,media,7.7076387
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-07,minimo,5.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-07,maximo,10.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-08,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-08,media,7.4479165
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-08,minimo,5.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-08,maximo,9.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-09,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-09,media,7.013889
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-09,minimo,5.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-09,maximo,10.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-10,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-10,media,7.148611
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-10,minimo,5.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-10,maximo,9.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-11,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-11,media,6.6069446
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-11,minimo,5.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-11,maximo,8.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-12,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-12,media,6.2708335
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-12,minimo,4.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-12,maximo,7.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-13,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-13,media,5.7527776
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-13,minimo,4.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-13,maximo,8.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-14,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-14,media,5.7305555
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-14,minimo,4.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-14,maximo,8.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-15,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-15,media,7.7708335
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-15,minimo,5.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-15,maximo,9.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-16,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-16,media,6.076389
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-16,minimo,3.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-16,maximo,8.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-17,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-17,media,5.2180557
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-17,minimo,2.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-17,maximo,7.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-18,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-18,media,4.204167
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-18,minimo,2.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-18,maximo,6.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-19,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-19,media,4.84375
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-19,minimo,3.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-19,maximo,6.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-20,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-20,media,6.682639
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-20,minimo,3.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-20,maximo,9.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-21,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-21,media,7.960417
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-21,minimo,5.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-21,maximo,9.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-22,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-22,media,3.9965277
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-22,minimo,1.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-22,maximo,7.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-23,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-23,media,3.3083334
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-23,minimo,0.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-23,maximo,6.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-24,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-24,media,4.5965276
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-24,minimo,3.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-24,maximo,5.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-25,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-25,media,4.353472
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-25,minimo,2.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-25,maximo,6.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-26,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-26,media,4.679167
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-26,minimo,2.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-26,maximo,6.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-27,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-27,media,6.953472
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-27,minimo,4.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-27,maximo,10.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-28,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-28,media,8.315278
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-28,minimo,6.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-28,maximo,10.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-29,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-29,media,7.2395835
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-29,minimo,5.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-29,maximo,11.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-30,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-30,media,5.7381945
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-30,minimo,3.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-30,maximo,7.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-31,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-31,media,5.570833
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-31,minimo,3.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-08-31,maximo,7.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-01,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-01,media,8.318055
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-01,minimo,5.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-01,maximo,9.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-02,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-02,media,7.289583
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-02,minimo,3.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-02,maximo,10.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-03,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-03,media,2.0708334
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-03,minimo,0.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-03,maximo,6.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-04,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-04,media,2.8111112
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-04,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-04,maximo,5.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-05,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-05,media,4.242361
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-05,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-05,maximo,7.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-06,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-06,media,2.2125
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-06,minimo,0.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-06,maximo,3.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-07,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-07,media,1.6618055
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-07,minimo,0.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-07,maximo,2.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-08,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-08,media,1.4993056
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-08,minimo,0.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-08,maximo,3.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-09,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-09,media,3.5993056
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-09,minimo,1.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-09,maximo,7.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-10,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-10,media,6.86875
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-10,minimo,3.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-10,maximo,9.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-11,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-11,media,7.9875
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-11,minimo,5.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-11,maximo,10.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-12,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-12,media,7.2944446
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-12,minimo,4.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-12,maximo,9.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-13,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-13,media,4.20625
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-13,minimo,1.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-13,maximo,7.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-14,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-14,media,2.1472223
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-14,minimo,0.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-14,maximo,5.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-15,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-15,media,2.9708333
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-15,minimo,0.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-15,maximo,6.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-16,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-16,media,4.726389
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-16,minimo,2.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-16,maximo,7.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-17,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-17,media,7.8951387
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-17,minimo,4.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-17,maximo,9.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-18,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-18,media,6.932639
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-18,minimo,4.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-18,maximo,10.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-19,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-19,media,4.2458334
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-19,minimo,1.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-19,maximo,7.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-20,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-20,media,2.6131945
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-20,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-20,maximo,4.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-21,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-21,media,1.5888889
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-21,minimo,0.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-21,maximo,3.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-22,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-22,media,1.3763889
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-22,minimo,0.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-22,maximo,2.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-23,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-23,media,1.7361112
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-23,minimo,0.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-23,maximo,3.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-24,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-24,media,2.4493055
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-24,minimo,0.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-24,maximo,7.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-25,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-25,media,5.4243054
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-25,minimo,0.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-25,maximo,8.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-26,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-26,media,3.95625
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-26,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-26,maximo,9.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-27,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-27,media,1.6152778
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-27,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-27,maximo,4.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-28,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-28,media,1.6888889
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-28,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-28,maximo,3.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-29,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-29,media,1.5722222
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-29,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-29,maximo,3.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-30,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-30,media,3.3402777
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-30,minimo,1.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-09-30,maximo,5.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-01,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-01,media,5.6979165
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-01,minimo,3.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-01,maximo,8.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-02,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-02,media,6.179861
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-02,minimo,4.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-02,maximo,8.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-03,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-03,media,5.2916665
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-03,minimo,3.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-03,maximo,6.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-04,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-04,media,3.9513888
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-04,minimo,0.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-04,maximo,5.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-05,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-05,media,2.9034722
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-05,minimo,0.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-05,maximo,5.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-06,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-06,media,3.3979166
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-06,minimo,0.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-06,maximo,5.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-07,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-07,media,5.1986113
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-07,minimo,3.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-07,maximo,7.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-08,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-08,media,5.467361
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-08,minimo,3.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-08,maximo,7.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-09,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-09,media,3.7006946
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-09,minimo,0.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-09,maximo,7.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-10,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-10,media,2.14375
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-10,minimo,0.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-10,maximo,3.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-11,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-11,media,2.0902777
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-11,minimo,0.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-11,maximo,3.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-12,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-12,media,2.20625
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-12,minimo,0.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-12,maximo,3.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-13,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-13,media,4.46875
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-13,minimo,1.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-13,maximo,8.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-14,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-14,media,3.51875
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-14,minimo,1.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-14,maximo,5.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-15,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-15,media,1.2944444
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-15,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-15,maximo,2.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-16,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-16,media,2.382639
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-16,minimo,1.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-16,maximo,3.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-17,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-17,media,4.6229167
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-17,minimo,1.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-17,maximo,7.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-18,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-18,media,5.9069443
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-18,minimo,3.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-18,maximo,8.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-19,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-19,media,2.3145833
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-19,minimo,0.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-19,maximo,4.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-20,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-20,media,1.5645833
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-20,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-20,maximo,4.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-21,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-21,media,1.6958333
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-21,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-21,maximo,4.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-22,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-22,media,1.4322916
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-22,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-22,maximo,5.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-23,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-23,media,3.8510416
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-23,minimo,1.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-23,maximo,6.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-24,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-24,media,5.795139
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-24,minimo,4.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-24,maximo,7.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-25,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-25,media,4.632639
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-25,minimo,0.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-25,maximo,7.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-26,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-26,media,2.1302083
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-26,minimo,0.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-26,maximo,4.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-27,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-27,media,2.1736112
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-27,minimo,0.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-27,maximo,4.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-28,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-28,media,1.6118056
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-28,minimo,0.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-28,maximo,3.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-29,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-29,media,1.6208333
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-29,minimo,0.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-29,maximo,3.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-30,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-30,media,1.6270833
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-30,minimo,0.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-30,maximo,3.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-31,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-31,media,2.7333333
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-31,minimo,1.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-10-31,maximo,5.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-01,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-01,media,4.4305553
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-01,minimo,1.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-01,maximo,11.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-02,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-02,media,1.8777778
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-02,minimo,0.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-02,maximo,4.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-03,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-03,media,1.8347223
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-03,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-03,maximo,4.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-04,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-04,media,1.4201388
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-04,minimo,0.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-04,maximo,2.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-05,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-05,media,1.825
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-05,minimo,0.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-05,maximo,3.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-06,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-06,media,2.4673612
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-06,minimo,0.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-06,maximo,5.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-07,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-07,media,5.6041665
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-07,minimo,1.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-07,maximo,10.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-08,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-08,media,9.652778
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-08,minimo,5.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-08,maximo,12.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-09,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-09,media,3.5902777
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-09,minimo,0.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-09,maximo,7.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-10,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-10,media,6.307639
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-10,minimo,2.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-10,maximo,10.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-11,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-11,media,9.597222
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-11,minimo,0.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-11,maximo,15.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-12,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-12,media,4.008333
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-12,minimo,2.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-12,maximo,5.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-13,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-13,media,3.1458333
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-13,minimo,1.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-13,maximo,5.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-14,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-14,media,2.9777777
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-14,minimo,1.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-14,maximo,5.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-15,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-15,media,2.8055556
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-15,minimo,1.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-15,maximo,4.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-16,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-16,media,3.1680555
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-16,minimo,0.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-16,maximo,5.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-17,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-17,media,3.65
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-17,minimo,1.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-17,maximo,7.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-18,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-18,media,3.9069445
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-18,minimo,0.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-18,maximo,7.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-19,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-19,media,2.7833333
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-19,minimo,0.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-19,maximo,5.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-20,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-20,media,1.9486111
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-20,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-20,maximo,3.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-21,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-21,media,2.4902778
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-21,minimo,0.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-21,maximo,5.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-22,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-22,media,2.2631946
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-22,minimo,0.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-22,maximo,4.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-23,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-23,media,2.0784721
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-23,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-23,maximo,6.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-24,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-24,media,4.5875
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-24,minimo,1.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-24,maximo,6.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-25,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-25,media,7.8479166
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-25,minimo,6.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-25,maximo,10.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-26,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-26,media,6.842361
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-26,minimo,3.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-26,maximo,9.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-27,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-27,media,3.3555555
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-27,minimo,1.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-27,maximo,6.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-28,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-28,media,2.0604167
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-28,minimo,0.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-28,maximo,4.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-29,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-29,media,3.9875
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-29,minimo,2.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-29,maximo,5.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-30,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-30,media,4.26875
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-30,minimo,2.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-11-30,maximo,7.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-01,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-01,media,2.9819446
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-01,minimo,1.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-01,maximo,5.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-02,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-02,media,2.1423612
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-02,minimo,0.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-02,maximo,5.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-03,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-03,media,1.0180556
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-03,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-03,maximo,2.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-04,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-04,media,1.2451389
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-04,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-04,maximo,2.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-05,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-05,media,1.7611111
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-05,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-05,maximo,3.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-06,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-06,media,2.0256944
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-06,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-06,maximo,5.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-07,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-07,media,5.4375
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-07,minimo,2.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-07,maximo,10.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-08,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-08,media,6.134722
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-08,minimo,4.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-08,maximo,10.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-09,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-09,media,4.290972
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-09,minimo,1.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-09,maximo,7.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-10,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-10,media,3.4354167
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-10,minimo,1.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-10,maximo,5.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-11,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-11,media,1.6027777
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-11,minimo,0.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-11,maximo,3.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-12,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-12,media,1.9104167
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-12,minimo,0.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-12,maximo,5.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-13,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-13,media,0.90694445
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-13,minimo,0.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-13,maximo,2.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-14,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-14,media,1.2854167
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-14,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-14,maximo,3.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-15,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-15,media,1.3090278
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-15,minimo,0.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-15,maximo,2.9
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-16,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-16,media,2.1756945
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-16,minimo,0.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-16,maximo,5.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-17,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-17,media,5.210417
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-17,minimo,2.4
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-17,maximo,9.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-18,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-18,media,4.1458335
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-18,minimo,0.3
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-18,maximo,8.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-19,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-19,media,3.5881944
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-19,minimo,1.8
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-19,maximo,6.5
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-20,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-20,media,7.828472
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-20,minimo,4.6
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-20,maximo,10.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-21,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-21,media,9.198611
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-21,minimo,7.0
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-21,maximo,11.1
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-22,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-22,media,8.509722
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-22,minimo,6.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-22,maximo,10.2
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-23,total,
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-23,media,8.426389
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-23,minimo,5.7
+215,Teno_Alto,1458,WSP,Velocidad del viento,2026-12-23,maximo,10.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-17,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-17,media,17.922916
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-17,minimo,16.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-17,maximo,21.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-18,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-18,media,17.54861
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-18,minimo,15.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-18,maximo,21.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-19,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-19,media,17.521528
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-19,minimo,15.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-19,maximo,20.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-20,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-20,media,17.518055
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-20,minimo,15.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-20,maximo,22.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-21,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-21,media,16.681944
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-21,minimo,15.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-21,maximo,19.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-22,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-22,media,16.83264
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-22,minimo,14.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-22,maximo,21.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-23,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-23,media,16.498611
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-23,minimo,15.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-23,maximo,18.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-24,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-24,media,16.290277
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-24,minimo,15.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-24,maximo,18.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-25,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-25,media,16.00625
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-25,minimo,15.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-25,maximo,18.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-26,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-26,media,16.19861
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-26,minimo,14.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-26,maximo,19.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-27,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-27,media,16.902082
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-27,minimo,14.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-27,maximo,21.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-28,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-28,media,16.709723
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-28,minimo,13.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-28,maximo,20.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-29,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-29,media,19.657639
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-29,minimo,13.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-29,maximo,24.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-30,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-30,media,27.093056
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-30,minimo,23.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-30,maximo,32.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-31,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-31,media,29.894444
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-31,minimo,24.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-07-31,maximo,36.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-01,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-01,media,30.348612
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-01,minimo,24.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-01,maximo,37.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-02,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-02,media,27.768055
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-02,minimo,23.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-02,maximo,32.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-03,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-03,media,27.956944
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-03,minimo,22.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-03,maximo,33.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-04,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-04,media,29.452084
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-04,minimo,24.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-04,maximo,32.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-05,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-05,media,27.406944
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-05,minimo,24.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-05,maximo,30.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-06,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-06,media,23.2625
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-06,minimo,17.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-06,maximo,26.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-07,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-07,media,24.190971
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-07,minimo,18.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-07,maximo,29.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-08,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-08,media,23.82639
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-08,minimo,18.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-08,maximo,28.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-09,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-09,media,18.327084
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-09,minimo,15.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-09,maximo,21.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-10,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-10,media,17.697916
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-10,minimo,15.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-10,maximo,21.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-11,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-11,media,17.749306
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-11,minimo,15.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-11,maximo,21.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-12,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-12,media,17.920834
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-12,minimo,15.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-12,maximo,22.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-13,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-13,media,18.54236
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-13,minimo,15.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-13,maximo,23.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-14,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-14,media,18.532639
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-14,minimo,15.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-14,maximo,22.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-15,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-15,media,18.484722
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-15,minimo,16.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-15,maximo,23.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-16,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-16,media,18.272917
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-16,minimo,16.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-16,maximo,22.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-17,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-17,media,18.047222
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-17,minimo,14.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-17,maximo,22.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-18,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-18,media,18.477083
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-18,minimo,14.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-18,maximo,23.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-19,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-19,media,18.54236
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-19,minimo,16.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-19,maximo,22.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-20,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-20,media,18.29375
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-20,minimo,16.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-20,maximo,21.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-21,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-21,media,18.741667
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-21,minimo,16.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-21,maximo,22.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-22,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-22,media,17.20625
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-22,minimo,14.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-22,maximo,22.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-23,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-23,media,18.429167
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-23,minimo,14.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-23,maximo,24.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-24,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-24,media,18.57361
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-24,minimo,16.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-24,maximo,23.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-25,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-25,media,17.592361
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-25,minimo,15.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-25,maximo,21.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-26,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-26,media,18.050694
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-26,minimo,14.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-26,maximo,23.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-27,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-27,media,16.961111
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-27,minimo,15.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-27,maximo,18.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-28,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-28,media,16.42361
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-28,minimo,15.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-28,maximo,19.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-29,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-29,media,17.643055
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-29,minimo,15.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-29,maximo,21.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-30,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-30,media,17.700695
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-30,minimo,15.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-30,maximo,21.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-31,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-31,media,17.690277
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-31,minimo,15.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-08-31,maximo,21.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-01,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-01,media,17.846527
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-01,minimo,15.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-01,maximo,21.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-02,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-02,media,17.364584
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-02,minimo,15.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-02,maximo,20.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-03,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-03,media,20.647223
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-03,minimo,14.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-03,maximo,29.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-04,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-04,media,23.679167
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-04,minimo,18.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-04,maximo,29.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-05,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-05,media,22.664583
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-05,minimo,17.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-05,maximo,29.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-06,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-06,media,20.569445
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-06,minimo,17.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-06,maximo,24.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-07,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-07,media,20.17639
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-07,minimo,18.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-07,maximo,22.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-08,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-08,media,23.315277
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-08,minimo,16.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-08,maximo,30.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-09,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-09,media,26.591667
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-09,minimo,20.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-09,maximo,33.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-10,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-10,media,18.554167
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-10,minimo,16.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-10,maximo,23.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-11,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-11,media,16.885416
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-11,minimo,15.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-11,maximo,19.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-12,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-12,media,17.83125
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-12,minimo,14.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-12,maximo,21.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-13,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-13,media,23.093056
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-13,minimo,16.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-13,maximo,29.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-14,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-14,media,26.058332
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-14,minimo,17.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-14,maximo,32.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-15,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-15,media,28.61389
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-15,minimo,24.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-15,maximo,34.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-16,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-16,media,23.413195
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-16,minimo,16.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-16,maximo,28.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-17,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-17,media,16.847918
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-17,minimo,15.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-17,maximo,19.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-18,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-18,media,16.595833
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-18,minimo,14.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-18,maximo,20.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-19,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-19,media,17.08125
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-19,minimo,14.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-19,maximo,22.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-20,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-20,media,17.334723
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-20,minimo,14.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-20,maximo,22.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-21,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-21,media,18.263195
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-21,minimo,15.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-21,maximo,23.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-22,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-22,media,19.788195
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-22,minimo,14.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-22,maximo,24.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-23,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-23,media,25.246529
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-23,minimo,17.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-23,maximo,31.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-24,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-24,media,27.765278
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-24,minimo,23.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-24,maximo,33.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-25,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-25,media,25.383333
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-25,minimo,22.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-25,maximo,31.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-26,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-26,media,24.85486
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-26,minimo,23.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-26,maximo,26.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-27,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-27,media,21.365278
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-27,minimo,18.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-27,maximo,25.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-28,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-28,media,20.441668
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-28,minimo,16.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-28,maximo,24.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-29,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-29,media,21.369444
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-29,minimo,17.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-29,maximo,26.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-30,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-30,media,20.682638
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-30,minimo,17.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-09-30,maximo,26.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-01,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-01,media,18.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-01,minimo,17.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-01,maximo,20.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-02,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-02,media,17.415277
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-02,minimo,15.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-02,maximo,19.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-03,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-03,media,16.817362
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-03,minimo,14.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-03,maximo,19.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-04,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-04,media,17.878471
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-04,minimo,15.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-04,maximo,22.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-05,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-05,media,18.193056
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-05,minimo,15.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-05,maximo,26.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-06,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-06,media,16.779167
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-06,minimo,15.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-06,maximo,20.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-07,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-07,media,16.410418
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-07,minimo,14.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-07,maximo,19.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-08,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-08,media,16.23889
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-08,minimo,14.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-08,maximo,19.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-09,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-09,media,15.570139
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-09,minimo,13.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-09,maximo,19.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-10,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-10,media,15.975
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-10,minimo,12.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-10,maximo,21.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-11,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-11,media,16.169445
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-11,minimo,12.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-11,maximo,21.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-12,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-12,media,15.992361
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-12,minimo,12.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-12,maximo,21.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-13,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-13,media,15.674306
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-13,minimo,13.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-13,maximo,16.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-14,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-14,media,17.733334
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-14,minimo,14.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-14,maximo,21.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-15,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-15,media,22.475
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-15,minimo,16.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-15,maximo,28.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-16,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-16,media,22.333334
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-16,minimo,19.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-16,maximo,27.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-17,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-17,media,17.382639
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-17,minimo,15.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-17,maximo,20.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-18,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-18,media,15.580556
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-18,minimo,13.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-18,maximo,17.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-19,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-19,media,14.948611
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-19,minimo,13.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-19,maximo,18.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-20,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-20,media,16.152431
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-20,minimo,13.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-20,maximo,20.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-21,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-21,media,16.848612
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-21,minimo,14.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-21,maximo,22.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-22,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-22,media,17.017014
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-22,minimo,14.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-22,maximo,22.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-23,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-23,media,16.77014
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-23,minimo,14.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-23,maximo,21.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-24,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-24,media,16.213194
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-24,minimo,15.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-24,maximo,17.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-25,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-25,media,17.034374
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-25,minimo,15.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-25,maximo,21.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-26,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-26,media,20.698263
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-26,minimo,17.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-26,maximo,25.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-27,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-27,media,19.057985
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-27,minimo,16.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-27,maximo,21.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-28,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-28,media,20.13611
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-28,minimo,16.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-28,maximo,26.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-29,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-29,media,18.254862
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-29,minimo,15.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-29,maximo,23.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-30,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-30,media,17.350695
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-30,minimo,14.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-30,maximo,22.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-31,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-31,media,17.596527
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-31,minimo,15.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-10-31,maximo,21.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-01,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-01,media,17.288889
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-01,minimo,14.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-01,maximo,20.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-02,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-02,media,17.554861
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-02,minimo,15.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-02,maximo,21.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-03,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-03,media,16.122917
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-03,minimo,13.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-03,maximo,21.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-04,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-04,media,15.810416
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-04,minimo,11.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-04,maximo,20.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-05,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-05,media,16.493055
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-05,minimo,13.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-05,maximo,21.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-06,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-06,media,17.57986
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-06,minimo,15.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-06,maximo,21.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-07,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-07,media,18.145834
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-07,minimo,15.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-07,maximo,20.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-08,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-08,media,17.581944
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-08,minimo,15.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-08,maximo,19.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-09,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-09,media,16.575695
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-09,minimo,14.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-09,maximo,20.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-10,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-10,media,16.345833
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-10,minimo,14.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-10,maximo,19.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-11,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-11,media,18.461805
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-11,minimo,16.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-11,maximo,19.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-12,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-12,media,15.216666
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-12,minimo,13.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-12,maximo,17.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-13,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-13,media,14.859028
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-13,minimo,12.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-13,maximo,18.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-14,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-14,media,15.079166
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-14,minimo,12.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-14,maximo,20.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-15,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-15,media,14.68125
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-15,minimo,12.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-15,maximo,18.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-16,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-16,media,14.1965275
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-16,minimo,11.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-16,maximo,19.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-17,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-17,media,15.374306
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-17,minimo,12.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-17,maximo,20.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-18,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-18,media,16.875
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-18,minimo,13.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-18,maximo,20.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-19,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-19,media,16.583334
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-19,minimo,14.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-19,maximo,22.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-20,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-20,media,20.14375
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-20,minimo,14.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-20,maximo,25.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-21,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-21,media,19.807638
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-21,minimo,14.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-21,maximo,26.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-22,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-22,media,16.697222
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-22,minimo,13.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-22,maximo,22.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-23,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-23,media,18.29861
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-23,minimo,14.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-23,maximo,24.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-24,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-24,media,16.413195
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-24,minimo,14.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-24,maximo,20.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-25,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-25,media,14.368055
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-25,minimo,12.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-25,maximo,15.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-26,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-26,media,13.15
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-26,minimo,11.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-26,maximo,16.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-27,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-27,media,12.772917
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-27,minimo,11.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-27,maximo,15.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-28,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-28,media,13.045834
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-28,minimo,10.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-28,maximo,16.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-29,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-29,media,13.388194
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-29,minimo,11.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-29,maximo,17.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-30,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-30,media,13.8034725
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-30,minimo,11.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-11-30,maximo,17.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-01,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-01,media,13.390972
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-01,minimo,11.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-01,maximo,17.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-02,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-02,media,13.739583
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-02,minimo,10.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-02,maximo,18.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-03,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-03,media,14.827084
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-03,minimo,11.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-03,maximo,19.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-04,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-04,media,14.597917
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-04,minimo,11.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-04,maximo,19.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-05,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-05,media,14.336111
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-05,minimo,11.8
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-05,maximo,19.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-06,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-06,media,13.278472
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-06,minimo,10.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-06,maximo,17.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-07,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-07,media,13.493055
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-07,minimo,11.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-07,maximo,17.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-08,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-08,media,12.8347225
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-08,minimo,11.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-08,maximo,15.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-09,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-09,media,12.861806
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-09,minimo,9.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-09,maximo,16.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-10,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-10,media,12.914583
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-10,minimo,10.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-10,maximo,16.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-11,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-11,media,17.692362
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-11,minimo,13.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-11,maximo,21.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-12,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-12,media,16.725695
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-12,minimo,12.6
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-12,maximo,20.3
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-13,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-13,media,14.642361
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-13,minimo,12.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-13,maximo,20.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-14,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-14,media,13.919444
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-14,minimo,12.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-14,maximo,17.9
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-15,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-15,media,15.497222
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-15,minimo,11.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-15,maximo,20.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-16,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-16,media,15.31875
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-16,minimo,11.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-16,maximo,21.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-17,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-17,media,13.093056
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-17,minimo,11.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-17,maximo,16.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-18,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-18,media,11.988194
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-18,minimo,10.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-18,maximo,15.2
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-19,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-19,media,13.150695
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-19,minimo,10.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-19,maximo,16.7
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-20,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-20,media,12.520833
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-20,minimo,11.1
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-20,maximo,14.0
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-21,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-21,media,11.474305
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-21,minimo,10.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-21,maximo,13.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-22,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-22,media,11.315278
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-22,minimo,10.5
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-22,maximo,13.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-23,total,
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-23,media,12.209028
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-23,minimo,10.4
+215,Teno_Alto,1460,TEMP,Temperatura,2026-12-23,maximo,15.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-17,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-17,media,91.62292
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-17,minimo,81.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-17,maximo,97.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-18,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-18,media,90.37986
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-18,minimo,78.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-18,maximo,97.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-19,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-19,media,88.546524
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-19,minimo,76.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-19,maximo,96.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-20,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-20,media,89.343056
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-20,minimo,66.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-20,maximo,98.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-21,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-21,media,91.70625
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-21,minimo,77.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-21,maximo,98.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-22,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-22,media,92.343056
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-22,minimo,76.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-22,maximo,99.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-23,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-23,media,96.95417
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-23,minimo,83.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-23,maximo,99.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-24,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-24,media,96.06736
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-24,minimo,86.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-24,maximo,99.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-25,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-25,media,94.063194
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-25,minimo,82.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-25,maximo,98.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-26,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-26,media,90.32222
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-26,minimo,77.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-26,maximo,99.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-27,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-27,media,88.34861
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-27,minimo,68.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-27,maximo,99.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-28,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-28,media,90.522224
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-28,minimo,69.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-28,maximo,97.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-29,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-29,media,69.040276
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-29,minimo,15.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-29,maximo,97.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-30,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-30,media,28.341667
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-30,minimo,14.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-30,maximo,57.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-31,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-31,media,21.85486
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-31,minimo,17.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-07-31,maximo,28.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-01,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-01,media,20.472221
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-01,minimo,12.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-01,maximo,32.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-02,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-02,media,27.565277
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-02,minimo,13.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-02,maximo,56.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-03,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-03,media,23.027082
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-03,minimo,15.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-03,maximo,31.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-04,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-04,media,23.368055
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-04,minimo,15.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-04,maximo,34.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-05,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-05,media,31.325
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-05,minimo,21.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-05,maximo,41.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-06,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-06,media,54.555557
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-06,minimo,26.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-06,maximo,92.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-07,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-07,media,43.610416
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-07,minimo,29.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-07,maximo,79.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-08,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-08,media,39.69375
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-08,minimo,17.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-08,maximo,69.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-09,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-09,media,85.47708
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-09,minimo,37.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-09,maximo,98.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-10,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-10,media,85.45069
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-10,minimo,68.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-10,maximo,96.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-11,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-11,media,86.686806
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-11,minimo,68.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-11,maximo,98.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-12,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-12,media,88.38611
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-12,minimo,69.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-12,maximo,97.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-13,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-13,media,87.23542
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-13,minimo,72.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-13,maximo,97.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-14,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-14,media,85.349304
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-14,minimo,71.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-14,maximo,97.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-15,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-15,media,87.138885
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-15,minimo,68.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-15,maximo,98.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-16,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-16,media,90.63472
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-16,minimo,71.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-16,maximo,99.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-17,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-17,media,88.170135
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-17,minimo,63.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-17,maximo,99.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-18,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-18,media,86.46667
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-18,minimo,67.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-18,maximo,98.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-19,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-19,media,90.07917
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-19,minimo,74.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-19,maximo,99.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-20,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-20,media,93.390274
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-20,minimo,79.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-20,maximo,99.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-21,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-21,media,88.88958
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-21,minimo,66.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-21,maximo,99.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-22,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-22,media,93.990974
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-22,minimo,76.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-22,maximo,99.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-23,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-23,media,81.321526
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-23,minimo,59.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-23,maximo,99.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-24,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-24,media,90.18056
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-24,minimo,71.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-24,maximo,99.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-25,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-25,media,90.14792
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-25,minimo,74.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-25,maximo,99.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-26,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-26,media,84.95417
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-26,minimo,60.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-26,maximo,99.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-27,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-27,media,97.025
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-27,minimo,89.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-27,maximo,99.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-28,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-28,media,91.59514
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-28,minimo,76.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-28,maximo,99.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-29,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-29,media,88.60208
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-29,minimo,73.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-29,maximo,98.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-30,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-30,media,90.208336
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-30,minimo,73.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-30,maximo,99.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-31,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-31,media,92.04931
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-31,minimo,78.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-08-31,maximo,99.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-01,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-01,media,93.48125
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-01,minimo,73.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-01,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-02,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-02,media,92.384026
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-02,minimo,74.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-02,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-03,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-03,media,72.27917
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-03,minimo,33.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-03,maximo,98.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-04,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-04,media,39.815277
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-04,minimo,14.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-04,maximo,81.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-05,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-05,media,52.40625
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-05,minimo,13.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-05,maximo,91.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-06,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-06,media,85.76806
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-06,minimo,26.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-06,maximo,99.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-07,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-07,media,94.07083
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-07,minimo,79.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-07,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-08,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-08,media,73.13333
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-08,minimo,21.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-08,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-09,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-09,media,37.044445
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-09,minimo,21.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-09,maximo,92.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-10,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-10,media,87.83264
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-10,minimo,33.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-10,maximo,99.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-11,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-11,media,96.64931
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-11,minimo,79.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-11,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-12,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-12,media,88.60139
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-12,minimo,63.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-12,maximo,98.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-13,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-13,media,52.895832
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-13,minimo,20.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-13,maximo,97.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-14,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-14,media,40.52778
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-14,minimo,15.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-14,maximo,91.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-15,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-15,media,25.025
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-15,minimo,15.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-15,maximo,40.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-16,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-16,media,55.314583
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-16,minimo,21.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-16,maximo,99.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-17,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-17,media,93.28125
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-17,minimo,77.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-17,maximo,99.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-18,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-18,media,87.188194
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-18,minimo,59.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-18,maximo,99.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-19,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-19,media,83.24653
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-19,minimo,54.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-19,maximo,98.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-20,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-20,media,86.36736
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-20,minimo,64.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-20,maximo,97.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-21,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-21,media,89.00764
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-21,minimo,70.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-21,maximo,99.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-22,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-22,media,81.25347
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-22,minimo,48.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-22,maximo,99.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-23,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-23,media,48.853474
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-23,minimo,29.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-23,maximo,82.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-24,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-24,media,34.419445
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-24,minimo,24.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-24,maximo,55.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-25,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-25,media,35.051388
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-25,minimo,23.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-25,maximo,62.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-26,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-26,media,32.538887
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-26,minimo,20.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-26,maximo,49.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-27,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-27,media,59.103474
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-27,minimo,40.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-27,maximo,84.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-28,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-28,media,69.561806
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-28,minimo,51.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-28,maximo,83.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-29,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-29,media,59.122917
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-29,minimo,41.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-29,maximo,72.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-30,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-30,media,66.357635
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-30,minimo,43.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-09-30,maximo,95.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-01,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-01,media,97.41805
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-01,minimo,86.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-01,maximo,99.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-02,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-02,media,98.93264
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-02,minimo,84.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-02,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-03,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-03,media,97.10208
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-03,minimo,88.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-03,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-04,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-04,media,93.43958
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-04,minimo,74.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-04,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-05,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-05,media,93.41805
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-05,minimo,55.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-05,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-06,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-06,media,98.236115
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-06,minimo,88.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-06,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-07,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-07,media,95.56042
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-07,minimo,78.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-07,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-08,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-08,media,93.50833
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-08,minimo,80.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-08,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-09,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-09,media,91.619446
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-09,minimo,54.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-09,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-10,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-10,media,84.666664
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-10,minimo,58.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-10,maximo,99.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-11,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-11,media,87.02986
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-11,minimo,65.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-11,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-12,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-12,media,89.58611
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-12,minimo,70.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-12,maximo,99.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-13,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-13,media,99.12778
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-13,minimo,92.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-13,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-14,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-14,media,91.83403
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-14,minimo,67.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-14,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-15,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-15,media,54.775
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-15,minimo,30.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-15,maximo,87.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-16,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-16,media,43.680557
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-16,minimo,35.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-16,maximo,52.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-17,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-17,media,83.91111
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-17,minimo,45.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-17,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-18,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-18,media,99.701385
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-18,minimo,92.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-18,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-19,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-19,media,96.63333
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-19,minimo,83.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-19,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-20,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-20,media,83.686455
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-20,minimo,69.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-20,maximo,98.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-21,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-21,media,89.90833
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-21,minimo,60.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-21,maximo,99.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-22,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-22,media,88.40868
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-22,minimo,54.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-22,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-23,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-23,media,93.62639
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-23,minimo,68.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-23,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-24,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-24,media,99.55243
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-24,minimo,91.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-24,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-25,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-25,media,96.27361
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-25,minimo,49.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-25,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-26,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-26,media,65.12847
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-26,minimo,38.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-26,maximo,91.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-27,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-27,media,82.63368
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-27,minimo,57.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-27,maximo,99.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-28,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-28,media,73.62674
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-28,minimo,39.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-28,maximo,98.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-29,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-29,media,81.09375
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-29,minimo,56.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-29,maximo,98.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-30,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-30,media,85.60069
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-30,minimo,61.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-30,maximo,99.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-31,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-31,media,81.9625
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-31,minimo,53.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-10-31,maximo,99.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-01,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-01,media,75.749306
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-01,minimo,56.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-01,maximo,99.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-02,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-02,media,73.964584
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-02,minimo,57.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-02,maximo,93.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-03,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-03,media,84.08403
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-03,minimo,55.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-03,maximo,98.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-04,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-04,media,87.472916
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-04,minimo,58.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-04,maximo,99.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-05,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-05,media,84.35694
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-05,minimo,59.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-05,maximo,99.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-06,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-06,media,93.947914
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-06,minimo,76.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-06,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-07,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-07,media,78.107635
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-07,minimo,59.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-07,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-08,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-08,media,95.83264
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-08,minimo,79.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-08,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-09,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-09,media,91.593056
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-09,minimo,69.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-09,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-10,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-10,media,90.406944
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-10,minimo,79.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-10,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-11,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-11,media,99.843056
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-11,minimo,93.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-11,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-12,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-12,media,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-12,minimo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-12,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-13,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-13,media,95.06111
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-13,minimo,80.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-13,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-14,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-14,media,93.55278
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-14,minimo,70.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-14,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-15,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-15,media,92.51319
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-15,minimo,78.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-15,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-16,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-16,media,89.046524
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-16,minimo,65.5
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-16,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-17,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-17,media,88.739586
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-17,minimo,42.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-17,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-18,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-18,media,90.53333
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-18,minimo,52.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-18,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-19,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-19,media,96.666664
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-19,minimo,78.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-19,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-20,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-20,media,51.059723
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-20,minimo,20.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-20,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-21,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-21,media,53.59028
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-21,minimo,20.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-21,maximo,97.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-22,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-22,media,77.3868
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-22,minimo,41.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-22,maximo,98.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-23,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-23,media,65.20903
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-23,minimo,32.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-23,maximo,99.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-24,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-24,media,80.11806
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-24,minimo,30.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-24,maximo,99.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-25,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-25,media,97.484024
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-25,minimo,88.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-25,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-26,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-26,media,89.833336
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-26,minimo,76.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-26,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-27,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-27,media,94.67292
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-27,minimo,84.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-27,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-28,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-28,media,92.459724
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-28,minimo,77.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-28,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-29,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-29,media,94.39931
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-29,minimo,79.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-29,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-30,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-30,media,94.094444
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-30,minimo,81.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-11-30,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-01,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-01,media,85.19375
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-01,minimo,58.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-01,maximo,98.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-02,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-02,media,80.52431
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-02,minimo,62.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-02,maximo,98.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-03,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-03,media,75.90972
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-03,minimo,45.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-03,maximo,98.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-04,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-04,media,83.47639
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-04,minimo,57.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-04,maximo,98.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-05,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-05,media,80.38333
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-05,minimo,58.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-05,maximo,98.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-06,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-06,media,85.39167
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-06,minimo,62.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-06,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-07,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-07,media,86.861115
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-07,minimo,68.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-07,maximo,98.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-08,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-08,media,88.52361
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-08,minimo,70.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-08,maximo,99.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-09,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-09,media,82.76806
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-09,minimo,66.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-09,maximo,95.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-10,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-10,media,88.30972
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-10,minimo,62.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-10,maximo,99.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-11,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-11,media,42.270138
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-11,minimo,23.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-11,maximo,66.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-12,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-12,media,49.050694
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-12,minimo,23.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-12,maximo,94.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-13,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-13,media,85.35069
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-13,minimo,54.7
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-13,maximo,99.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-14,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-14,media,93.129166
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-14,minimo,68.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-14,maximo,99.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-15,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-15,media,54.372917
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-15,minimo,36.4
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-15,maximo,97.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-16,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-16,media,55.047916
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-16,minimo,27.2
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-16,maximo,96.9
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-17,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-17,media,83.07083
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-17,minimo,45.6
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-17,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-18,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-18,media,93.892365
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-18,minimo,77.8
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-18,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-19,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-19,media,93.4257
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-19,minimo,81.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-19,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-20,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-20,media,97.80903
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-20,minimo,89.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-20,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-21,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-21,media,91.52778
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-21,minimo,80.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-21,maximo,100.0
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-22,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-22,media,94.078476
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-22,minimo,84.3
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-22,maximo,99.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-23,total,
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-23,media,96.71597
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-23,minimo,84.1
+215,Teno_Alto,1461,HUM,Humedad relativa,2026-12-23,maximo,100.0
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-12,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-12,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-12,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-12,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-21,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-21,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-21,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-21,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-22,total,0.6
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-22,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-22,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-22,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-23,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-23,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-23,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-23,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-25,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-25,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-25,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-25,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-27,total,10.5
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-27,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-27,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-27,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-28,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-28,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-28,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-08-28,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-01,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-01,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-01,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-01,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-02,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-02,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-02,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-02,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-03,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-03,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-03,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-03,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-11,total,3.4
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-11,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-11,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-11,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-18,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-18,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-18,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-18,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-21,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-21,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-21,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-21,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-27,total,0.9
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-27,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-27,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-09-27,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-01,total,29.3
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-01,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-01,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-01,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-02,total,3.9
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-02,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-02,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-02,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-03,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-03,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-03,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-03,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-04,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-04,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-04,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-04,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-05,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-05,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-05,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-05,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-06,total,0.7
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-06,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-06,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-06,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-07,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-07,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-07,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-07,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-09,total,0.6
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-09,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-09,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-09,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-10,total,0.5
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-10,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-10,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-10,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-13,total,18.4
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-13,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-13,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-13,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-14,total,0.3
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-14,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-14,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-14,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-18,total,2.9
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-18,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-18,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-18,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-19,total,2.9
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-19,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-19,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-19,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-21,total,1.0
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-21,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-21,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-21,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-22,total,1.0
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-22,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-22,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-22,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-23,total,0.3
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-23,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-23,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-23,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-24,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-24,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-24,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-24,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-25,total,0.3
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-25,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-25,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-25,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-27,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-27,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-27,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-27,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-31,total,0.8
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-31,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-31,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-10-31,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-01,total,4.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-01,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-01,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-01,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-03,total,12.8
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-03,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-03,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-03,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-07,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-07,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-07,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-07,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-08,total,2.3
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-08,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-08,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-08,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-09,total,0.4
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-09,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-09,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-09,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-11,total,38.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-11,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-11,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-11,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-12,total,4.5
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-12,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-12,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-12,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-13,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-13,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-13,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-13,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-14,total,1.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-14,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-14,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-14,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-15,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-15,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-15,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-15,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-17,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-17,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-17,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-17,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-18,total,2.8
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-18,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-18,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-18,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-19,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-19,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-19,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-19,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-20,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-20,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-20,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-20,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-25,total,2.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-25,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-25,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-25,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-26,total,1.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-26,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-26,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-26,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-27,total,12.5
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-27,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-27,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-27,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-28,total,0.3
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-28,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-28,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-28,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-29,total,0.4
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-29,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-29,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-29,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-30,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-30,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-30,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-11-30,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-02,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-02,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-02,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-02,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-06,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-06,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-06,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-06,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-08,total,0.3
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-08,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-08,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-08,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-13,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-13,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-13,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-13,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-15,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-15,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-15,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-15,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-17,total,8.7
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-17,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-17,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-17,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-18,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-18,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-18,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-18,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-19,total,0.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-19,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-19,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-19,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-20,total,6.1
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-20,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-20,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-20,maximo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-21,total,0.2
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-21,media,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-21,minimo,
+215,Teno_Alto,1462,RAIN,Precipitación,2026-12-21,maximo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-17,total,9651.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-17,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-17,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-17,maximo,813.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-18,total,41878.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-18,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-18,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-18,maximo,1212.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-19,total,49529.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-19,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-19,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-19,maximo,1182.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-20,total,51883.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-20,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-20,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-20,maximo,1228.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-21,total,35587.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-21,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-21,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-21,maximo,1162.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-22,total,31333.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-22,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-22,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-22,maximo,998.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-23,total,17945.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-23,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-23,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-23,maximo,485.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-24,total,23632.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-24,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-24,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-24,maximo,724.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-25,total,20762.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-25,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-25,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-25,maximo,656.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-26,total,26809.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-26,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-26,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-26,maximo,835.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-27,total,33586.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-27,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-27,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-27,maximo,1061.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-28,total,25051.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-28,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-28,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-28,maximo,1055.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-29,total,46271.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-29,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-29,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-29,maximo,1057.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-30,total,39163.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-30,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-30,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-30,maximo,1119.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-31,total,44874.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-31,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-31,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-07-31,maximo,956.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-01,total,41857.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-01,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-01,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-01,maximo,994.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-02,total,43727.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-02,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-02,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-02,maximo,986.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-03,total,45236.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-03,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-03,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-03,maximo,979.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-04,total,44921.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-04,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-04,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-04,maximo,965.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-05,total,45699.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-05,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-05,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-05,maximo,973.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-06,total,49419.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-06,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-06,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-06,maximo,1036.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-07,total,49468.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-07,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-07,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-07,maximo,1042.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-08,total,47091.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-08,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-08,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-08,maximo,1007.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-09,total,22767.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-09,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-09,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-09,maximo,585.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-10,total,37308.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-10,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-10,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-10,maximo,1004.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-11,total,44815.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-11,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-11,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-11,maximo,1049.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-12,total,38985.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-12,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-12,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-12,maximo,1030.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-13,total,46162.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-13,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-13,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-13,maximo,999.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-14,total,46014.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-14,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-14,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-14,maximo,1004.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-15,total,40691.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-15,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-15,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-15,maximo,1051.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-16,total,30595.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-16,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-16,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-16,maximo,899.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-17,total,43905.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-17,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-17,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-17,maximo,1020.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-18,total,43450.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-18,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-18,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-18,maximo,1056.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-19,total,27489.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-19,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-19,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-19,maximo,915.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-20,total,28212.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-20,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-20,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-20,maximo,703.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-21,total,42028.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-21,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-21,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-21,maximo,1037.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-22,total,21386.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-22,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-22,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-22,maximo,1146.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-23,total,47468.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-23,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-23,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-23,maximo,1102.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-24,total,34033.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-24,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-24,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-24,maximo,1020.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-25,total,26553.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-25,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-25,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-25,maximo,825.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-26,total,42694.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-26,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-26,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-26,maximo,1015.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-27,total,18156.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-27,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-27,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-27,maximo,423.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-28,total,23735.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-28,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-28,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-28,maximo,1047.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-29,total,38022.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-29,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-29,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-29,maximo,976.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-30,total,31016.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-30,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-30,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-30,maximo,956.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-31,total,36030.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-31,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-31,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-08-31,maximo,983.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-01,total,31708.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-01,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-01,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-01,maximo,906.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-02,total,37967.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-02,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-02,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-02,maximo,980.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-03,total,44881.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-03,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-03,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-03,maximo,988.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-04,total,43380.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-04,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-04,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-04,maximo,1049.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-05,total,35711.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-05,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-05,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-05,maximo,1045.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-06,total,32402.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-06,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-06,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-06,maximo,1046.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-07,total,12882.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-07,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-07,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-07,maximo,475.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-08,total,37850.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-08,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-08,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-08,maximo,1137.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-09,total,39903.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-09,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-09,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-09,maximo,931.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-10,total,30151.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-10,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-10,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-10,maximo,1058.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-11,total,27483.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-11,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-11,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-11,maximo,1073.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-12,total,36610.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-12,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-12,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-12,maximo,910.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-13,total,38616.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-13,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-13,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-13,maximo,922.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-14,total,41705.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-14,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-14,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-14,maximo,951.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-15,total,39776.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-15,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-15,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-15,maximo,927.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-16,total,41960.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-16,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-16,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-16,maximo,960.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-17,total,22217.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-17,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-17,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-17,maximo,1109.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-18,total,34531.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-18,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-18,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-18,maximo,1135.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-19,total,26886.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-19,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-19,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-19,maximo,1129.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-20,total,16503.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-20,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-20,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-20,maximo,683.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-21,total,29481.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-21,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-21,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-21,maximo,1064.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-22,total,35976.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-22,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-22,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-22,maximo,1040.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-23,total,37493.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-23,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-23,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-23,maximo,893.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-24,total,36028.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-24,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-24,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-24,maximo,860.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-25,total,18251.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-25,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-25,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-25,maximo,714.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-26,total,8934.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-26,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-26,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-26,maximo,279.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-27,total,14108.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-27,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-27,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-27,maximo,858.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-28,total,38105.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-28,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-28,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-28,maximo,887.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-29,total,35598.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-29,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-29,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-29,maximo,980.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-30,total,38664.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-30,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-30,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-09-30,maximo,893.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-01,total,16282.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-01,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-01,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-01,maximo,505.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-02,total,17669.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-02,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-02,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-02,maximo,1006.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-03,total,21815.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-03,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-03,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-03,maximo,689.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-04,total,32795.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-04,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-04,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-04,maximo,884.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-05,total,31962.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-05,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-05,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-05,maximo,870.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-06,total,11698.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-06,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-06,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-06,maximo,895.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-07,total,29678.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-07,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-07,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-07,maximo,1042.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-08,total,29804.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-08,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-08,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-08,maximo,1081.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-09,total,23508.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-09,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-09,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-09,maximo,1056.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-10,total,32452.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-10,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-10,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-10,maximo,1103.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-11,total,27058.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-11,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-11,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-11,maximo,773.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-12,total,20314.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-12,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-12,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-12,maximo,771.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-13,total,9581.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-13,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-13,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-13,maximo,814.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-14,total,28558.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-14,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-14,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-14,maximo,1064.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-15,total,27847.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-15,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-15,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-15,maximo,877.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-16,total,30808.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-16,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-16,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-16,maximo,877.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-17,total,17948.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-17,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-17,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-17,maximo,747.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-18,total,10320.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-18,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-18,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-18,maximo,805.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-19,total,14345.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-19,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-19,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-19,maximo,813.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-20,total,17372.45
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-20,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-20,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-20,maximo,848.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-21,total,16804.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-21,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-21,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-21,maximo,713.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-22,total,18765.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-22,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-22,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-22,maximo,957.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-23,total,25840.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-23,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-23,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-23,maximo,873.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-24,total,13493.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-24,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-24,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-24,maximo,784.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-25,total,14461.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-25,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-25,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-25,maximo,895.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-26,total,11120.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-26,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-26,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-26,maximo,663.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-27,total,15080.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-27,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-27,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-27,maximo,764.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-28,total,27942.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-28,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-28,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-28,maximo,769.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-29,total,24412.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-29,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-29,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-29,maximo,786.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-30,total,19448.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-30,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-30,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-30,maximo,933.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-31,total,12078.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-31,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-31,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-10-31,maximo,589.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-01,total,14020.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-01,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-01,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-01,maximo,683.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-02,total,14432.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-02,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-02,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-02,maximo,717.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-03,total,17487.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-03,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-03,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-03,maximo,742.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-04,total,20945.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-04,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-04,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-04,maximo,940.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-05,total,25829.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-05,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-05,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-05,maximo,776.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-06,total,18267.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-06,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-06,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-06,maximo,915.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-07,total,22016.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-07,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-07,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-07,maximo,804.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-08,total,5134.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-08,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-08,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-08,maximo,373.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-09,total,23685.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-09,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-09,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-09,maximo,882.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-10,total,20203.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-10,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-10,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-10,maximo,886.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-11,total,1929.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-11,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-11,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-11,maximo,114.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-12,total,13878.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-12,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-12,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-12,maximo,463.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-13,total,23121.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-13,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-13,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-13,maximo,944.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-14,total,21661.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-14,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-14,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-14,maximo,945.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-15,total,25398.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-15,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-15,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-15,maximo,907.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-16,total,17176.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-16,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-16,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-16,maximo,774.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-17,total,27435.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-17,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-17,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-17,maximo,773.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-18,total,25617.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-18,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-18,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-18,maximo,772.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-19,total,22855.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-19,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-19,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-19,maximo,799.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-20,total,26826.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-20,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-20,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-20,maximo,715.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-21,total,26235.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-21,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-21,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-21,maximo,699.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-22,total,24819.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-22,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-22,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-22,maximo,734.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-23,total,24650.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-23,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-23,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-23,maximo,783.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-24,total,18013.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-24,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-24,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-24,maximo,760.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-25,total,11828.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-25,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-25,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-25,maximo,577.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-26,total,20827.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-26,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-26,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-26,maximo,956.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-27,total,15766.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-27,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-27,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-27,maximo,703.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-28,total,19436.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-28,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-28,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-28,maximo,904.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-29,total,24599.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-29,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-29,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-29,maximo,868.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-30,total,19674.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-30,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-30,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-11-30,maximo,1054.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-01,total,21436.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-01,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-01,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-01,maximo,753.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-02,total,25193.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-02,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-02,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-02,maximo,823.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-03,total,22682.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-03,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-03,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-03,maximo,728.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-04,total,22020.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-04,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-04,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-04,maximo,836.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-05,total,24588.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-05,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-05,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-05,maximo,681.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-06,total,24670.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-06,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-06,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-06,maximo,701.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-07,total,20320.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-07,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-07,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-07,maximo,745.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-08,total,12757.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-08,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-08,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-08,maximo,762.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-09,total,26029.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-09,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-09,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-09,maximo,740.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-10,total,22570.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-10,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-10,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-10,maximo,720.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-11,total,22527.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-11,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-11,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-11,maximo,624.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-12,total,21254.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-12,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-12,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-12,maximo,631.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-13,total,13937.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-13,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-13,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-13,maximo,605.8
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-14,total,11562.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-14,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-14,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-14,maximo,751.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-15,total,23390.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-15,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-15,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-15,maximo,636.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-16,total,24296.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-16,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-16,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-16,maximo,660.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-17,total,12574.3
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-17,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-17,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-17,maximo,545.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-18,total,24435.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-18,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-18,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-18,maximo,847.1
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-19,total,21681.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-19,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-19,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-19,maximo,753.0
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-20,total,11568.4
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-20,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-20,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-20,maximo,787.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-21,total,19284.5
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-21,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-21,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-21,maximo,796.6
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-22,total,13895.7
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-22,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-22,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-22,maximo,804.2
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-23,total,16757.9
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-23,media,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-23,minimo,
+215,Teno_Alto,1464,RAD,Radiación solar,2026-12-23,maximo,806.8

@@ -1,0 +1,3417 @@
+estacion_id,estacion_nombre,sensor_id,sensor_alias,sensor_nombre,fecha_observacion,metrica,valor
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-01,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-01,media,1.4458333
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-01,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-01,maximo,3.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-02,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-02,media,1.5618056
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-02,minimo,0.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-02,maximo,3.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-03,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-03,media,2.304861
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-03,minimo,0.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-03,maximo,5.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-04,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-04,media,3.1847222
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-04,minimo,0.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-04,maximo,5.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-05,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-05,media,1.2402778
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-05,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-05,maximo,3.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-06,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-06,media,0.90069443
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-06,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-06,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-07,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-07,media,1.0743055
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-07,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-07,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-08,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-08,media,1.1875
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-08,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-08,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-09,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-09,media,1.0222223
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-09,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-09,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-10,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-10,media,1.0444444
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-10,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-10,maximo,1.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-11,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-11,media,1.2666667
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-11,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-11,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-12,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-12,media,1.1493056
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-12,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-12,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-13,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-13,media,1.2905661
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-13,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-13,maximo,3.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-14,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-14,media,0.8354167
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-14,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-14,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-15,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-15,media,0.96458334
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-15,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-15,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-16,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-16,media,1.0611111
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-16,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-16,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-17,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-17,media,1.3236111
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-17,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-17,maximo,3.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-18,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-18,media,2.6993055
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-18,minimo,0.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-18,maximo,7.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-19,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-19,media,0.76666665
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-19,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-19,maximo,1.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-20,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-20,media,1.1243056
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-20,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-20,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-21,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-21,media,1.1368055
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-21,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-21,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-22,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-22,media,1.075
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-22,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-22,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-23,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-23,media,1.3506944
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-23,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-23,maximo,4.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-24,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-24,media,1.0340278
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-24,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-24,maximo,1.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-25,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-25,media,1.1763889
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-25,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-25,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-26,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-26,media,1.1979166
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-26,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-26,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-27,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-27,media,1.2111111
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-27,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-01-27,maximo,2.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-01,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-01,media,0.96666664
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-01,minimo,0.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-01,maximo,1.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-02,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-02,media,2.6583333
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-02,minimo,0.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-02,maximo,6.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-03,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-03,media,3.7777777
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-03,minimo,0.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-03,maximo,6.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-04,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-04,media,1.3770833
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-04,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-04,maximo,5.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-05,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-05,media,1.0145833
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-05,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-05,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-06,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-06,media,0.9923611
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-06,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-06,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-07,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-07,media,1.2506944
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-07,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-07,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-08,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-08,media,1.1520833
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-08,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-08,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-09,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-09,media,1.35625
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-09,minimo,0.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-09,maximo,2.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-10,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-10,media,1.2006944
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-10,minimo,0.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-10,maximo,2.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-11,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-11,media,0.875
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-11,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-11,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-12,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-12,media,1.1506945
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-12,minimo,0.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-12,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-13,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-13,media,1.48125
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-13,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-13,maximo,2.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-14,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-14,media,1.4659722
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-14,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-14,maximo,4.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-15,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-15,media,1.2965277
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-15,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-15,maximo,2.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-16,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-16,media,1.1090277
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-16,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-16,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-17,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-17,media,1.4194444
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-17,minimo,0.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-17,maximo,2.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-18,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-18,media,1.3909723
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-18,minimo,0.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-18,maximo,2.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-19,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-19,media,1.6048611
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-19,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-19,maximo,5.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-20,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-20,media,2.5479167
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-20,minimo,0.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-20,maximo,7.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-21,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-21,media,2.94375
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-21,minimo,1.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-21,maximo,5.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-22,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-22,media,1.4423611
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-22,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-22,maximo,3.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-23,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-23,media,0.775
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-23,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-23,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-24,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-24,media,0.82708335
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-24,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-24,maximo,1.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-25,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-25,media,0.9444444
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-25,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-25,maximo,2.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-26,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-26,media,1.1805556
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-26,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-26,maximo,3.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-27,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-27,media,0.87083334
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-27,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-27,maximo,1.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-28,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-28,media,1.1583333
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-28,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-28,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-29,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-29,media,1.1784723
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-29,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-29,maximo,2.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-30,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-30,media,1.3409722
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-30,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-30,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-31,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-31,media,1.2520833
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-31,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-03-31,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-01,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-01,media,1.21875
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-01,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-01,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-02,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-02,media,1.1986111
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-02,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-02,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-03,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-03,media,1.2715278
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-03,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-03,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-04,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-04,media,1.2284722
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-04,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-04,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-05,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-05,media,1.21875
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-05,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-05,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-06,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-06,media,1.2659723
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-06,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-06,maximo,2.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-07,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-07,media,1.1201389
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-07,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-07,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-08,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-08,media,1.1201389
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-08,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-08,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-09,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-09,media,1.9048387
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-09,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-09,maximo,6.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-10,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-10,media,1.934
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-10,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-10,maximo,5.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-11,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-11,media,1.2452381
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-11,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-11,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-12,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-12,media,0.9026316
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-12,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-12,maximo,1.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-13,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-13,media,1.1852459
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-13,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-13,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-14,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-14,media,1.2413044
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-14,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-14,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-16,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-16,media,1.0181818
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-16,minimo,0.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-16,maximo,1.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-17,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-17,media,1.9590278
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-17,minimo,0.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-17,maximo,5.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-18,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-18,media,3.6902778
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-18,minimo,1.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-18,maximo,6.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-19,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-19,media,3.7444444
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-19,minimo,0.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-19,maximo,5.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-20,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-20,media,1.3506944
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-20,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-20,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-21,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-21,media,1.2618055
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-21,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-21,maximo,3.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-22,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-22,media,0.99375
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-22,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-22,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-23,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-23,media,1.1166667
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-23,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-23,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-24,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-24,media,1.1284722
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-24,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-24,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-25,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-25,media,0.8701389
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-25,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-25,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-26,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-26,media,0.72083336
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-26,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-26,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-27,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-27,media,1.0618056
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-27,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-27,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-28,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-28,media,1.0465277
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-28,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-28,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-29,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-29,media,1.0840278
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-29,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-29,maximo,2.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-30,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-30,media,1.0354167
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-30,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-04-30,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-01,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-01,media,1.2368056
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-01,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-01,maximo,2.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-02,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-02,media,0.9236111
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-02,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-02,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-03,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-03,media,1.8416667
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-03,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-03,maximo,3.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-04,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-04,media,1.2305555
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-04,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-04,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-05,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-05,media,0.9527778
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-05,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-05,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-06,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-06,media,0.8715278
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-06,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-06,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-07,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-07,media,0.88680553
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-07,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-07,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-08,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-08,media,1.6409723
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-08,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-08,maximo,3.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-09,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-09,media,1.3173611
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-09,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-09,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-10,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-10,media,0.7638889
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-10,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-10,maximo,1.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-11,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-11,media,1.6020833
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-11,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-11,maximo,4.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-12,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-12,media,1.1756945
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-12,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-12,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-13,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-13,media,1.0645833
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-13,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-13,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-14,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-14,media,1.1430556
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-14,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-14,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-15,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-15,media,1.075
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-15,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-15,maximo,2.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-16,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-16,media,1.0756944
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-16,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-16,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-17,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-17,media,1.1125
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-17,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-17,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-18,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-18,media,1.1430556
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-18,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-18,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-19,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-19,media,1.2027777
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-19,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-19,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-20,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-20,media,1.2680556
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-20,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-20,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-21,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-21,media,1.2180556
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-21,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-21,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-22,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-22,media,1.1895833
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-22,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-22,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-23,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-23,media,1.2472222
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-23,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-23,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-24,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-24,media,1.2263889
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-24,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-05-24,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-22,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-22,media,1.2611111
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-22,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-22,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-23,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-23,media,1.0006944
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-23,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-23,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-24,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-24,media,0.8784722
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-24,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-24,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-25,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-25,media,1.1534722
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-25,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-06-25,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-13,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-13,media,1.1049587
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-13,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-13,maximo,2.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-14,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-14,media,1.2069445
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-14,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-14,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-15,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-15,media,1.2760416
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-15,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-15,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-16,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-16,media,1.1805556
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-16,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-16,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-17,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-17,media,1.2381945
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-17,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-17,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-18,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-18,media,1.1909722
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-18,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-18,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-19,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-19,media,1.1868056
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-19,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-19,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-20,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-20,media,1.1777778
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-20,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-20,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-21,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-21,media,1.1847222
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-21,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-21,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-22,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-22,media,1.1013889
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-22,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-22,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-23,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-23,media,1.0729166
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-23,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-23,maximo,1.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-24,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-24,media,1.1645833
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-24,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-24,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-25,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-25,media,1.2458333
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-25,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-25,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-26,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-26,media,0.9534722
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-26,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-26,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-27,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-27,media,1.0166667
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-27,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-27,maximo,3.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-28,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-28,media,1.1770834
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-28,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-28,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-29,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-29,media,1.0948148
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-29,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-29,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-30,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-30,media,1.2916666
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-30,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-30,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-31,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-31,media,1.3194444
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-31,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-07-31,maximo,2.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-01,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-01,media,1.2159722
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-01,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-01,maximo,2.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-02,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-02,media,1.1847222
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-02,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-02,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-03,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-03,media,1.1833333
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-03,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-03,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-04,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-04,media,1.3180555
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-04,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-04,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-05,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-05,media,1.3180555
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-05,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-05,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-06,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-06,media,1.2548611
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-06,minimo,0.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-06,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-07,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-07,media,1.3305556
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-07,minimo,0.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-07,maximo,2.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-08,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-08,media,1.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-08,minimo,0.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-08,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-09,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-09,media,1.1680555
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-09,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-09,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-10,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-10,media,0.9701389
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-10,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-10,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-11,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-11,media,1.1576389
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-11,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-11,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-12,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-12,media,1.19375
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-12,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-12,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-13,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-13,media,1.3118056
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-13,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-13,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-14,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-14,media,1.2104167
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-14,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-14,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-15,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-15,media,1.20625
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-15,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-15,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-16,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-16,media,0.7895833
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-16,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-16,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-17,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-17,media,0.6527778
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-17,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-17,maximo,1.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-18,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-18,media,1.1118056
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-18,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-18,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-19,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-19,media,1.6354166
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-19,minimo,0.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-19,maximo,3.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-20,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-20,media,1.9604167
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-20,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-20,maximo,3.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-21,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-21,media,1.7208333
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-21,minimo,0.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-21,maximo,3.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-22,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-22,media,0.9611111
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-22,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-22,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-23,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-23,media,1.2638888
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-23,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-23,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-24,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-24,media,1.1472223
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-24,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-24,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-25,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-25,media,1.1479167
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-25,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-25,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-26,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-26,media,1.09375
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-26,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-26,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-27,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-27,media,0.97986114
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-27,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-27,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-28,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-28,media,1.0340278
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-28,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-28,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-29,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-29,media,1.2236111
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-29,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-29,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-30,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-30,media,1.1243056
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-30,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-30,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-31,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-31,media,1.2652777
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-31,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-08-31,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-01,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-01,media,1.3833333
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-01,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-01,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-02,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-02,media,1.3652778
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-02,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-02,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-03,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-03,media,1.1479167
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-03,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-03,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-04,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-04,media,1.1486111
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-04,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-04,maximo,1.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-05,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-05,media,1.2736111
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-05,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-05,maximo,3.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-06,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-06,media,1.7805556
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-06,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-06,maximo,3.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-07,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-07,media,1.2555555
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-07,minimo,0.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-07,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-08,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-08,media,1.4201388
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-08,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-08,maximo,2.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-09,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-09,media,1.4888889
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-09,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-09,maximo,2.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-10,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-10,media,1.1631944
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-10,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-10,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-11,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-11,media,0.7430556
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-11,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-11,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-12,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-12,media,1.0784723
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-12,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-12,maximo,1.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-13,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-13,media,1.2263889
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-13,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-13,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-14,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-14,media,1.5034722
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-14,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-14,maximo,2.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-15,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-15,media,1.3118056
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-15,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-15,maximo,2.4
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-16,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-16,media,2.2222223
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-16,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-16,maximo,4.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-17,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-17,media,1.05625
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-17,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-17,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-18,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-18,media,0.7652778
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-18,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-18,maximo,1.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-19,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-19,media,0.9013889
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-19,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-19,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-20,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-20,media,0.9625
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-20,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-20,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-21,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-21,media,1.0826389
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-21,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-21,maximo,2.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-22,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-22,media,1.0104166
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-22,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-22,maximo,2.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-23,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-23,media,1.2545139
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-23,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-23,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-24,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-24,media,1.3236111
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-24,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-24,maximo,2.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-25,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-25,media,1.1166667
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-25,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-25,maximo,3.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-26,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-26,media,1.2722223
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-26,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-26,maximo,4.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-27,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-27,media,0.8993056
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-27,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-27,maximo,2.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-28,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-28,media,1.1756945
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-28,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-28,maximo,2.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-29,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-29,media,0.76082474
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-29,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-09-29,maximo,1.9
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-10,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-10,media,1.1423612
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-10,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-10,maximo,2.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-11,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-11,media,1.9479166
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-11,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-11,maximo,4.2
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-12,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-12,media,0.73055553
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-12,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-12,maximo,1.6
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-13,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-13,media,0.82708335
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-13,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-13,maximo,1.5
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-14,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-14,media,0.95625
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-14,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-14,maximo,1.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-15,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-15,media,1.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-15,minimo,0.1
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-15,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-16,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-16,media,1.0972222
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-16,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-11-16,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-13,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-13,media,0.94305557
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-13,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-13,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-14,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-14,media,0.9166667
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-14,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-14,maximo,1.7
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-15,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-15,media,1.1319444
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-15,minimo,0.0
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-15,maximo,1.8
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-16,total,
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-16,media,1.1993055
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-16,minimo,0.3
+75,GUIATH,390,WSP,Velocidad del viento,2026-12-16,maximo,2.0
+75,GUIATH,392,TEMP,Temperatura,2026-01-01,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-01,media,11.140278
+75,GUIATH,392,TEMP,Temperatura,2026-01-01,minimo,8.4
+75,GUIATH,392,TEMP,Temperatura,2026-01-01,maximo,13.8
+75,GUIATH,392,TEMP,Temperatura,2026-01-02,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-02,media,10.274305
+75,GUIATH,392,TEMP,Temperatura,2026-01-02,minimo,8.4
+75,GUIATH,392,TEMP,Temperatura,2026-01-02,maximo,12.4
+75,GUIATH,392,TEMP,Temperatura,2026-01-03,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-03,media,10.731944
+75,GUIATH,392,TEMP,Temperatura,2026-01-03,minimo,8.5
+75,GUIATH,392,TEMP,Temperatura,2026-01-03,maximo,14.6
+75,GUIATH,392,TEMP,Temperatura,2026-01-04,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-04,media,12.381945
+75,GUIATH,392,TEMP,Temperatura,2026-01-04,minimo,8.4
+75,GUIATH,392,TEMP,Temperatura,2026-01-04,maximo,15.8
+75,GUIATH,392,TEMP,Temperatura,2026-01-05,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-05,media,10.242361
+75,GUIATH,392,TEMP,Temperatura,2026-01-05,minimo,6.7
+75,GUIATH,392,TEMP,Temperatura,2026-01-05,maximo,14.8
+75,GUIATH,392,TEMP,Temperatura,2026-01-06,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-06,media,8.045139
+75,GUIATH,392,TEMP,Temperatura,2026-01-06,minimo,4.9
+75,GUIATH,392,TEMP,Temperatura,2026-01-06,maximo,11.7
+75,GUIATH,392,TEMP,Temperatura,2026-01-07,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-07,media,7.311111
+75,GUIATH,392,TEMP,Temperatura,2026-01-07,minimo,3.0
+75,GUIATH,392,TEMP,Temperatura,2026-01-07,maximo,11.7
+75,GUIATH,392,TEMP,Temperatura,2026-01-08,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-08,media,7.7923613
+75,GUIATH,392,TEMP,Temperatura,2026-01-08,minimo,3.2
+75,GUIATH,392,TEMP,Temperatura,2026-01-08,maximo,13.5
+75,GUIATH,392,TEMP,Temperatura,2026-01-09,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-09,media,7.6770835
+75,GUIATH,392,TEMP,Temperatura,2026-01-09,minimo,4.0
+75,GUIATH,392,TEMP,Temperatura,2026-01-09,maximo,13.4
+75,GUIATH,392,TEMP,Temperatura,2026-01-10,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-10,media,7.4430556
+75,GUIATH,392,TEMP,Temperatura,2026-01-10,minimo,2.7
+75,GUIATH,392,TEMP,Temperatura,2026-01-10,maximo,12.2
+75,GUIATH,392,TEMP,Temperatura,2026-01-11,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-11,media,7.8951387
+75,GUIATH,392,TEMP,Temperatura,2026-01-11,minimo,3.4
+75,GUIATH,392,TEMP,Temperatura,2026-01-11,maximo,13.9
+75,GUIATH,392,TEMP,Temperatura,2026-01-12,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-12,media,9.263889
+75,GUIATH,392,TEMP,Temperatura,2026-01-12,minimo,3.3
+75,GUIATH,392,TEMP,Temperatura,2026-01-12,maximo,16.6
+75,GUIATH,392,TEMP,Temperatura,2026-01-13,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-13,media,10.06132
+75,GUIATH,392,TEMP,Temperatura,2026-01-13,minimo,7.2
+75,GUIATH,392,TEMP,Temperatura,2026-01-13,maximo,17.2
+75,GUIATH,392,TEMP,Temperatura,2026-01-14,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-14,media,8.0715275
+75,GUIATH,392,TEMP,Temperatura,2026-01-14,minimo,4.8
+75,GUIATH,392,TEMP,Temperatura,2026-01-14,maximo,12.5
+75,GUIATH,392,TEMP,Temperatura,2026-01-15,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-15,media,7.765278
+75,GUIATH,392,TEMP,Temperatura,2026-01-15,minimo,3.8
+75,GUIATH,392,TEMP,Temperatura,2026-01-15,maximo,10.7
+75,GUIATH,392,TEMP,Temperatura,2026-01-16,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-16,media,8.290972
+75,GUIATH,392,TEMP,Temperatura,2026-01-16,minimo,3.1
+75,GUIATH,392,TEMP,Temperatura,2026-01-16,maximo,14.7
+75,GUIATH,392,TEMP,Temperatura,2026-01-17,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-17,media,9.501389
+75,GUIATH,392,TEMP,Temperatura,2026-01-17,minimo,5.8
+75,GUIATH,392,TEMP,Temperatura,2026-01-17,maximo,15.4
+75,GUIATH,392,TEMP,Temperatura,2026-01-18,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-18,media,11.588195
+75,GUIATH,392,TEMP,Temperatura,2026-01-18,minimo,8.9
+75,GUIATH,392,TEMP,Temperatura,2026-01-18,maximo,17.1
+75,GUIATH,392,TEMP,Temperatura,2026-01-19,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-19,media,8.398611
+75,GUIATH,392,TEMP,Temperatura,2026-01-19,minimo,4.6
+75,GUIATH,392,TEMP,Temperatura,2026-01-19,maximo,11.7
+75,GUIATH,392,TEMP,Temperatura,2026-01-20,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-20,media,6.727083
+75,GUIATH,392,TEMP,Temperatura,2026-01-20,minimo,2.2
+75,GUIATH,392,TEMP,Temperatura,2026-01-20,maximo,12.2
+75,GUIATH,392,TEMP,Temperatura,2026-01-21,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-21,media,8.152083
+75,GUIATH,392,TEMP,Temperatura,2026-01-21,minimo,3.2
+75,GUIATH,392,TEMP,Temperatura,2026-01-21,maximo,14.0
+75,GUIATH,392,TEMP,Temperatura,2026-01-22,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-22,media,10.002778
+75,GUIATH,392,TEMP,Temperatura,2026-01-22,minimo,5.0
+75,GUIATH,392,TEMP,Temperatura,2026-01-22,maximo,15.2
+75,GUIATH,392,TEMP,Temperatura,2026-01-23,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-23,media,10.356944
+75,GUIATH,392,TEMP,Temperatura,2026-01-23,minimo,4.7
+75,GUIATH,392,TEMP,Temperatura,2026-01-23,maximo,17.8
+75,GUIATH,392,TEMP,Temperatura,2026-01-24,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-24,media,9.021528
+75,GUIATH,392,TEMP,Temperatura,2026-01-24,minimo,5.0
+75,GUIATH,392,TEMP,Temperatura,2026-01-24,maximo,12.8
+75,GUIATH,392,TEMP,Temperatura,2026-01-25,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-25,media,7.8381944
+75,GUIATH,392,TEMP,Temperatura,2026-01-25,minimo,3.0
+75,GUIATH,392,TEMP,Temperatura,2026-01-25,maximo,13.6
+75,GUIATH,392,TEMP,Temperatura,2026-01-26,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-26,media,8.527778
+75,GUIATH,392,TEMP,Temperatura,2026-01-26,minimo,2.0
+75,GUIATH,392,TEMP,Temperatura,2026-01-26,maximo,14.9
+75,GUIATH,392,TEMP,Temperatura,2026-01-27,total,
+75,GUIATH,392,TEMP,Temperatura,2026-01-27,media,10.491667
+75,GUIATH,392,TEMP,Temperatura,2026-01-27,minimo,3.7
+75,GUIATH,392,TEMP,Temperatura,2026-01-27,maximo,15.9
+75,GUIATH,392,TEMP,Temperatura,2026-03-01,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-01,media,4.1666665
+75,GUIATH,392,TEMP,Temperatura,2026-03-01,minimo,3.7
+75,GUIATH,392,TEMP,Temperatura,2026-03-01,maximo,4.4
+75,GUIATH,392,TEMP,Temperatura,2026-03-02,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-02,media,9.733334
+75,GUIATH,392,TEMP,Temperatura,2026-03-02,minimo,3.4
+75,GUIATH,392,TEMP,Temperatura,2026-03-02,maximo,17.6
+75,GUIATH,392,TEMP,Temperatura,2026-03-03,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-03,media,7.5118055
+75,GUIATH,392,TEMP,Temperatura,2026-03-03,minimo,5.5
+75,GUIATH,392,TEMP,Temperatura,2026-03-03,maximo,11.0
+75,GUIATH,392,TEMP,Temperatura,2026-03-04,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-04,media,9.302083
+75,GUIATH,392,TEMP,Temperatura,2026-03-04,minimo,3.9
+75,GUIATH,392,TEMP,Temperatura,2026-03-04,maximo,14.3
+75,GUIATH,392,TEMP,Temperatura,2026-03-05,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-05,media,8.271528
+75,GUIATH,392,TEMP,Temperatura,2026-03-05,minimo,5.1
+75,GUIATH,392,TEMP,Temperatura,2026-03-05,maximo,13.1
+75,GUIATH,392,TEMP,Temperatura,2026-03-06,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-06,media,7.803472
+75,GUIATH,392,TEMP,Temperatura,2026-03-06,minimo,4.7
+75,GUIATH,392,TEMP,Temperatura,2026-03-06,maximo,11.8
+75,GUIATH,392,TEMP,Temperatura,2026-03-07,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-07,media,7.8548613
+75,GUIATH,392,TEMP,Temperatura,2026-03-07,minimo,5.9
+75,GUIATH,392,TEMP,Temperatura,2026-03-07,maximo,10.4
+75,GUIATH,392,TEMP,Temperatura,2026-03-08,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-08,media,8.048611
+75,GUIATH,392,TEMP,Temperatura,2026-03-08,minimo,4.7
+75,GUIATH,392,TEMP,Temperatura,2026-03-08,maximo,11.3
+75,GUIATH,392,TEMP,Temperatura,2026-03-09,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-09,media,8.34375
+75,GUIATH,392,TEMP,Temperatura,2026-03-09,minimo,3.5
+75,GUIATH,392,TEMP,Temperatura,2026-03-09,maximo,13.1
+75,GUIATH,392,TEMP,Temperatura,2026-03-10,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-10,media,7.947222
+75,GUIATH,392,TEMP,Temperatura,2026-03-10,minimo,3.3
+75,GUIATH,392,TEMP,Temperatura,2026-03-10,maximo,12.8
+75,GUIATH,392,TEMP,Temperatura,2026-03-11,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-11,media,7.8569446
+75,GUIATH,392,TEMP,Temperatura,2026-03-11,minimo,4.0
+75,GUIATH,392,TEMP,Temperatura,2026-03-11,maximo,11.2
+75,GUIATH,392,TEMP,Temperatura,2026-03-12,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-12,media,8.246528
+75,GUIATH,392,TEMP,Temperatura,2026-03-12,minimo,4.5
+75,GUIATH,392,TEMP,Temperatura,2026-03-12,maximo,12.9
+75,GUIATH,392,TEMP,Temperatura,2026-03-13,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-13,media,12.275695
+75,GUIATH,392,TEMP,Temperatura,2026-03-13,minimo,5.3
+75,GUIATH,392,TEMP,Temperatura,2026-03-13,maximo,18.6
+75,GUIATH,392,TEMP,Temperatura,2026-03-14,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-14,media,13.284028
+75,GUIATH,392,TEMP,Temperatura,2026-03-14,minimo,7.7
+75,GUIATH,392,TEMP,Temperatura,2026-03-14,maximo,18.5
+75,GUIATH,392,TEMP,Temperatura,2026-03-15,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-15,media,10.499306
+75,GUIATH,392,TEMP,Temperatura,2026-03-15,minimo,4.3
+75,GUIATH,392,TEMP,Temperatura,2026-03-15,maximo,16.7
+75,GUIATH,392,TEMP,Temperatura,2026-03-16,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-16,media,9.861111
+75,GUIATH,392,TEMP,Temperatura,2026-03-16,minimo,5.6
+75,GUIATH,392,TEMP,Temperatura,2026-03-16,maximo,16.1
+75,GUIATH,392,TEMP,Temperatura,2026-03-17,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-17,media,9.977083
+75,GUIATH,392,TEMP,Temperatura,2026-03-17,minimo,5.5
+75,GUIATH,392,TEMP,Temperatura,2026-03-17,maximo,15.8
+75,GUIATH,392,TEMP,Temperatura,2026-03-18,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-18,media,8.2
+75,GUIATH,392,TEMP,Temperatura,2026-03-18,minimo,4.5
+75,GUIATH,392,TEMP,Temperatura,2026-03-18,maximo,10.5
+75,GUIATH,392,TEMP,Temperatura,2026-03-19,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-19,media,7.1840277
+75,GUIATH,392,TEMP,Temperatura,2026-03-19,minimo,4.8
+75,GUIATH,392,TEMP,Temperatura,2026-03-19,maximo,11.2
+75,GUIATH,392,TEMP,Temperatura,2026-03-20,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-20,media,8.915972
+75,GUIATH,392,TEMP,Temperatura,2026-03-20,minimo,4.9
+75,GUIATH,392,TEMP,Temperatura,2026-03-20,maximo,10.7
+75,GUIATH,392,TEMP,Temperatura,2026-03-21,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-21,media,9.394444
+75,GUIATH,392,TEMP,Temperatura,2026-03-21,minimo,7.7
+75,GUIATH,392,TEMP,Temperatura,2026-03-21,maximo,10.6
+75,GUIATH,392,TEMP,Temperatura,2026-03-22,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-22,media,9.202778
+75,GUIATH,392,TEMP,Temperatura,2026-03-22,minimo,6.9
+75,GUIATH,392,TEMP,Temperatura,2026-03-22,maximo,11.9
+75,GUIATH,392,TEMP,Temperatura,2026-03-23,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-23,media,9.234722
+75,GUIATH,392,TEMP,Temperatura,2026-03-23,minimo,5.4
+75,GUIATH,392,TEMP,Temperatura,2026-03-23,maximo,13.0
+75,GUIATH,392,TEMP,Temperatura,2026-03-24,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-24,media,9.64375
+75,GUIATH,392,TEMP,Temperatura,2026-03-24,minimo,6.7
+75,GUIATH,392,TEMP,Temperatura,2026-03-24,maximo,14.6
+75,GUIATH,392,TEMP,Temperatura,2026-03-25,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-25,media,11.184722
+75,GUIATH,392,TEMP,Temperatura,2026-03-25,minimo,8.2
+75,GUIATH,392,TEMP,Temperatura,2026-03-25,maximo,16.3
+75,GUIATH,392,TEMP,Temperatura,2026-03-26,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-26,media,11.231944
+75,GUIATH,392,TEMP,Temperatura,2026-03-26,minimo,7.0
+75,GUIATH,392,TEMP,Temperatura,2026-03-26,maximo,16.1
+75,GUIATH,392,TEMP,Temperatura,2026-03-27,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-27,media,8.779861
+75,GUIATH,392,TEMP,Temperatura,2026-03-27,minimo,5.1
+75,GUIATH,392,TEMP,Temperatura,2026-03-27,maximo,11.7
+75,GUIATH,392,TEMP,Temperatura,2026-03-28,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-28,media,9.094444
+75,GUIATH,392,TEMP,Temperatura,2026-03-28,minimo,4.3
+75,GUIATH,392,TEMP,Temperatura,2026-03-28,maximo,15.2
+75,GUIATH,392,TEMP,Temperatura,2026-03-29,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-29,media,9.952084
+75,GUIATH,392,TEMP,Temperatura,2026-03-29,minimo,5.0
+75,GUIATH,392,TEMP,Temperatura,2026-03-29,maximo,15.2
+75,GUIATH,392,TEMP,Temperatura,2026-03-30,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-30,media,10.551389
+75,GUIATH,392,TEMP,Temperatura,2026-03-30,minimo,4.8
+75,GUIATH,392,TEMP,Temperatura,2026-03-30,maximo,16.2
+75,GUIATH,392,TEMP,Temperatura,2026-03-31,total,
+75,GUIATH,392,TEMP,Temperatura,2026-03-31,media,12.169444
+75,GUIATH,392,TEMP,Temperatura,2026-03-31,minimo,4.4
+75,GUIATH,392,TEMP,Temperatura,2026-03-31,maximo,19.9
+75,GUIATH,392,TEMP,Temperatura,2026-04-01,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-01,media,16.429167
+75,GUIATH,392,TEMP,Temperatura,2026-04-01,minimo,11.5
+75,GUIATH,392,TEMP,Temperatura,2026-04-01,maximo,21.7
+75,GUIATH,392,TEMP,Temperatura,2026-04-02,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-02,media,15.625694
+75,GUIATH,392,TEMP,Temperatura,2026-04-02,minimo,10.2
+75,GUIATH,392,TEMP,Temperatura,2026-04-02,maximo,21.6
+75,GUIATH,392,TEMP,Temperatura,2026-04-03,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-03,media,14.90625
+75,GUIATH,392,TEMP,Temperatura,2026-04-03,minimo,9.8
+75,GUIATH,392,TEMP,Temperatura,2026-04-03,maximo,23.0
+75,GUIATH,392,TEMP,Temperatura,2026-04-04,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-04,media,15.325
+75,GUIATH,392,TEMP,Temperatura,2026-04-04,minimo,10.8
+75,GUIATH,392,TEMP,Temperatura,2026-04-04,maximo,19.8
+75,GUIATH,392,TEMP,Temperatura,2026-04-05,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-05,media,15.583333
+75,GUIATH,392,TEMP,Temperatura,2026-04-05,minimo,10.3
+75,GUIATH,392,TEMP,Temperatura,2026-04-05,maximo,20.6
+75,GUIATH,392,TEMP,Temperatura,2026-04-06,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-06,media,14.568055
+75,GUIATH,392,TEMP,Temperatura,2026-04-06,minimo,9.2
+75,GUIATH,392,TEMP,Temperatura,2026-04-06,maximo,19.8
+75,GUIATH,392,TEMP,Temperatura,2026-04-07,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-07,media,10.895833
+75,GUIATH,392,TEMP,Temperatura,2026-04-07,minimo,7.2
+75,GUIATH,392,TEMP,Temperatura,2026-04-07,maximo,16.5
+75,GUIATH,392,TEMP,Temperatura,2026-04-08,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-08,media,8.735416
+75,GUIATH,392,TEMP,Temperatura,2026-04-08,minimo,4.9
+75,GUIATH,392,TEMP,Temperatura,2026-04-08,maximo,12.5
+75,GUIATH,392,TEMP,Temperatura,2026-04-09,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-09,media,7.996774
+75,GUIATH,392,TEMP,Temperatura,2026-04-09,minimo,4.1
+75,GUIATH,392,TEMP,Temperatura,2026-04-09,maximo,16.2
+75,GUIATH,392,TEMP,Temperatura,2026-04-10,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-10,media,10.26
+75,GUIATH,392,TEMP,Temperatura,2026-04-10,minimo,5.0
+75,GUIATH,392,TEMP,Temperatura,2026-04-10,maximo,16.9
+75,GUIATH,392,TEMP,Temperatura,2026-04-11,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-11,media,12.37619
+75,GUIATH,392,TEMP,Temperatura,2026-04-11,minimo,7.9
+75,GUIATH,392,TEMP,Temperatura,2026-04-11,maximo,16.0
+75,GUIATH,392,TEMP,Temperatura,2026-04-12,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-12,media,9.5
+75,GUIATH,392,TEMP,Temperatura,2026-04-12,minimo,7.6
+75,GUIATH,392,TEMP,Temperatura,2026-04-12,maximo,11.7
+75,GUIATH,392,TEMP,Temperatura,2026-04-13,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-13,media,9.098361
+75,GUIATH,392,TEMP,Temperatura,2026-04-13,minimo,3.0
+75,GUIATH,392,TEMP,Temperatura,2026-04-13,maximo,15.7
+75,GUIATH,392,TEMP,Temperatura,2026-04-14,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-14,media,10.3
+75,GUIATH,392,TEMP,Temperatura,2026-04-14,minimo,4.1
+75,GUIATH,392,TEMP,Temperatura,2026-04-14,maximo,16.5
+75,GUIATH,392,TEMP,Temperatura,2026-04-16,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-16,media,15.145454
+75,GUIATH,392,TEMP,Temperatura,2026-04-16,minimo,14.6
+75,GUIATH,392,TEMP,Temperatura,2026-04-16,maximo,16.9
+75,GUIATH,392,TEMP,Temperatura,2026-04-17,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-17,media,20.726389
+75,GUIATH,392,TEMP,Temperatura,2026-04-17,minimo,12.7
+75,GUIATH,392,TEMP,Temperatura,2026-04-17,maximo,26.2
+75,GUIATH,392,TEMP,Temperatura,2026-04-18,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-18,media,23.427778
+75,GUIATH,392,TEMP,Temperatura,2026-04-18,minimo,20.9
+75,GUIATH,392,TEMP,Temperatura,2026-04-18,maximo,26.1
+75,GUIATH,392,TEMP,Temperatura,2026-04-19,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-19,media,22.620832
+75,GUIATH,392,TEMP,Temperatura,2026-04-19,minimo,14.3
+75,GUIATH,392,TEMP,Temperatura,2026-04-19,maximo,26.3
+75,GUIATH,392,TEMP,Temperatura,2026-04-20,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-20,media,14.405556
+75,GUIATH,392,TEMP,Temperatura,2026-04-20,minimo,7.6
+75,GUIATH,392,TEMP,Temperatura,2026-04-20,maximo,21.0
+75,GUIATH,392,TEMP,Temperatura,2026-04-21,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-21,media,11.257639
+75,GUIATH,392,TEMP,Temperatura,2026-04-21,minimo,6.1
+75,GUIATH,392,TEMP,Temperatura,2026-04-21,maximo,16.6
+75,GUIATH,392,TEMP,Temperatura,2026-04-22,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-22,media,10.2277775
+75,GUIATH,392,TEMP,Temperatura,2026-04-22,minimo,6.1
+75,GUIATH,392,TEMP,Temperatura,2026-04-22,maximo,15.4
+75,GUIATH,392,TEMP,Temperatura,2026-04-23,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-23,media,10.349305
+75,GUIATH,392,TEMP,Temperatura,2026-04-23,minimo,5.5
+75,GUIATH,392,TEMP,Temperatura,2026-04-23,maximo,15.7
+75,GUIATH,392,TEMP,Temperatura,2026-04-24,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-24,media,10.8527775
+75,GUIATH,392,TEMP,Temperatura,2026-04-24,minimo,5.3
+75,GUIATH,392,TEMP,Temperatura,2026-04-24,maximo,17.0
+75,GUIATH,392,TEMP,Temperatura,2026-04-25,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-25,media,10.316667
+75,GUIATH,392,TEMP,Temperatura,2026-04-25,minimo,6.4
+75,GUIATH,392,TEMP,Temperatura,2026-04-25,maximo,14.2
+75,GUIATH,392,TEMP,Temperatura,2026-04-26,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-26,media,10.216666
+75,GUIATH,392,TEMP,Temperatura,2026-04-26,minimo,7.5
+75,GUIATH,392,TEMP,Temperatura,2026-04-26,maximo,14.3
+75,GUIATH,392,TEMP,Temperatura,2026-04-27,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-27,media,10.730556
+75,GUIATH,392,TEMP,Temperatura,2026-04-27,minimo,5.7
+75,GUIATH,392,TEMP,Temperatura,2026-04-27,maximo,15.6
+75,GUIATH,392,TEMP,Temperatura,2026-04-28,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-28,media,10.974305
+75,GUIATH,392,TEMP,Temperatura,2026-04-28,minimo,6.9
+75,GUIATH,392,TEMP,Temperatura,2026-04-28,maximo,15.3
+75,GUIATH,392,TEMP,Temperatura,2026-04-29,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-29,media,10.110416
+75,GUIATH,392,TEMP,Temperatura,2026-04-29,minimo,5.7
+75,GUIATH,392,TEMP,Temperatura,2026-04-29,maximo,13.5
+75,GUIATH,392,TEMP,Temperatura,2026-04-30,total,
+75,GUIATH,392,TEMP,Temperatura,2026-04-30,media,10.43125
+75,GUIATH,392,TEMP,Temperatura,2026-04-30,minimo,5.2
+75,GUIATH,392,TEMP,Temperatura,2026-04-30,maximo,16.2
+75,GUIATH,392,TEMP,Temperatura,2026-05-01,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-01,media,12.0222225
+75,GUIATH,392,TEMP,Temperatura,2026-05-01,minimo,6.4
+75,GUIATH,392,TEMP,Temperatura,2026-05-01,maximo,17.6
+75,GUIATH,392,TEMP,Temperatura,2026-05-02,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-02,media,11.300694
+75,GUIATH,392,TEMP,Temperatura,2026-05-02,minimo,6.1
+75,GUIATH,392,TEMP,Temperatura,2026-05-02,maximo,16.9
+75,GUIATH,392,TEMP,Temperatura,2026-05-03,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-03,media,14.168056
+75,GUIATH,392,TEMP,Temperatura,2026-05-03,minimo,11.0
+75,GUIATH,392,TEMP,Temperatura,2026-05-03,maximo,19.1
+75,GUIATH,392,TEMP,Temperatura,2026-05-04,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-04,media,14.883333
+75,GUIATH,392,TEMP,Temperatura,2026-05-04,minimo,9.3
+75,GUIATH,392,TEMP,Temperatura,2026-05-04,maximo,20.8
+75,GUIATH,392,TEMP,Temperatura,2026-05-05,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-05,media,14.893056
+75,GUIATH,392,TEMP,Temperatura,2026-05-05,minimo,11.5
+75,GUIATH,392,TEMP,Temperatura,2026-05-05,maximo,20.2
+75,GUIATH,392,TEMP,Temperatura,2026-05-06,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-06,media,12.298611
+75,GUIATH,392,TEMP,Temperatura,2026-05-06,minimo,9.8
+75,GUIATH,392,TEMP,Temperatura,2026-05-06,maximo,17.2
+75,GUIATH,392,TEMP,Temperatura,2026-05-07,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-07,media,11.286111
+75,GUIATH,392,TEMP,Temperatura,2026-05-07,minimo,6.8
+75,GUIATH,392,TEMP,Temperatura,2026-05-07,maximo,16.3
+75,GUIATH,392,TEMP,Temperatura,2026-05-08,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-08,media,11.729861
+75,GUIATH,392,TEMP,Temperatura,2026-05-08,minimo,7.0
+75,GUIATH,392,TEMP,Temperatura,2026-05-08,maximo,16.9
+75,GUIATH,392,TEMP,Temperatura,2026-05-09,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-09,media,11.542361
+75,GUIATH,392,TEMP,Temperatura,2026-05-09,minimo,5.2
+75,GUIATH,392,TEMP,Temperatura,2026-05-09,maximo,17.4
+75,GUIATH,392,TEMP,Temperatura,2026-05-10,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-10,media,10.709028
+75,GUIATH,392,TEMP,Temperatura,2026-05-10,minimo,7.2
+75,GUIATH,392,TEMP,Temperatura,2026-05-10,maximo,12.9
+75,GUIATH,392,TEMP,Temperatura,2026-05-11,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-11,media,11.527778
+75,GUIATH,392,TEMP,Temperatura,2026-05-11,minimo,5.9
+75,GUIATH,392,TEMP,Temperatura,2026-05-11,maximo,17.5
+75,GUIATH,392,TEMP,Temperatura,2026-05-12,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-12,media,10.953472
+75,GUIATH,392,TEMP,Temperatura,2026-05-12,minimo,5.9
+75,GUIATH,392,TEMP,Temperatura,2026-05-12,maximo,16.5
+75,GUIATH,392,TEMP,Temperatura,2026-05-13,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-13,media,10.086111
+75,GUIATH,392,TEMP,Temperatura,2026-05-13,minimo,5.0
+75,GUIATH,392,TEMP,Temperatura,2026-05-13,maximo,14.4
+75,GUIATH,392,TEMP,Temperatura,2026-05-14,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-14,media,10.358334
+75,GUIATH,392,TEMP,Temperatura,2026-05-14,minimo,6.0
+75,GUIATH,392,TEMP,Temperatura,2026-05-14,maximo,14.6
+75,GUIATH,392,TEMP,Temperatura,2026-05-15,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-15,media,10.242361
+75,GUIATH,392,TEMP,Temperatura,2026-05-15,minimo,5.5
+75,GUIATH,392,TEMP,Temperatura,2026-05-15,maximo,15.4
+75,GUIATH,392,TEMP,Temperatura,2026-05-16,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-16,media,10.340972
+75,GUIATH,392,TEMP,Temperatura,2026-05-16,minimo,5.4
+75,GUIATH,392,TEMP,Temperatura,2026-05-16,maximo,13.4
+75,GUIATH,392,TEMP,Temperatura,2026-05-17,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-17,media,10.934722
+75,GUIATH,392,TEMP,Temperatura,2026-05-17,minimo,6.3
+75,GUIATH,392,TEMP,Temperatura,2026-05-17,maximo,14.9
+75,GUIATH,392,TEMP,Temperatura,2026-05-18,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-18,media,10.874306
+75,GUIATH,392,TEMP,Temperatura,2026-05-18,minimo,6.2
+75,GUIATH,392,TEMP,Temperatura,2026-05-18,maximo,15.7
+75,GUIATH,392,TEMP,Temperatura,2026-05-19,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-19,media,11.877778
+75,GUIATH,392,TEMP,Temperatura,2026-05-19,minimo,4.7
+75,GUIATH,392,TEMP,Temperatura,2026-05-19,maximo,18.3
+75,GUIATH,392,TEMP,Temperatura,2026-05-20,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-20,media,15.706944
+75,GUIATH,392,TEMP,Temperatura,2026-05-20,minimo,9.2
+75,GUIATH,392,TEMP,Temperatura,2026-05-20,maximo,21.9
+75,GUIATH,392,TEMP,Temperatura,2026-05-21,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-21,media,17.447222
+75,GUIATH,392,TEMP,Temperatura,2026-05-21,minimo,10.3
+75,GUIATH,392,TEMP,Temperatura,2026-05-21,maximo,22.4
+75,GUIATH,392,TEMP,Temperatura,2026-05-22,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-22,media,17.721527
+75,GUIATH,392,TEMP,Temperatura,2026-05-22,minimo,11.3
+75,GUIATH,392,TEMP,Temperatura,2026-05-22,maximo,24.2
+75,GUIATH,392,TEMP,Temperatura,2026-05-23,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-23,media,20.041666
+75,GUIATH,392,TEMP,Temperatura,2026-05-23,minimo,13.1
+75,GUIATH,392,TEMP,Temperatura,2026-05-23,maximo,26.7
+75,GUIATH,392,TEMP,Temperatura,2026-05-24,total,
+75,GUIATH,392,TEMP,Temperatura,2026-05-24,media,19.45
+75,GUIATH,392,TEMP,Temperatura,2026-05-24,minimo,10.5
+75,GUIATH,392,TEMP,Temperatura,2026-05-24,maximo,26.9
+75,GUIATH,392,TEMP,Temperatura,2026-06-22,total,
+75,GUIATH,392,TEMP,Temperatura,2026-06-22,media,18.961111
+75,GUIATH,392,TEMP,Temperatura,2026-06-22,minimo,12.9
+75,GUIATH,392,TEMP,Temperatura,2026-06-22,maximo,26.0
+75,GUIATH,392,TEMP,Temperatura,2026-06-23,total,
+75,GUIATH,392,TEMP,Temperatura,2026-06-23,media,16.046528
+75,GUIATH,392,TEMP,Temperatura,2026-06-23,minimo,12.3
+75,GUIATH,392,TEMP,Temperatura,2026-06-23,maximo,22.2
+75,GUIATH,392,TEMP,Temperatura,2026-06-24,total,
+75,GUIATH,392,TEMP,Temperatura,2026-06-24,media,14.501389
+75,GUIATH,392,TEMP,Temperatura,2026-06-24,minimo,9.3
+75,GUIATH,392,TEMP,Temperatura,2026-06-24,maximo,19.1
+75,GUIATH,392,TEMP,Temperatura,2026-06-25,total,
+75,GUIATH,392,TEMP,Temperatura,2026-06-25,media,15.613889
+75,GUIATH,392,TEMP,Temperatura,2026-06-25,minimo,9.1
+75,GUIATH,392,TEMP,Temperatura,2026-06-25,maximo,21.9
+75,GUIATH,392,TEMP,Temperatura,2026-07-13,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-13,media,15.223967
+75,GUIATH,392,TEMP,Temperatura,2026-07-13,minimo,7.8
+75,GUIATH,392,TEMP,Temperatura,2026-07-13,maximo,20.6
+75,GUIATH,392,TEMP,Temperatura,2026-07-14,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-14,media,18.490278
+75,GUIATH,392,TEMP,Temperatura,2026-07-14,minimo,10.4
+75,GUIATH,392,TEMP,Temperatura,2026-07-14,maximo,24.5
+75,GUIATH,392,TEMP,Temperatura,2026-07-15,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-15,media,23.777082
+75,GUIATH,392,TEMP,Temperatura,2026-07-15,minimo,17.6
+75,GUIATH,392,TEMP,Temperatura,2026-07-15,maximo,30.1
+75,GUIATH,392,TEMP,Temperatura,2026-07-16,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-16,media,23.302084
+75,GUIATH,392,TEMP,Temperatura,2026-07-16,minimo,17.6
+75,GUIATH,392,TEMP,Temperatura,2026-07-16,maximo,28.8
+75,GUIATH,392,TEMP,Temperatura,2026-07-17,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-17,media,22.13889
+75,GUIATH,392,TEMP,Temperatura,2026-07-17,minimo,17.8
+75,GUIATH,392,TEMP,Temperatura,2026-07-17,maximo,27.9
+75,GUIATH,392,TEMP,Temperatura,2026-07-18,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-18,media,21.988194
+75,GUIATH,392,TEMP,Temperatura,2026-07-18,minimo,17.4
+75,GUIATH,392,TEMP,Temperatura,2026-07-18,maximo,27.4
+75,GUIATH,392,TEMP,Temperatura,2026-07-19,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-19,media,23.20486
+75,GUIATH,392,TEMP,Temperatura,2026-07-19,minimo,17.5
+75,GUIATH,392,TEMP,Temperatura,2026-07-19,maximo,29.4
+75,GUIATH,392,TEMP,Temperatura,2026-07-20,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-20,media,22.94861
+75,GUIATH,392,TEMP,Temperatura,2026-07-20,minimo,17.4
+75,GUIATH,392,TEMP,Temperatura,2026-07-20,maximo,30.1
+75,GUIATH,392,TEMP,Temperatura,2026-07-21,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-21,media,20.340279
+75,GUIATH,392,TEMP,Temperatura,2026-07-21,minimo,16.1
+75,GUIATH,392,TEMP,Temperatura,2026-07-21,maximo,25.1
+75,GUIATH,392,TEMP,Temperatura,2026-07-22,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-22,media,22.497917
+75,GUIATH,392,TEMP,Temperatura,2026-07-22,minimo,16.9
+75,GUIATH,392,TEMP,Temperatura,2026-07-22,maximo,27.8
+75,GUIATH,392,TEMP,Temperatura,2026-07-23,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-23,media,25.029167
+75,GUIATH,392,TEMP,Temperatura,2026-07-23,minimo,19.9
+75,GUIATH,392,TEMP,Temperatura,2026-07-23,maximo,31.0
+75,GUIATH,392,TEMP,Temperatura,2026-07-24,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-24,media,25.274305
+75,GUIATH,392,TEMP,Temperatura,2026-07-24,minimo,20.1
+75,GUIATH,392,TEMP,Temperatura,2026-07-24,maximo,31.3
+75,GUIATH,392,TEMP,Temperatura,2026-07-25,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-25,media,20.627777
+75,GUIATH,392,TEMP,Temperatura,2026-07-25,minimo,14.5
+75,GUIATH,392,TEMP,Temperatura,2026-07-25,maximo,27.3
+75,GUIATH,392,TEMP,Temperatura,2026-07-26,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-26,media,17.349306
+75,GUIATH,392,TEMP,Temperatura,2026-07-26,minimo,10.8
+75,GUIATH,392,TEMP,Temperatura,2026-07-26,maximo,22.9
+75,GUIATH,392,TEMP,Temperatura,2026-07-27,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-27,media,16.661806
+75,GUIATH,392,TEMP,Temperatura,2026-07-27,minimo,10.6
+75,GUIATH,392,TEMP,Temperatura,2026-07-27,maximo,23.5
+75,GUIATH,392,TEMP,Temperatura,2026-07-28,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-28,media,18.845139
+75,GUIATH,392,TEMP,Temperatura,2026-07-28,minimo,11.7
+75,GUIATH,392,TEMP,Temperatura,2026-07-28,maximo,24.4
+75,GUIATH,392,TEMP,Temperatura,2026-07-29,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-29,media,24.85
+75,GUIATH,392,TEMP,Temperatura,2026-07-29,minimo,17.8
+75,GUIATH,392,TEMP,Temperatura,2026-07-29,maximo,32.6
+75,GUIATH,392,TEMP,Temperatura,2026-07-30,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-30,media,29.48611
+75,GUIATH,392,TEMP,Temperatura,2026-07-30,minimo,23.2
+75,GUIATH,392,TEMP,Temperatura,2026-07-30,maximo,37.5
+75,GUIATH,392,TEMP,Temperatura,2026-07-31,total,
+75,GUIATH,392,TEMP,Temperatura,2026-07-31,media,29.472221
+75,GUIATH,392,TEMP,Temperatura,2026-07-31,minimo,22.5
+75,GUIATH,392,TEMP,Temperatura,2026-07-31,maximo,37.3
+75,GUIATH,392,TEMP,Temperatura,2026-08-01,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-01,media,30.336805
+75,GUIATH,392,TEMP,Temperatura,2026-08-01,minimo,24.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-01,maximo,36.3
+75,GUIATH,392,TEMP,Temperatura,2026-08-02,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-02,media,30.277082
+75,GUIATH,392,TEMP,Temperatura,2026-08-02,minimo,23.7
+75,GUIATH,392,TEMP,Temperatura,2026-08-02,maximo,36.3
+75,GUIATH,392,TEMP,Temperatura,2026-08-03,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-03,media,31.188194
+75,GUIATH,392,TEMP,Temperatura,2026-08-03,minimo,24.9
+75,GUIATH,392,TEMP,Temperatura,2026-08-03,maximo,37.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-04,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-04,media,30.998611
+75,GUIATH,392,TEMP,Temperatura,2026-08-04,minimo,24.7
+75,GUIATH,392,TEMP,Temperatura,2026-08-04,maximo,36.6
+75,GUIATH,392,TEMP,Temperatura,2026-08-05,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-05,media,30.67639
+75,GUIATH,392,TEMP,Temperatura,2026-08-05,minimo,25.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-05,maximo,35.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-06,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-06,media,27.7875
+75,GUIATH,392,TEMP,Temperatura,2026-08-06,minimo,22.7
+75,GUIATH,392,TEMP,Temperatura,2026-08-06,maximo,33.2
+75,GUIATH,392,TEMP,Temperatura,2026-08-07,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-07,media,26.409027
+75,GUIATH,392,TEMP,Temperatura,2026-08-07,minimo,21.7
+75,GUIATH,392,TEMP,Temperatura,2026-08-07,maximo,32.5
+75,GUIATH,392,TEMP,Temperatura,2026-08-08,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-08,media,25.82986
+75,GUIATH,392,TEMP,Temperatura,2026-08-08,minimo,20.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-08,maximo,32.8
+75,GUIATH,392,TEMP,Temperatura,2026-08-09,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-09,media,22.271528
+75,GUIATH,392,TEMP,Temperatura,2026-08-09,minimo,16.5
+75,GUIATH,392,TEMP,Temperatura,2026-08-09,maximo,28.2
+75,GUIATH,392,TEMP,Temperatura,2026-08-10,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-10,media,18.481945
+75,GUIATH,392,TEMP,Temperatura,2026-08-10,minimo,11.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-10,maximo,24.2
+75,GUIATH,392,TEMP,Temperatura,2026-08-11,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-11,media,18.29514
+75,GUIATH,392,TEMP,Temperatura,2026-08-11,minimo,10.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-11,maximo,23.6
+75,GUIATH,392,TEMP,Temperatura,2026-08-12,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-12,media,22.365278
+75,GUIATH,392,TEMP,Temperatura,2026-08-12,minimo,12.3
+75,GUIATH,392,TEMP,Temperatura,2026-08-12,maximo,28.1
+75,GUIATH,392,TEMP,Temperatura,2026-08-13,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-13,media,26.734722
+75,GUIATH,392,TEMP,Temperatura,2026-08-13,minimo,19.8
+75,GUIATH,392,TEMP,Temperatura,2026-08-13,maximo,32.8
+75,GUIATH,392,TEMP,Temperatura,2026-08-14,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-14,media,27.109722
+75,GUIATH,392,TEMP,Temperatura,2026-08-14,minimo,21.1
+75,GUIATH,392,TEMP,Temperatura,2026-08-14,maximo,34.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-15,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-15,media,20.532639
+75,GUIATH,392,TEMP,Temperatura,2026-08-15,minimo,15.9
+75,GUIATH,392,TEMP,Temperatura,2026-08-15,maximo,29.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-16,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-16,media,16.161806
+75,GUIATH,392,TEMP,Temperatura,2026-08-16,minimo,11.6
+75,GUIATH,392,TEMP,Temperatura,2026-08-16,maximo,19.8
+75,GUIATH,392,TEMP,Temperatura,2026-08-17,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-17,media,16.265278
+75,GUIATH,392,TEMP,Temperatura,2026-08-17,minimo,12.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-17,maximo,21.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-18,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-18,media,17.445833
+75,GUIATH,392,TEMP,Temperatura,2026-08-18,minimo,11.3
+75,GUIATH,392,TEMP,Temperatura,2026-08-18,maximo,23.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-19,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-19,media,20.75
+75,GUIATH,392,TEMP,Temperatura,2026-08-19,minimo,13.5
+75,GUIATH,392,TEMP,Temperatura,2026-08-19,maximo,26.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-20,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-20,media,21.943056
+75,GUIATH,392,TEMP,Temperatura,2026-08-20,minimo,17.7
+75,GUIATH,392,TEMP,Temperatura,2026-08-20,maximo,27.2
+75,GUIATH,392,TEMP,Temperatura,2026-08-21,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-21,media,19.452084
+75,GUIATH,392,TEMP,Temperatura,2026-08-21,minimo,14.7
+75,GUIATH,392,TEMP,Temperatura,2026-08-21,maximo,23.3
+75,GUIATH,392,TEMP,Temperatura,2026-08-22,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-22,media,16.564583
+75,GUIATH,392,TEMP,Temperatura,2026-08-22,minimo,12.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-22,maximo,20.2
+75,GUIATH,392,TEMP,Temperatura,2026-08-23,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-23,media,17.39236
+75,GUIATH,392,TEMP,Temperatura,2026-08-23,minimo,10.5
+75,GUIATH,392,TEMP,Temperatura,2026-08-23,maximo,23.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-24,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-24,media,17.811111
+75,GUIATH,392,TEMP,Temperatura,2026-08-24,minimo,13.1
+75,GUIATH,392,TEMP,Temperatura,2026-08-24,maximo,23.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-25,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-25,media,17.54861
+75,GUIATH,392,TEMP,Temperatura,2026-08-25,minimo,11.3
+75,GUIATH,392,TEMP,Temperatura,2026-08-25,maximo,24.3
+75,GUIATH,392,TEMP,Temperatura,2026-08-26,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-26,media,16.106945
+75,GUIATH,392,TEMP,Temperatura,2026-08-26,minimo,10.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-26,maximo,22.1
+75,GUIATH,392,TEMP,Temperatura,2026-08-27,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-27,media,17.009722
+75,GUIATH,392,TEMP,Temperatura,2026-08-27,minimo,12.3
+75,GUIATH,392,TEMP,Temperatura,2026-08-27,maximo,23.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-28,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-28,media,16.61875
+75,GUIATH,392,TEMP,Temperatura,2026-08-28,minimo,13.0
+75,GUIATH,392,TEMP,Temperatura,2026-08-28,maximo,22.4
+75,GUIATH,392,TEMP,Temperatura,2026-08-29,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-29,media,16.94861
+75,GUIATH,392,TEMP,Temperatura,2026-08-29,minimo,10.5
+75,GUIATH,392,TEMP,Temperatura,2026-08-29,maximo,23.7
+75,GUIATH,392,TEMP,Temperatura,2026-08-30,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-30,media,17.949306
+75,GUIATH,392,TEMP,Temperatura,2026-08-30,minimo,12.2
+75,GUIATH,392,TEMP,Temperatura,2026-08-30,maximo,24.2
+75,GUIATH,392,TEMP,Temperatura,2026-08-31,total,
+75,GUIATH,392,TEMP,Temperatura,2026-08-31,media,19.92639
+75,GUIATH,392,TEMP,Temperatura,2026-08-31,minimo,13.7
+75,GUIATH,392,TEMP,Temperatura,2026-08-31,maximo,25.9
+75,GUIATH,392,TEMP,Temperatura,2026-09-01,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-01,media,20.633333
+75,GUIATH,392,TEMP,Temperatura,2026-09-01,minimo,15.4
+75,GUIATH,392,TEMP,Temperatura,2026-09-01,maximo,26.5
+75,GUIATH,392,TEMP,Temperatura,2026-09-02,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-02,media,20.497223
+75,GUIATH,392,TEMP,Temperatura,2026-09-02,minimo,15.0
+75,GUIATH,392,TEMP,Temperatura,2026-09-02,maximo,26.8
+75,GUIATH,392,TEMP,Temperatura,2026-09-03,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-03,media,20.635416
+75,GUIATH,392,TEMP,Temperatura,2026-09-03,minimo,11.9
+75,GUIATH,392,TEMP,Temperatura,2026-09-03,maximo,32.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-04,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-04,media,23.946527
+75,GUIATH,392,TEMP,Temperatura,2026-09-04,minimo,16.1
+75,GUIATH,392,TEMP,Temperatura,2026-09-04,maximo,32.5
+75,GUIATH,392,TEMP,Temperatura,2026-09-05,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-05,media,26.845833
+75,GUIATH,392,TEMP,Temperatura,2026-09-05,minimo,20.3
+75,GUIATH,392,TEMP,Temperatura,2026-09-05,maximo,33.4
+75,GUIATH,392,TEMP,Temperatura,2026-09-06,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-06,media,27.097221
+75,GUIATH,392,TEMP,Temperatura,2026-09-06,minimo,22.1
+75,GUIATH,392,TEMP,Temperatura,2026-09-06,maximo,30.4
+75,GUIATH,392,TEMP,Temperatura,2026-09-07,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-07,media,25.702778
+75,GUIATH,392,TEMP,Temperatura,2026-09-07,minimo,19.4
+75,GUIATH,392,TEMP,Temperatura,2026-09-07,maximo,32.3
+75,GUIATH,392,TEMP,Temperatura,2026-09-08,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-08,media,28.690277
+75,GUIATH,392,TEMP,Temperatura,2026-09-08,minimo,23.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-08,maximo,35.1
+75,GUIATH,392,TEMP,Temperatura,2026-09-09,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-09,media,27.925
+75,GUIATH,392,TEMP,Temperatura,2026-09-09,minimo,20.6
+75,GUIATH,392,TEMP,Temperatura,2026-09-09,maximo,32.9
+75,GUIATH,392,TEMP,Temperatura,2026-09-10,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-10,media,20.066668
+75,GUIATH,392,TEMP,Temperatura,2026-09-10,minimo,16.4
+75,GUIATH,392,TEMP,Temperatura,2026-09-10,maximo,24.1
+75,GUIATH,392,TEMP,Temperatura,2026-09-11,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-11,media,16.54514
+75,GUIATH,392,TEMP,Temperatura,2026-09-11,minimo,12.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-11,maximo,20.9
+75,GUIATH,392,TEMP,Temperatura,2026-09-12,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-12,media,20.803473
+75,GUIATH,392,TEMP,Temperatura,2026-09-12,minimo,12.8
+75,GUIATH,392,TEMP,Temperatura,2026-09-12,maximo,28.1
+75,GUIATH,392,TEMP,Temperatura,2026-09-13,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-13,media,24.903473
+75,GUIATH,392,TEMP,Temperatura,2026-09-13,minimo,19.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-13,maximo,32.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-14,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-14,media,25.271528
+75,GUIATH,392,TEMP,Temperatura,2026-09-14,minimo,17.7
+75,GUIATH,392,TEMP,Temperatura,2026-09-14,maximo,31.6
+75,GUIATH,392,TEMP,Temperatura,2026-09-15,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-15,media,27.052084
+75,GUIATH,392,TEMP,Temperatura,2026-09-15,minimo,21.4
+75,GUIATH,392,TEMP,Temperatura,2026-09-15,maximo,33.5
+75,GUIATH,392,TEMP,Temperatura,2026-09-16,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-16,media,25.65625
+75,GUIATH,392,TEMP,Temperatura,2026-09-16,minimo,17.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-16,maximo,33.1
+75,GUIATH,392,TEMP,Temperatura,2026-09-17,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-17,media,17.141666
+75,GUIATH,392,TEMP,Temperatura,2026-09-17,minimo,14.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-17,maximo,19.9
+75,GUIATH,392,TEMP,Temperatura,2026-09-18,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-18,media,15.381945
+75,GUIATH,392,TEMP,Temperatura,2026-09-18,minimo,11.9
+75,GUIATH,392,TEMP,Temperatura,2026-09-18,maximo,19.6
+75,GUIATH,392,TEMP,Temperatura,2026-09-19,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-19,media,15.183333
+75,GUIATH,392,TEMP,Temperatura,2026-09-19,minimo,10.4
+75,GUIATH,392,TEMP,Temperatura,2026-09-19,maximo,21.3
+75,GUIATH,392,TEMP,Temperatura,2026-09-20,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-20,media,14.436806
+75,GUIATH,392,TEMP,Temperatura,2026-09-20,minimo,9.9
+75,GUIATH,392,TEMP,Temperatura,2026-09-20,maximo,20.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-21,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-21,media,19.965279
+75,GUIATH,392,TEMP,Temperatura,2026-09-21,minimo,10.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-21,maximo,28.0
+75,GUIATH,392,TEMP,Temperatura,2026-09-22,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-22,media,22.172728
+75,GUIATH,392,TEMP,Temperatura,2026-09-22,minimo,17.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-22,maximo,28.1
+75,GUIATH,392,TEMP,Temperatura,2026-09-23,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-23,media,24.455555
+75,GUIATH,392,TEMP,Temperatura,2026-09-23,minimo,17.9
+75,GUIATH,392,TEMP,Temperatura,2026-09-23,maximo,31.4
+75,GUIATH,392,TEMP,Temperatura,2026-09-24,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-24,media,25.710417
+75,GUIATH,392,TEMP,Temperatura,2026-09-24,minimo,21.5
+75,GUIATH,392,TEMP,Temperatura,2026-09-24,maximo,31.1
+75,GUIATH,392,TEMP,Temperatura,2026-09-25,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-25,media,24.1
+75,GUIATH,392,TEMP,Temperatura,2026-09-25,minimo,20.2
+75,GUIATH,392,TEMP,Temperatura,2026-09-25,maximo,28.8
+75,GUIATH,392,TEMP,Temperatura,2026-09-26,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-26,media,23.186806
+75,GUIATH,392,TEMP,Temperatura,2026-09-26,minimo,19.7
+75,GUIATH,392,TEMP,Temperatura,2026-09-26,maximo,25.8
+75,GUIATH,392,TEMP,Temperatura,2026-09-27,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-27,media,19.279167
+75,GUIATH,392,TEMP,Temperatura,2026-09-27,minimo,15.3
+75,GUIATH,392,TEMP,Temperatura,2026-09-27,maximo,22.9
+75,GUIATH,392,TEMP,Temperatura,2026-09-28,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-28,media,17.993055
+75,GUIATH,392,TEMP,Temperatura,2026-09-28,minimo,13.5
+75,GUIATH,392,TEMP,Temperatura,2026-09-28,maximo,23.4
+75,GUIATH,392,TEMP,Temperatura,2026-09-29,total,
+75,GUIATH,392,TEMP,Temperatura,2026-09-29,media,15.597183
+75,GUIATH,392,TEMP,Temperatura,2026-09-29,minimo,13.5
+75,GUIATH,392,TEMP,Temperatura,2026-09-29,maximo,23.2
+75,GUIATH,392,TEMP,Temperatura,2026-11-10,total,
+75,GUIATH,392,TEMP,Temperatura,2026-11-10,media,14.124306
+75,GUIATH,392,TEMP,Temperatura,2026-11-10,minimo,9.2
+75,GUIATH,392,TEMP,Temperatura,2026-11-10,maximo,19.8
+75,GUIATH,392,TEMP,Temperatura,2026-11-11,total,
+75,GUIATH,392,TEMP,Temperatura,2026-11-11,media,17.279861
+75,GUIATH,392,TEMP,Temperatura,2026-11-11,minimo,14.9
+75,GUIATH,392,TEMP,Temperatura,2026-11-11,maximo,18.7
+75,GUIATH,392,TEMP,Temperatura,2026-11-12,total,
+75,GUIATH,392,TEMP,Temperatura,2026-11-12,media,15.85
+75,GUIATH,392,TEMP,Temperatura,2026-11-12,minimo,10.3
+75,GUIATH,392,TEMP,Temperatura,2026-11-12,maximo,17.8
+75,GUIATH,392,TEMP,Temperatura,2026-11-13,total,
+75,GUIATH,392,TEMP,Temperatura,2026-11-13,media,12.217361
+75,GUIATH,392,TEMP,Temperatura,2026-11-13,minimo,9.2
+75,GUIATH,392,TEMP,Temperatura,2026-11-13,maximo,17.1
+75,GUIATH,392,TEMP,Temperatura,2026-11-14,total,
+75,GUIATH,392,TEMP,Temperatura,2026-11-14,media,12.404166
+75,GUIATH,392,TEMP,Temperatura,2026-11-14,minimo,7.9
+75,GUIATH,392,TEMP,Temperatura,2026-11-14,maximo,18.0
+75,GUIATH,392,TEMP,Temperatura,2026-11-15,total,
+75,GUIATH,392,TEMP,Temperatura,2026-11-15,media,12.022917
+75,GUIATH,392,TEMP,Temperatura,2026-11-15,minimo,8.1
+75,GUIATH,392,TEMP,Temperatura,2026-11-15,maximo,17.6
+75,GUIATH,392,TEMP,Temperatura,2026-11-16,total,
+75,GUIATH,392,TEMP,Temperatura,2026-11-16,media,11.68125
+75,GUIATH,392,TEMP,Temperatura,2026-11-16,minimo,6.6
+75,GUIATH,392,TEMP,Temperatura,2026-11-16,maximo,17.6
+75,GUIATH,392,TEMP,Temperatura,2026-12-13,total,
+75,GUIATH,392,TEMP,Temperatura,2026-12-13,media,12.544791
+75,GUIATH,392,TEMP,Temperatura,2026-12-13,minimo,9.9
+75,GUIATH,392,TEMP,Temperatura,2026-12-13,maximo,16.7
+75,GUIATH,392,TEMP,Temperatura,2026-12-14,total,
+75,GUIATH,392,TEMP,Temperatura,2026-12-14,media,11.6125
+75,GUIATH,392,TEMP,Temperatura,2026-12-14,minimo,8.2
+75,GUIATH,392,TEMP,Temperatura,2026-12-14,maximo,17.5
+75,GUIATH,392,TEMP,Temperatura,2026-12-15,total,
+75,GUIATH,392,TEMP,Temperatura,2026-12-15,media,12.171528
+75,GUIATH,392,TEMP,Temperatura,2026-12-15,minimo,7.6
+75,GUIATH,392,TEMP,Temperatura,2026-12-15,maximo,19.4
+75,GUIATH,392,TEMP,Temperatura,2026-12-16,total,
+75,GUIATH,392,TEMP,Temperatura,2026-12-16,media,12.854225
+75,GUIATH,392,TEMP,Temperatura,2026-12-16,minimo,8.3
+75,GUIATH,392,TEMP,Temperatura,2026-12-16,maximo,19.5
+75,GUIATH,393,HUM,Humedad relativa,2026-01-01,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-01,media,59.083332
+75,GUIATH,393,HUM,Humedad relativa,2026-01-01,minimo,12.4
+75,GUIATH,393,HUM,Humedad relativa,2026-01-01,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-01-02,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-02,media,88.5507
+75,GUIATH,393,HUM,Humedad relativa,2026-01-02,minimo,59.9
+75,GUIATH,393,HUM,Humedad relativa,2026-01-02,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-01-03,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-03,media,80.8632
+75,GUIATH,393,HUM,Humedad relativa,2026-01-03,minimo,50.0
+75,GUIATH,393,HUM,Humedad relativa,2026-01-03,maximo,91.8
+75,GUIATH,393,HUM,Humedad relativa,2026-01-04,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-04,media,58.988194
+75,GUIATH,393,HUM,Humedad relativa,2026-01-04,minimo,41.2
+75,GUIATH,393,HUM,Humedad relativa,2026-01-04,maximo,82.3
+75,GUIATH,393,HUM,Humedad relativa,2026-01-05,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-05,media,79.975
+75,GUIATH,393,HUM,Humedad relativa,2026-01-05,minimo,59.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-05,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-06,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-06,media,79.15764
+75,GUIATH,393,HUM,Humedad relativa,2026-01-06,minimo,63.5
+75,GUIATH,393,HUM,Humedad relativa,2026-01-06,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-07,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-07,media,71.420135
+75,GUIATH,393,HUM,Humedad relativa,2026-01-07,minimo,47.0
+75,GUIATH,393,HUM,Humedad relativa,2026-01-07,maximo,88.4
+75,GUIATH,393,HUM,Humedad relativa,2026-01-08,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-08,media,65.79583
+75,GUIATH,393,HUM,Humedad relativa,2026-01-08,minimo,50.1
+75,GUIATH,393,HUM,Humedad relativa,2026-01-08,maximo,89.9
+75,GUIATH,393,HUM,Humedad relativa,2026-01-09,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-09,media,65.55
+75,GUIATH,393,HUM,Humedad relativa,2026-01-09,minimo,35.1
+75,GUIATH,393,HUM,Humedad relativa,2026-01-09,maximo,90.1
+75,GUIATH,393,HUM,Humedad relativa,2026-01-10,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-10,media,75.224304
+75,GUIATH,393,HUM,Humedad relativa,2026-01-10,minimo,54.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-10,maximo,87.5
+75,GUIATH,393,HUM,Humedad relativa,2026-01-11,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-11,media,68.62847
+75,GUIATH,393,HUM,Humedad relativa,2026-01-11,minimo,54.6
+75,GUIATH,393,HUM,Humedad relativa,2026-01-11,maximo,88.0
+75,GUIATH,393,HUM,Humedad relativa,2026-01-12,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-12,media,53.777084
+75,GUIATH,393,HUM,Humedad relativa,2026-01-12,minimo,33.0
+75,GUIATH,393,HUM,Humedad relativa,2026-01-12,maximo,82.5
+75,GUIATH,393,HUM,Humedad relativa,2026-01-13,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-13,media,64.1934
+75,GUIATH,393,HUM,Humedad relativa,2026-01-13,minimo,30.4
+75,GUIATH,393,HUM,Humedad relativa,2026-01-13,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-01-14,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-14,media,80.3375
+75,GUIATH,393,HUM,Humedad relativa,2026-01-14,minimo,59.3
+75,GUIATH,393,HUM,Humedad relativa,2026-01-14,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-01-15,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-15,media,87.21181
+75,GUIATH,393,HUM,Humedad relativa,2026-01-15,minimo,70.8
+75,GUIATH,393,HUM,Humedad relativa,2026-01-15,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-16,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-16,media,81.80764
+75,GUIATH,393,HUM,Humedad relativa,2026-01-16,minimo,59.8
+75,GUIATH,393,HUM,Humedad relativa,2026-01-16,maximo,93.2
+75,GUIATH,393,HUM,Humedad relativa,2026-01-17,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-17,media,77.285416
+75,GUIATH,393,HUM,Humedad relativa,2026-01-17,minimo,48.0
+75,GUIATH,393,HUM,Humedad relativa,2026-01-17,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-01-18,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-18,media,78.12222
+75,GUIATH,393,HUM,Humedad relativa,2026-01-18,minimo,50.2
+75,GUIATH,393,HUM,Humedad relativa,2026-01-18,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-01-19,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-19,media,87.4625
+75,GUIATH,393,HUM,Humedad relativa,2026-01-19,minimo,72.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-19,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-01-20,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-20,media,73.313194
+75,GUIATH,393,HUM,Humedad relativa,2026-01-20,minimo,49.3
+75,GUIATH,393,HUM,Humedad relativa,2026-01-20,maximo,90.8
+75,GUIATH,393,HUM,Humedad relativa,2026-01-21,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-21,media,72.222916
+75,GUIATH,393,HUM,Humedad relativa,2026-01-21,minimo,56.6
+75,GUIATH,393,HUM,Humedad relativa,2026-01-21,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-01-22,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-22,media,72.234726
+75,GUIATH,393,HUM,Humedad relativa,2026-01-22,minimo,45.3
+75,GUIATH,393,HUM,Humedad relativa,2026-01-22,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-23,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-23,media,76.56528
+75,GUIATH,393,HUM,Humedad relativa,2026-01-23,minimo,49.9
+75,GUIATH,393,HUM,Humedad relativa,2026-01-23,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-24,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-24,media,78.77014
+75,GUIATH,393,HUM,Humedad relativa,2026-01-24,minimo,59.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-24,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-01-25,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-25,media,76.21667
+75,GUIATH,393,HUM,Humedad relativa,2026-01-25,minimo,62.9
+75,GUIATH,393,HUM,Humedad relativa,2026-01-25,maximo,90.8
+75,GUIATH,393,HUM,Humedad relativa,2026-01-26,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-26,media,64.27361
+75,GUIATH,393,HUM,Humedad relativa,2026-01-26,minimo,14.9
+75,GUIATH,393,HUM,Humedad relativa,2026-01-26,maximo,93.2
+75,GUIATH,393,HUM,Humedad relativa,2026-01-27,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-01-27,media,58.49097
+75,GUIATH,393,HUM,Humedad relativa,2026-01-27,minimo,10.6
+75,GUIATH,393,HUM,Humedad relativa,2026-01-27,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-01,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-01,media,86.36667
+75,GUIATH,393,HUM,Humedad relativa,2026-03-01,minimo,83.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-01,maximo,87.9
+75,GUIATH,393,HUM,Humedad relativa,2026-03-02,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-02,media,67.463196
+75,GUIATH,393,HUM,Humedad relativa,2026-03-02,minimo,31.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-02,maximo,90.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-03,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-03,media,68.49375
+75,GUIATH,393,HUM,Humedad relativa,2026-03-03,minimo,41.0
+75,GUIATH,393,HUM,Humedad relativa,2026-03-03,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-04,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-04,media,69.280556
+75,GUIATH,393,HUM,Humedad relativa,2026-03-04,minimo,43.5
+75,GUIATH,393,HUM,Humedad relativa,2026-03-04,maximo,90.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-05,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-05,media,84.27014
+75,GUIATH,393,HUM,Humedad relativa,2026-03-05,minimo,61.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-05,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-03-06,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-06,media,87.864586
+75,GUIATH,393,HUM,Humedad relativa,2026-03-06,minimo,72.0
+75,GUIATH,393,HUM,Humedad relativa,2026-03-06,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-03-07,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-07,media,75.59653
+75,GUIATH,393,HUM,Humedad relativa,2026-03-07,minimo,62.4
+75,GUIATH,393,HUM,Humedad relativa,2026-03-07,maximo,86.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-08,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-08,media,71.06111
+75,GUIATH,393,HUM,Humedad relativa,2026-03-08,minimo,59.0
+75,GUIATH,393,HUM,Humedad relativa,2026-03-08,maximo,86.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-09,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-09,media,72.392365
+75,GUIATH,393,HUM,Humedad relativa,2026-03-09,minimo,54.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-09,maximo,88.4
+75,GUIATH,393,HUM,Humedad relativa,2026-03-10,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-10,media,78.80903
+75,GUIATH,393,HUM,Humedad relativa,2026-03-10,minimo,56.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-10,maximo,90.1
+75,GUIATH,393,HUM,Humedad relativa,2026-03-11,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-11,media,84.57361
+75,GUIATH,393,HUM,Humedad relativa,2026-03-11,minimo,60.2
+75,GUIATH,393,HUM,Humedad relativa,2026-03-11,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-03-12,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-12,media,76.696526
+75,GUIATH,393,HUM,Humedad relativa,2026-03-12,minimo,54.9
+75,GUIATH,393,HUM,Humedad relativa,2026-03-12,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-03-13,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-13,media,48.429165
+75,GUIATH,393,HUM,Humedad relativa,2026-03-13,minimo,27.9
+75,GUIATH,393,HUM,Humedad relativa,2026-03-13,maximo,84.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-14,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-14,media,52.0125
+75,GUIATH,393,HUM,Humedad relativa,2026-03-14,minimo,27.1
+75,GUIATH,393,HUM,Humedad relativa,2026-03-14,maximo,90.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-15,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-15,media,57.0125
+75,GUIATH,393,HUM,Humedad relativa,2026-03-15,minimo,28.4
+75,GUIATH,393,HUM,Humedad relativa,2026-03-15,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-16,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-16,media,76.33542
+75,GUIATH,393,HUM,Humedad relativa,2026-03-16,minimo,45.5
+75,GUIATH,393,HUM,Humedad relativa,2026-03-16,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-17,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-17,media,67.240974
+75,GUIATH,393,HUM,Humedad relativa,2026-03-17,minimo,47.8
+75,GUIATH,393,HUM,Humedad relativa,2026-03-17,maximo,89.2
+75,GUIATH,393,HUM,Humedad relativa,2026-03-18,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-18,media,83.75625
+75,GUIATH,393,HUM,Humedad relativa,2026-03-18,minimo,67.4
+75,GUIATH,393,HUM,Humedad relativa,2026-03-18,maximo,93.2
+75,GUIATH,393,HUM,Humedad relativa,2026-03-19,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-19,media,83.40833
+75,GUIATH,393,HUM,Humedad relativa,2026-03-19,minimo,65.4
+75,GUIATH,393,HUM,Humedad relativa,2026-03-19,maximo,93.2
+75,GUIATH,393,HUM,Humedad relativa,2026-03-20,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-20,media,92.30972
+75,GUIATH,393,HUM,Humedad relativa,2026-03-20,minimo,89.2
+75,GUIATH,393,HUM,Humedad relativa,2026-03-20,maximo,93.3
+75,GUIATH,393,HUM,Humedad relativa,2026-03-21,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-21,media,92.388885
+75,GUIATH,393,HUM,Humedad relativa,2026-03-21,minimo,92.3
+75,GUIATH,393,HUM,Humedad relativa,2026-03-21,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-03-22,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-22,media,85.46875
+75,GUIATH,393,HUM,Humedad relativa,2026-03-22,minimo,68.0
+75,GUIATH,393,HUM,Humedad relativa,2026-03-22,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-03-23,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-23,media,88.84514
+75,GUIATH,393,HUM,Humedad relativa,2026-03-23,minimo,71.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-23,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-24,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-24,media,86.527084
+75,GUIATH,393,HUM,Humedad relativa,2026-03-24,minimo,63.2
+75,GUIATH,393,HUM,Humedad relativa,2026-03-24,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-25,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-25,media,77.910416
+75,GUIATH,393,HUM,Humedad relativa,2026-03-25,minimo,52.8
+75,GUIATH,393,HUM,Humedad relativa,2026-03-25,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-03-26,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-26,media,71.56389
+75,GUIATH,393,HUM,Humedad relativa,2026-03-26,minimo,39.1
+75,GUIATH,393,HUM,Humedad relativa,2026-03-26,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-27,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-27,media,84.77639
+75,GUIATH,393,HUM,Humedad relativa,2026-03-27,minimo,64.0
+75,GUIATH,393,HUM,Humedad relativa,2026-03-27,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-03-28,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-28,media,76.797226
+75,GUIATH,393,HUM,Humedad relativa,2026-03-28,minimo,53.2
+75,GUIATH,393,HUM,Humedad relativa,2026-03-28,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-29,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-29,media,69.15903
+75,GUIATH,393,HUM,Humedad relativa,2026-03-29,minimo,46.0
+75,GUIATH,393,HUM,Humedad relativa,2026-03-29,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-03-30,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-30,media,62.33472
+75,GUIATH,393,HUM,Humedad relativa,2026-03-30,minimo,30.6
+75,GUIATH,393,HUM,Humedad relativa,2026-03-30,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-03-31,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-03-31,media,56.802082
+75,GUIATH,393,HUM,Humedad relativa,2026-03-31,minimo,37.0
+75,GUIATH,393,HUM,Humedad relativa,2026-03-31,maximo,89.2
+75,GUIATH,393,HUM,Humedad relativa,2026-04-01,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-01,media,39.648613
+75,GUIATH,393,HUM,Humedad relativa,2026-04-01,minimo,27.9
+75,GUIATH,393,HUM,Humedad relativa,2026-04-01,maximo,57.2
+75,GUIATH,393,HUM,Humedad relativa,2026-04-02,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-02,media,53.604168
+75,GUIATH,393,HUM,Humedad relativa,2026-04-02,minimo,26.6
+75,GUIATH,393,HUM,Humedad relativa,2026-04-02,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-04-03,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-03,media,47.926388
+75,GUIATH,393,HUM,Humedad relativa,2026-04-03,minimo,15.4
+75,GUIATH,393,HUM,Humedad relativa,2026-04-03,maximo,79.7
+75,GUIATH,393,HUM,Humedad relativa,2026-04-04,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-04,media,58.684723
+75,GUIATH,393,HUM,Humedad relativa,2026-04-04,minimo,34.3
+75,GUIATH,393,HUM,Humedad relativa,2026-04-04,maximo,74.9
+75,GUIATH,393,HUM,Humedad relativa,2026-04-05,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-05,media,56.296528
+75,GUIATH,393,HUM,Humedad relativa,2026-04-05,minimo,42.8
+75,GUIATH,393,HUM,Humedad relativa,2026-04-05,maximo,72.5
+75,GUIATH,393,HUM,Humedad relativa,2026-04-06,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-06,media,60.71389
+75,GUIATH,393,HUM,Humedad relativa,2026-04-06,minimo,38.9
+75,GUIATH,393,HUM,Humedad relativa,2026-04-06,maximo,91.8
+75,GUIATH,393,HUM,Humedad relativa,2026-04-07,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-07,media,82.17917
+75,GUIATH,393,HUM,Humedad relativa,2026-04-07,minimo,54.4
+75,GUIATH,393,HUM,Humedad relativa,2026-04-07,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-04-08,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-08,media,79.61042
+75,GUIATH,393,HUM,Humedad relativa,2026-04-08,minimo,54.5
+75,GUIATH,393,HUM,Humedad relativa,2026-04-08,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-04-09,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-09,media,74.787094
+75,GUIATH,393,HUM,Humedad relativa,2026-04-09,minimo,41.0
+75,GUIATH,393,HUM,Humedad relativa,2026-04-09,maximo,91.8
+75,GUIATH,393,HUM,Humedad relativa,2026-04-10,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-10,media,68.438
+75,GUIATH,393,HUM,Humedad relativa,2026-04-10,minimo,37.4
+75,GUIATH,393,HUM,Humedad relativa,2026-04-10,maximo,91.1
+75,GUIATH,393,HUM,Humedad relativa,2026-04-11,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-11,media,72.25
+75,GUIATH,393,HUM,Humedad relativa,2026-04-11,minimo,38.3
+75,GUIATH,393,HUM,Humedad relativa,2026-04-11,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-04-12,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-12,media,82.57632
+75,GUIATH,393,HUM,Humedad relativa,2026-04-12,minimo,68.6
+75,GUIATH,393,HUM,Humedad relativa,2026-04-12,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-04-13,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-13,media,70.35246
+75,GUIATH,393,HUM,Humedad relativa,2026-04-13,minimo,50.3
+75,GUIATH,393,HUM,Humedad relativa,2026-04-13,maximo,89.1
+75,GUIATH,393,HUM,Humedad relativa,2026-04-14,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-14,media,70.94348
+75,GUIATH,393,HUM,Humedad relativa,2026-04-14,minimo,54.4
+75,GUIATH,393,HUM,Humedad relativa,2026-04-14,maximo,90.8
+75,GUIATH,393,HUM,Humedad relativa,2026-04-16,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-16,media,35.70909
+75,GUIATH,393,HUM,Humedad relativa,2026-04-16,minimo,31.5
+75,GUIATH,393,HUM,Humedad relativa,2026-04-16,maximo,37.7
+75,GUIATH,393,HUM,Humedad relativa,2026-04-17,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-17,media,23.718056
+75,GUIATH,393,HUM,Humedad relativa,2026-04-17,minimo,18.1
+75,GUIATH,393,HUM,Humedad relativa,2026-04-17,maximo,38.4
+75,GUIATH,393,HUM,Humedad relativa,2026-04-18,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-18,media,19.139584
+75,GUIATH,393,HUM,Humedad relativa,2026-04-18,minimo,17.2
+75,GUIATH,393,HUM,Humedad relativa,2026-04-18,maximo,23.1
+75,GUIATH,393,HUM,Humedad relativa,2026-04-19,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-19,media,20.377777
+75,GUIATH,393,HUM,Humedad relativa,2026-04-19,minimo,11.6
+75,GUIATH,393,HUM,Humedad relativa,2026-04-19,maximo,33.6
+75,GUIATH,393,HUM,Humedad relativa,2026-04-20,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-20,media,51.87361
+75,GUIATH,393,HUM,Humedad relativa,2026-04-20,minimo,10.0
+75,GUIATH,393,HUM,Humedad relativa,2026-04-20,maximo,90.6
+75,GUIATH,393,HUM,Humedad relativa,2026-04-21,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-21,media,72.83195
+75,GUIATH,393,HUM,Humedad relativa,2026-04-21,minimo,52.3
+75,GUIATH,393,HUM,Humedad relativa,2026-04-21,maximo,91.5
+75,GUIATH,393,HUM,Humedad relativa,2026-04-22,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-22,media,79.0375
+75,GUIATH,393,HUM,Humedad relativa,2026-04-22,minimo,57.2
+75,GUIATH,393,HUM,Humedad relativa,2026-04-22,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-04-23,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-23,media,76.10694
+75,GUIATH,393,HUM,Humedad relativa,2026-04-23,minimo,58.2
+75,GUIATH,393,HUM,Humedad relativa,2026-04-23,maximo,90.4
+75,GUIATH,393,HUM,Humedad relativa,2026-04-24,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-24,media,78.80556
+75,GUIATH,393,HUM,Humedad relativa,2026-04-24,minimo,49.0
+75,GUIATH,393,HUM,Humedad relativa,2026-04-24,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-04-25,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-25,media,81.87292
+75,GUIATH,393,HUM,Humedad relativa,2026-04-25,minimo,60.7
+75,GUIATH,393,HUM,Humedad relativa,2026-04-25,maximo,93.2
+75,GUIATH,393,HUM,Humedad relativa,2026-04-26,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-26,media,86.62778
+75,GUIATH,393,HUM,Humedad relativa,2026-04-26,minimo,69.1
+75,GUIATH,393,HUM,Humedad relativa,2026-04-26,maximo,93.2
+75,GUIATH,393,HUM,Humedad relativa,2026-04-27,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-27,media,76.26945
+75,GUIATH,393,HUM,Humedad relativa,2026-04-27,minimo,46.5
+75,GUIATH,393,HUM,Humedad relativa,2026-04-27,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-04-28,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-28,media,80.829865
+75,GUIATH,393,HUM,Humedad relativa,2026-04-28,minimo,62.0
+75,GUIATH,393,HUM,Humedad relativa,2026-04-28,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-04-29,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-29,media,76.62222
+75,GUIATH,393,HUM,Humedad relativa,2026-04-29,minimo,60.4
+75,GUIATH,393,HUM,Humedad relativa,2026-04-29,maximo,85.9
+75,GUIATH,393,HUM,Humedad relativa,2026-04-30,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-04-30,media,79.25625
+75,GUIATH,393,HUM,Humedad relativa,2026-04-30,minimo,41.0
+75,GUIATH,393,HUM,Humedad relativa,2026-04-30,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-05-01,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-01,media,68.10555
+75,GUIATH,393,HUM,Humedad relativa,2026-05-01,minimo,42.0
+75,GUIATH,393,HUM,Humedad relativa,2026-05-01,maximo,89.1
+75,GUIATH,393,HUM,Humedad relativa,2026-05-02,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-02,media,77.59028
+75,GUIATH,393,HUM,Humedad relativa,2026-05-02,minimo,51.6
+75,GUIATH,393,HUM,Humedad relativa,2026-05-02,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-05-03,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-03,media,78.222916
+75,GUIATH,393,HUM,Humedad relativa,2026-05-03,minimo,64.1
+75,GUIATH,393,HUM,Humedad relativa,2026-05-03,maximo,92.4
+75,GUIATH,393,HUM,Humedad relativa,2026-05-04,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-04,media,64.02292
+75,GUIATH,393,HUM,Humedad relativa,2026-05-04,minimo,40.3
+75,GUIATH,393,HUM,Humedad relativa,2026-05-04,maximo,85.9
+75,GUIATH,393,HUM,Humedad relativa,2026-05-05,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-05,media,74.23542
+75,GUIATH,393,HUM,Humedad relativa,2026-05-05,minimo,48.3
+75,GUIATH,393,HUM,Humedad relativa,2026-05-05,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-06,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-06,media,85.821526
+75,GUIATH,393,HUM,Humedad relativa,2026-05-06,minimo,54.1
+75,GUIATH,393,HUM,Humedad relativa,2026-05-06,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-05-07,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-07,media,85.67292
+75,GUIATH,393,HUM,Humedad relativa,2026-05-07,minimo,67.2
+75,GUIATH,393,HUM,Humedad relativa,2026-05-07,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-05-08,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-08,media,66.95069
+75,GUIATH,393,HUM,Humedad relativa,2026-05-08,minimo,39.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-08,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-09,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-09,media,65.82569
+75,GUIATH,393,HUM,Humedad relativa,2026-05-09,minimo,49.9
+75,GUIATH,393,HUM,Humedad relativa,2026-05-09,maximo,85.0
+75,GUIATH,393,HUM,Humedad relativa,2026-05-10,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-10,media,78.486115
+75,GUIATH,393,HUM,Humedad relativa,2026-05-10,minimo,61.8
+75,GUIATH,393,HUM,Humedad relativa,2026-05-10,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-11,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-11,media,67.70417
+75,GUIATH,393,HUM,Humedad relativa,2026-05-11,minimo,47.5
+75,GUIATH,393,HUM,Humedad relativa,2026-05-11,maximo,81.0
+75,GUIATH,393,HUM,Humedad relativa,2026-05-12,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-12,media,72.91389
+75,GUIATH,393,HUM,Humedad relativa,2026-05-12,minimo,47.4
+75,GUIATH,393,HUM,Humedad relativa,2026-05-12,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-13,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-13,media,75.040276
+75,GUIATH,393,HUM,Humedad relativa,2026-05-13,minimo,45.8
+75,GUIATH,393,HUM,Humedad relativa,2026-05-13,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-14,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-14,media,76.64792
+75,GUIATH,393,HUM,Humedad relativa,2026-05-14,minimo,56.1
+75,GUIATH,393,HUM,Humedad relativa,2026-05-14,maximo,90.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-15,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-15,media,74.38819
+75,GUIATH,393,HUM,Humedad relativa,2026-05-15,minimo,49.2
+75,GUIATH,393,HUM,Humedad relativa,2026-05-15,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-05-16,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-16,media,78.88333
+75,GUIATH,393,HUM,Humedad relativa,2026-05-16,minimo,59.4
+75,GUIATH,393,HUM,Humedad relativa,2026-05-16,maximo,92.5
+75,GUIATH,393,HUM,Humedad relativa,2026-05-17,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-17,media,76.85555
+75,GUIATH,393,HUM,Humedad relativa,2026-05-17,minimo,48.3
+75,GUIATH,393,HUM,Humedad relativa,2026-05-17,maximo,88.8
+75,GUIATH,393,HUM,Humedad relativa,2026-05-18,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-18,media,76.328476
+75,GUIATH,393,HUM,Humedad relativa,2026-05-18,minimo,56.3
+75,GUIATH,393,HUM,Humedad relativa,2026-05-18,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-19,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-19,media,70.24306
+75,GUIATH,393,HUM,Humedad relativa,2026-05-19,minimo,38.8
+75,GUIATH,393,HUM,Humedad relativa,2026-05-19,maximo,90.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-20,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-20,media,47.257637
+75,GUIATH,393,HUM,Humedad relativa,2026-05-20,minimo,24.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-20,maximo,89.1
+75,GUIATH,393,HUM,Humedad relativa,2026-05-21,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-21,media,45.302776
+75,GUIATH,393,HUM,Humedad relativa,2026-05-21,minimo,27.9
+75,GUIATH,393,HUM,Humedad relativa,2026-05-21,maximo,82.7
+75,GUIATH,393,HUM,Humedad relativa,2026-05-22,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-22,media,46.75347
+75,GUIATH,393,HUM,Humedad relativa,2026-05-22,minimo,24.2
+75,GUIATH,393,HUM,Humedad relativa,2026-05-22,maximo,75.4
+75,GUIATH,393,HUM,Humedad relativa,2026-05-23,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-23,media,36.05347
+75,GUIATH,393,HUM,Humedad relativa,2026-05-23,minimo,19.8
+75,GUIATH,393,HUM,Humedad relativa,2026-05-23,maximo,57.0
+75,GUIATH,393,HUM,Humedad relativa,2026-05-24,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-05-24,media,41.36875
+75,GUIATH,393,HUM,Humedad relativa,2026-05-24,minimo,25.8
+75,GUIATH,393,HUM,Humedad relativa,2026-05-24,maximo,90.7
+75,GUIATH,393,HUM,Humedad relativa,2026-06-22,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-06-22,media,44.81736
+75,GUIATH,393,HUM,Humedad relativa,2026-06-22,minimo,19.0
+75,GUIATH,393,HUM,Humedad relativa,2026-06-22,maximo,85.8
+75,GUIATH,393,HUM,Humedad relativa,2026-06-23,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-06-23,media,74.838196
+75,GUIATH,393,HUM,Humedad relativa,2026-06-23,minimo,42.4
+75,GUIATH,393,HUM,Humedad relativa,2026-06-23,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-06-24,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-06-24,media,81.55972
+75,GUIATH,393,HUM,Humedad relativa,2026-06-24,minimo,57.6
+75,GUIATH,393,HUM,Humedad relativa,2026-06-24,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-06-25,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-06-25,media,70.18889
+75,GUIATH,393,HUM,Humedad relativa,2026-06-25,minimo,37.4
+75,GUIATH,393,HUM,Humedad relativa,2026-06-25,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-07-13,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-13,media,70.63306
+75,GUIATH,393,HUM,Humedad relativa,2026-07-13,minimo,33.6
+75,GUIATH,393,HUM,Humedad relativa,2026-07-13,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-07-14,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-14,media,49.300694
+75,GUIATH,393,HUM,Humedad relativa,2026-07-14,minimo,22.4
+75,GUIATH,393,HUM,Humedad relativa,2026-07-14,maximo,75.3
+75,GUIATH,393,HUM,Humedad relativa,2026-07-15,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-15,media,35.952778
+75,GUIATH,393,HUM,Humedad relativa,2026-07-15,minimo,27.9
+75,GUIATH,393,HUM,Humedad relativa,2026-07-15,maximo,52.2
+75,GUIATH,393,HUM,Humedad relativa,2026-07-16,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-16,media,43.113194
+75,GUIATH,393,HUM,Humedad relativa,2026-07-16,minimo,32.2
+75,GUIATH,393,HUM,Humedad relativa,2026-07-16,maximo,66.3
+75,GUIATH,393,HUM,Humedad relativa,2026-07-17,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-17,media,47.420834
+75,GUIATH,393,HUM,Humedad relativa,2026-07-17,minimo,26.3
+75,GUIATH,393,HUM,Humedad relativa,2026-07-17,maximo,79.3
+75,GUIATH,393,HUM,Humedad relativa,2026-07-18,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-18,media,46.62986
+75,GUIATH,393,HUM,Humedad relativa,2026-07-18,minimo,29.7
+75,GUIATH,393,HUM,Humedad relativa,2026-07-18,maximo,80.1
+75,GUIATH,393,HUM,Humedad relativa,2026-07-19,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-19,media,37.644444
+75,GUIATH,393,HUM,Humedad relativa,2026-07-19,minimo,23.2
+75,GUIATH,393,HUM,Humedad relativa,2026-07-19,maximo,52.8
+75,GUIATH,393,HUM,Humedad relativa,2026-07-20,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-20,media,38.890972
+75,GUIATH,393,HUM,Humedad relativa,2026-07-20,minimo,25.5
+75,GUIATH,393,HUM,Humedad relativa,2026-07-20,maximo,61.3
+75,GUIATH,393,HUM,Humedad relativa,2026-07-21,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-21,media,54.883335
+75,GUIATH,393,HUM,Humedad relativa,2026-07-21,minimo,40.3
+75,GUIATH,393,HUM,Humedad relativa,2026-07-21,maximo,90.0
+75,GUIATH,393,HUM,Humedad relativa,2026-07-22,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-22,media,38.405556
+75,GUIATH,393,HUM,Humedad relativa,2026-07-22,minimo,27.1
+75,GUIATH,393,HUM,Humedad relativa,2026-07-22,maximo,55.7
+75,GUIATH,393,HUM,Humedad relativa,2026-07-23,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-23,media,35.927082
+75,GUIATH,393,HUM,Humedad relativa,2026-07-23,minimo,24.6
+75,GUIATH,393,HUM,Humedad relativa,2026-07-23,maximo,56.7
+75,GUIATH,393,HUM,Humedad relativa,2026-07-24,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-24,media,33.020138
+75,GUIATH,393,HUM,Humedad relativa,2026-07-24,minimo,21.8
+75,GUIATH,393,HUM,Humedad relativa,2026-07-24,maximo,53.3
+75,GUIATH,393,HUM,Humedad relativa,2026-07-25,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-25,media,49.905556
+75,GUIATH,393,HUM,Humedad relativa,2026-07-25,minimo,23.8
+75,GUIATH,393,HUM,Humedad relativa,2026-07-25,maximo,91.5
+75,GUIATH,393,HUM,Humedad relativa,2026-07-26,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-26,media,71.446526
+75,GUIATH,393,HUM,Humedad relativa,2026-07-26,minimo,49.5
+75,GUIATH,393,HUM,Humedad relativa,2026-07-26,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-07-27,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-27,media,69.12847
+75,GUIATH,393,HUM,Humedad relativa,2026-07-27,minimo,36.9
+75,GUIATH,393,HUM,Humedad relativa,2026-07-27,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-07-28,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-28,media,51.830555
+75,GUIATH,393,HUM,Humedad relativa,2026-07-28,minimo,28.4
+75,GUIATH,393,HUM,Humedad relativa,2026-07-28,maximo,89.9
+75,GUIATH,393,HUM,Humedad relativa,2026-07-29,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-29,media,26.146324
+75,GUIATH,393,HUM,Humedad relativa,2026-07-29,minimo,10.8
+75,GUIATH,393,HUM,Humedad relativa,2026-07-29,maximo,39.4
+75,GUIATH,393,HUM,Humedad relativa,2026-07-30,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-30,media,25.193056
+75,GUIATH,393,HUM,Humedad relativa,2026-07-30,minimo,19.8
+75,GUIATH,393,HUM,Humedad relativa,2026-07-30,maximo,30.5
+75,GUIATH,393,HUM,Humedad relativa,2026-07-31,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-07-31,media,23.026388
+75,GUIATH,393,HUM,Humedad relativa,2026-07-31,minimo,16.2
+75,GUIATH,393,HUM,Humedad relativa,2026-07-31,maximo,30.5
+75,GUIATH,393,HUM,Humedad relativa,2026-08-01,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-01,media,20.409027
+75,GUIATH,393,HUM,Humedad relativa,2026-08-01,minimo,16.4
+75,GUIATH,393,HUM,Humedad relativa,2026-08-01,maximo,27.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-02,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-02,media,22.739584
+75,GUIATH,393,HUM,Humedad relativa,2026-08-02,minimo,19.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-02,maximo,25.4
+75,GUIATH,393,HUM,Humedad relativa,2026-08-03,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-03,media,20.609722
+75,GUIATH,393,HUM,Humedad relativa,2026-08-03,minimo,18.1
+75,GUIATH,393,HUM,Humedad relativa,2026-08-03,maximo,23.8
+75,GUIATH,393,HUM,Humedad relativa,2026-08-04,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-04,media,20.610416
+75,GUIATH,393,HUM,Humedad relativa,2026-08-04,minimo,18.0
+75,GUIATH,393,HUM,Humedad relativa,2026-08-04,maximo,25.1
+75,GUIATH,393,HUM,Humedad relativa,2026-08-05,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-05,media,24.150694
+75,GUIATH,393,HUM,Humedad relativa,2026-08-05,minimo,19.7
+75,GUIATH,393,HUM,Humedad relativa,2026-08-05,maximo,29.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-06,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-06,media,29.726389
+75,GUIATH,393,HUM,Humedad relativa,2026-08-06,minimo,24.6
+75,GUIATH,393,HUM,Humedad relativa,2026-08-06,maximo,40.7
+75,GUIATH,393,HUM,Humedad relativa,2026-08-07,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-07,media,31.108334
+75,GUIATH,393,HUM,Humedad relativa,2026-08-07,minimo,23.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-07,maximo,39.8
+75,GUIATH,393,HUM,Humedad relativa,2026-08-08,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-08,media,33.125694
+75,GUIATH,393,HUM,Humedad relativa,2026-08-08,minimo,22.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-08,maximo,44.3
+75,GUIATH,393,HUM,Humedad relativa,2026-08-09,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-09,media,47.367363
+75,GUIATH,393,HUM,Humedad relativa,2026-08-09,minimo,31.1
+75,GUIATH,393,HUM,Humedad relativa,2026-08-09,maximo,71.6
+75,GUIATH,393,HUM,Humedad relativa,2026-08-10,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-10,media,70.9257
+75,GUIATH,393,HUM,Humedad relativa,2026-08-10,minimo,42.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-10,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-08-11,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-11,media,53.21736
+75,GUIATH,393,HUM,Humedad relativa,2026-08-11,minimo,31.7
+75,GUIATH,393,HUM,Humedad relativa,2026-08-11,maximo,91.5
+75,GUIATH,393,HUM,Humedad relativa,2026-08-12,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-12,media,35.734028
+75,GUIATH,393,HUM,Humedad relativa,2026-08-12,minimo,20.4
+75,GUIATH,393,HUM,Humedad relativa,2026-08-12,maximo,73.3
+75,GUIATH,393,HUM,Humedad relativa,2026-08-13,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-13,media,23.519444
+75,GUIATH,393,HUM,Humedad relativa,2026-08-13,minimo,15.6
+75,GUIATH,393,HUM,Humedad relativa,2026-08-13,maximo,38.2
+75,GUIATH,393,HUM,Humedad relativa,2026-08-14,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-14,media,23.881945
+75,GUIATH,393,HUM,Humedad relativa,2026-08-14,minimo,16.0
+75,GUIATH,393,HUM,Humedad relativa,2026-08-14,maximo,40.1
+75,GUIATH,393,HUM,Humedad relativa,2026-08-15,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-15,media,53.72014
+75,GUIATH,393,HUM,Humedad relativa,2026-08-15,minimo,19.4
+75,GUIATH,393,HUM,Humedad relativa,2026-08-15,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-16,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-16,media,75.93403
+75,GUIATH,393,HUM,Humedad relativa,2026-08-16,minimo,34.3
+75,GUIATH,393,HUM,Humedad relativa,2026-08-16,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-08-17,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-17,media,85.69236
+75,GUIATH,393,HUM,Humedad relativa,2026-08-17,minimo,64.3
+75,GUIATH,393,HUM,Humedad relativa,2026-08-17,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-08-18,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-18,media,67.736115
+75,GUIATH,393,HUM,Humedad relativa,2026-08-18,minimo,32.0
+75,GUIATH,393,HUM,Humedad relativa,2026-08-18,maximo,91.5
+75,GUIATH,393,HUM,Humedad relativa,2026-08-19,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-19,media,54.172916
+75,GUIATH,393,HUM,Humedad relativa,2026-08-19,minimo,22.4
+75,GUIATH,393,HUM,Humedad relativa,2026-08-19,maximo,86.4
+75,GUIATH,393,HUM,Humedad relativa,2026-08-20,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-20,media,50.145138
+75,GUIATH,393,HUM,Humedad relativa,2026-08-20,minimo,37.0
+75,GUIATH,393,HUM,Humedad relativa,2026-08-20,maximo,71.4
+75,GUIATH,393,HUM,Humedad relativa,2026-08-21,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-21,media,73.326385
+75,GUIATH,393,HUM,Humedad relativa,2026-08-21,minimo,34.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-21,maximo,93.2
+75,GUIATH,393,HUM,Humedad relativa,2026-08-22,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-22,media,82.541664
+75,GUIATH,393,HUM,Humedad relativa,2026-08-22,minimo,67.3
+75,GUIATH,393,HUM,Humedad relativa,2026-08-22,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-23,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-23,media,58.57639
+75,GUIATH,393,HUM,Humedad relativa,2026-08-23,minimo,25.8
+75,GUIATH,393,HUM,Humedad relativa,2026-08-23,maximo,85.1
+75,GUIATH,393,HUM,Humedad relativa,2026-08-24,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-24,media,58.110416
+75,GUIATH,393,HUM,Humedad relativa,2026-08-24,minimo,22.6
+75,GUIATH,393,HUM,Humedad relativa,2026-08-24,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-08-25,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-25,media,65.583336
+75,GUIATH,393,HUM,Humedad relativa,2026-08-25,minimo,18.6
+75,GUIATH,393,HUM,Humedad relativa,2026-08-25,maximo,90.1
+75,GUIATH,393,HUM,Humedad relativa,2026-08-26,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-26,media,71.35694
+75,GUIATH,393,HUM,Humedad relativa,2026-08-26,minimo,49.2
+75,GUIATH,393,HUM,Humedad relativa,2026-08-26,maximo,91.5
+75,GUIATH,393,HUM,Humedad relativa,2026-08-27,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-27,media,72.322914
+75,GUIATH,393,HUM,Humedad relativa,2026-08-27,minimo,36.4
+75,GUIATH,393,HUM,Humedad relativa,2026-08-27,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-08-28,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-28,media,80.62222
+75,GUIATH,393,HUM,Humedad relativa,2026-08-28,minimo,52.4
+75,GUIATH,393,HUM,Humedad relativa,2026-08-28,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-08-29,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-29,media,58.99375
+75,GUIATH,393,HUM,Humedad relativa,2026-08-29,minimo,44.6
+75,GUIATH,393,HUM,Humedad relativa,2026-08-29,maximo,89.7
+75,GUIATH,393,HUM,Humedad relativa,2026-08-30,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-30,media,56.454166
+75,GUIATH,393,HUM,Humedad relativa,2026-08-30,minimo,32.0
+75,GUIATH,393,HUM,Humedad relativa,2026-08-30,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-08-31,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-08-31,media,45.952084
+75,GUIATH,393,HUM,Humedad relativa,2026-08-31,minimo,21.1
+75,GUIATH,393,HUM,Humedad relativa,2026-08-31,maximo,76.4
+75,GUIATH,393,HUM,Humedad relativa,2026-09-01,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-01,media,41.800694
+75,GUIATH,393,HUM,Humedad relativa,2026-09-01,minimo,21.3
+75,GUIATH,393,HUM,Humedad relativa,2026-09-01,maximo,71.2
+75,GUIATH,393,HUM,Humedad relativa,2026-09-02,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-02,media,44.460415
+75,GUIATH,393,HUM,Humedad relativa,2026-09-02,minimo,26.1
+75,GUIATH,393,HUM,Humedad relativa,2026-09-02,maximo,63.8
+75,GUIATH,393,HUM,Humedad relativa,2026-09-03,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-03,media,47.81736
+75,GUIATH,393,HUM,Humedad relativa,2026-09-03,minimo,22.2
+75,GUIATH,393,HUM,Humedad relativa,2026-09-03,maximo,88.1
+75,GUIATH,393,HUM,Humedad relativa,2026-09-04,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-04,media,26.235416
+75,GUIATH,393,HUM,Humedad relativa,2026-09-04,minimo,13.4
+75,GUIATH,393,HUM,Humedad relativa,2026-09-04,maximo,52.2
+75,GUIATH,393,HUM,Humedad relativa,2026-09-05,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-05,media,26.5625
+75,GUIATH,393,HUM,Humedad relativa,2026-09-05,minimo,18.4
+75,GUIATH,393,HUM,Humedad relativa,2026-09-05,maximo,41.8
+75,GUIATH,393,HUM,Humedad relativa,2026-09-06,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-06,media,27.347221
+75,GUIATH,393,HUM,Humedad relativa,2026-09-06,minimo,19.0
+75,GUIATH,393,HUM,Humedad relativa,2026-09-06,maximo,43.6
+75,GUIATH,393,HUM,Humedad relativa,2026-09-07,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-07,media,30.783333
+75,GUIATH,393,HUM,Humedad relativa,2026-09-07,minimo,22.2
+75,GUIATH,393,HUM,Humedad relativa,2026-09-07,maximo,43.8
+75,GUIATH,393,HUM,Humedad relativa,2026-09-08,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-08,media,26.359028
+75,GUIATH,393,HUM,Humedad relativa,2026-09-08,minimo,20.6
+75,GUIATH,393,HUM,Humedad relativa,2026-09-08,maximo,33.3
+75,GUIATH,393,HUM,Humedad relativa,2026-09-09,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-09,media,28.54236
+75,GUIATH,393,HUM,Humedad relativa,2026-09-09,minimo,23.0
+75,GUIATH,393,HUM,Humedad relativa,2026-09-09,maximo,43.5
+75,GUIATH,393,HUM,Humedad relativa,2026-09-10,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-10,media,65.60694
+75,GUIATH,393,HUM,Humedad relativa,2026-09-10,minimo,41.8
+75,GUIATH,393,HUM,Humedad relativa,2026-09-10,maximo,90.9
+75,GUIATH,393,HUM,Humedad relativa,2026-09-11,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-11,media,83.64306
+75,GUIATH,393,HUM,Humedad relativa,2026-09-11,minimo,54.9
+75,GUIATH,393,HUM,Humedad relativa,2026-09-11,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-09-12,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-12,media,36.13403
+75,GUIATH,393,HUM,Humedad relativa,2026-09-12,minimo,20.1
+75,GUIATH,393,HUM,Humedad relativa,2026-09-12,maximo,51.6
+75,GUIATH,393,HUM,Humedad relativa,2026-09-13,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-13,media,32.66528
+75,GUIATH,393,HUM,Humedad relativa,2026-09-13,minimo,20.4
+75,GUIATH,393,HUM,Humedad relativa,2026-09-13,maximo,47.1
+75,GUIATH,393,HUM,Humedad relativa,2026-09-14,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-14,media,28.39514
+75,GUIATH,393,HUM,Humedad relativa,2026-09-14,minimo,18.3
+75,GUIATH,393,HUM,Humedad relativa,2026-09-14,maximo,39.7
+75,GUIATH,393,HUM,Humedad relativa,2026-09-15,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-15,media,26.491667
+75,GUIATH,393,HUM,Humedad relativa,2026-09-15,minimo,20.6
+75,GUIATH,393,HUM,Humedad relativa,2026-09-15,maximo,31.2
+75,GUIATH,393,HUM,Humedad relativa,2026-09-16,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-16,media,35.021526
+75,GUIATH,393,HUM,Humedad relativa,2026-09-16,minimo,16.5
+75,GUIATH,393,HUM,Humedad relativa,2026-09-16,maximo,75.3
+75,GUIATH,393,HUM,Humedad relativa,2026-09-17,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-17,media,68.890274
+75,GUIATH,393,HUM,Humedad relativa,2026-09-17,minimo,35.2
+75,GUIATH,393,HUM,Humedad relativa,2026-09-17,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-09-18,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-18,media,77.58264
+75,GUIATH,393,HUM,Humedad relativa,2026-09-18,minimo,50.2
+75,GUIATH,393,HUM,Humedad relativa,2026-09-18,maximo,90.1
+75,GUIATH,393,HUM,Humedad relativa,2026-09-19,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-19,media,73.54097
+75,GUIATH,393,HUM,Humedad relativa,2026-09-19,minimo,43.8
+75,GUIATH,393,HUM,Humedad relativa,2026-09-19,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-09-20,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-20,media,74.510414
+75,GUIATH,393,HUM,Humedad relativa,2026-09-20,minimo,48.3
+75,GUIATH,393,HUM,Humedad relativa,2026-09-20,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-09-21,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-21,media,41.59375
+75,GUIATH,393,HUM,Humedad relativa,2026-09-21,minimo,25.0
+75,GUIATH,393,HUM,Humedad relativa,2026-09-21,maximo,64.0
+75,GUIATH,393,HUM,Humedad relativa,2026-09-22,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-22,media,43.683914
+75,GUIATH,393,HUM,Humedad relativa,2026-09-22,minimo,33.7
+75,GUIATH,393,HUM,Humedad relativa,2026-09-22,maximo,57.4
+75,GUIATH,393,HUM,Humedad relativa,2026-09-23,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-23,media,41.519096
+75,GUIATH,393,HUM,Humedad relativa,2026-09-23,minimo,24.7
+75,GUIATH,393,HUM,Humedad relativa,2026-09-23,maximo,53.9
+75,GUIATH,393,HUM,Humedad relativa,2026-09-24,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-24,media,34.954166
+75,GUIATH,393,HUM,Humedad relativa,2026-09-24,minimo,27.2
+75,GUIATH,393,HUM,Humedad relativa,2026-09-24,maximo,42.2
+75,GUIATH,393,HUM,Humedad relativa,2026-09-25,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-25,media,37.302082
+75,GUIATH,393,HUM,Humedad relativa,2026-09-25,minimo,31.3
+75,GUIATH,393,HUM,Humedad relativa,2026-09-25,maximo,42.7
+75,GUIATH,393,HUM,Humedad relativa,2026-09-26,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-26,media,40.375694
+75,GUIATH,393,HUM,Humedad relativa,2026-09-26,minimo,32.0
+75,GUIATH,393,HUM,Humedad relativa,2026-09-26,maximo,62.6
+75,GUIATH,393,HUM,Humedad relativa,2026-09-27,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-27,media,59.502083
+75,GUIATH,393,HUM,Humedad relativa,2026-09-27,minimo,40.3
+75,GUIATH,393,HUM,Humedad relativa,2026-09-27,maximo,84.0
+75,GUIATH,393,HUM,Humedad relativa,2026-09-28,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-28,media,68.734024
+75,GUIATH,393,HUM,Humedad relativa,2026-09-28,minimo,47.0
+75,GUIATH,393,HUM,Humedad relativa,2026-09-28,maximo,81.9
+75,GUIATH,393,HUM,Humedad relativa,2026-09-29,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-09-29,media,72.6507
+75,GUIATH,393,HUM,Humedad relativa,2026-09-29,minimo,50.3
+75,GUIATH,393,HUM,Humedad relativa,2026-09-29,maximo,79.3
+75,GUIATH,393,HUM,Humedad relativa,2026-11-10,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-11-10,media,75.49861
+75,GUIATH,393,HUM,Humedad relativa,2026-11-10,minimo,52.3
+75,GUIATH,393,HUM,Humedad relativa,2026-11-10,maximo,91.6
+75,GUIATH,393,HUM,Humedad relativa,2026-11-11,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-11-11,media,91.322914
+75,GUIATH,393,HUM,Humedad relativa,2026-11-11,minimo,75.9
+75,GUIATH,393,HUM,Humedad relativa,2026-11-11,maximo,91.8
+75,GUIATH,393,HUM,Humedad relativa,2026-11-12,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-11-12,media,91.703476
+75,GUIATH,393,HUM,Humedad relativa,2026-11-12,minimo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-11-12,maximo,91.8
+75,GUIATH,393,HUM,Humedad relativa,2026-11-13,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-11-13,media,86.62222
+75,GUIATH,393,HUM,Humedad relativa,2026-11-13,minimo,59.3
+75,GUIATH,393,HUM,Humedad relativa,2026-11-13,maximo,91.7
+75,GUIATH,393,HUM,Humedad relativa,2026-11-14,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-11-14,media,76.923615
+75,GUIATH,393,HUM,Humedad relativa,2026-11-14,minimo,47.4
+75,GUIATH,393,HUM,Humedad relativa,2026-11-14,maximo,90.8
+75,GUIATH,393,HUM,Humedad relativa,2026-11-15,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-11-15,media,73.10347
+75,GUIATH,393,HUM,Humedad relativa,2026-11-15,minimo,45.8
+75,GUIATH,393,HUM,Humedad relativa,2026-11-15,maximo,90.1
+75,GUIATH,393,HUM,Humedad relativa,2026-11-16,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-11-16,media,72.95556
+75,GUIATH,393,HUM,Humedad relativa,2026-11-16,minimo,49.6
+75,GUIATH,393,HUM,Humedad relativa,2026-11-16,maximo,90.0
+75,GUIATH,393,HUM,Humedad relativa,2026-12-13,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-12-13,media,71.49548
+75,GUIATH,393,HUM,Humedad relativa,2026-12-13,minimo,49.2
+75,GUIATH,393,HUM,Humedad relativa,2026-12-13,maximo,93.2
+75,GUIATH,393,HUM,Humedad relativa,2026-12-14,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-12-14,media,74.90278
+75,GUIATH,393,HUM,Humedad relativa,2026-12-14,minimo,59.7
+75,GUIATH,393,HUM,Humedad relativa,2026-12-14,maximo,90.8
+75,GUIATH,393,HUM,Humedad relativa,2026-12-15,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-12-15,media,57.820835
+75,GUIATH,393,HUM,Humedad relativa,2026-12-15,minimo,28.9
+75,GUIATH,393,HUM,Humedad relativa,2026-12-15,maximo,86.4
+75,GUIATH,393,HUM,Humedad relativa,2026-12-16,total,
+75,GUIATH,393,HUM,Humedad relativa,2026-12-16,media,40.48169
+75,GUIATH,393,HUM,Humedad relativa,2026-12-16,minimo,24.6
+75,GUIATH,393,HUM,Humedad relativa,2026-12-16,maximo,83.0
+75,GUIATH,395,RAIN,Precipitación,2026-01-01,total,26.6
+75,GUIATH,395,RAIN,Precipitación,2026-01-01,media,
+75,GUIATH,395,RAIN,Precipitación,2026-01-01,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-01,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-02,total,16.5
+75,GUIATH,395,RAIN,Precipitación,2026-01-02,media,
+75,GUIATH,395,RAIN,Precipitación,2026-01-02,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-02,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-03,total,2.1
+75,GUIATH,395,RAIN,Precipitación,2026-01-03,media,
+75,GUIATH,395,RAIN,Precipitación,2026-01-03,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-03,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-05,total,0.6
+75,GUIATH,395,RAIN,Precipitación,2026-01-05,media,
+75,GUIATH,395,RAIN,Precipitación,2026-01-05,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-05,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-18,total,6.6
+75,GUIATH,395,RAIN,Precipitación,2026-01-18,media,
+75,GUIATH,395,RAIN,Precipitación,2026-01-18,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-18,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-27,total,0.1
+75,GUIATH,395,RAIN,Precipitación,2026-01-27,media,
+75,GUIATH,395,RAIN,Precipitación,2026-01-27,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-01-27,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-03,total,5.1
+75,GUIATH,395,RAIN,Precipitación,2026-03-03,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-03,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-03,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-05,total,0.8
+75,GUIATH,395,RAIN,Precipitación,2026-03-05,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-05,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-05,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-06,total,2.8
+75,GUIATH,395,RAIN,Precipitación,2026-03-06,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-06,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-06,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-11,total,0.2
+75,GUIATH,395,RAIN,Precipitación,2026-03-11,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-11,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-11,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-18,total,9.9
+75,GUIATH,395,RAIN,Precipitación,2026-03-18,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-18,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-18,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-19,total,30.6
+75,GUIATH,395,RAIN,Precipitación,2026-03-19,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-19,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-19,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-20,total,64.2
+75,GUIATH,395,RAIN,Precipitación,2026-03-20,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-20,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-20,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-21,total,28.9
+75,GUIATH,395,RAIN,Precipitación,2026-03-21,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-21,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-21,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-22,total,8.5
+75,GUIATH,395,RAIN,Precipitación,2026-03-22,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-22,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-22,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-23,total,19.2
+75,GUIATH,395,RAIN,Precipitación,2026-03-23,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-23,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-23,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-24,total,12.2
+75,GUIATH,395,RAIN,Precipitación,2026-03-24,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-24,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-24,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-25,total,6.6
+75,GUIATH,395,RAIN,Precipitación,2026-03-25,media,
+75,GUIATH,395,RAIN,Precipitación,2026-03-25,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-03-25,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-04-04,total,0.7
+75,GUIATH,395,RAIN,Precipitación,2026-04-04,media,
+75,GUIATH,395,RAIN,Precipitación,2026-04-04,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-04-04,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-04-07,total,0.7
+75,GUIATH,395,RAIN,Precipitación,2026-04-07,media,
+75,GUIATH,395,RAIN,Precipitación,2026-04-07,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-04-07,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-04-08,total,0.1
+75,GUIATH,395,RAIN,Precipitación,2026-04-08,media,
+75,GUIATH,395,RAIN,Precipitación,2026-04-08,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-04-08,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-04-25,total,0.4
+75,GUIATH,395,RAIN,Precipitación,2026-04-25,media,
+75,GUIATH,395,RAIN,Precipitación,2026-04-25,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-04-25,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-05-02,total,0.6
+75,GUIATH,395,RAIN,Precipitación,2026-05-02,media,
+75,GUIATH,395,RAIN,Precipitación,2026-05-02,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-05-02,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-05-06,total,3.6
+75,GUIATH,395,RAIN,Precipitación,2026-05-06,media,
+75,GUIATH,395,RAIN,Precipitación,2026-05-06,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-05-06,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-05-07,total,0.3
+75,GUIATH,395,RAIN,Precipitación,2026-05-07,media,
+75,GUIATH,395,RAIN,Precipitación,2026-05-07,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-05-07,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-05-10,total,0.5
+75,GUIATH,395,RAIN,Precipitación,2026-05-10,media,
+75,GUIATH,395,RAIN,Precipitación,2026-05-10,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-05-10,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-06-23,total,0.1
+75,GUIATH,395,RAIN,Precipitación,2026-06-23,media,
+75,GUIATH,395,RAIN,Precipitación,2026-06-23,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-06-23,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-06-24,total,0.1
+75,GUIATH,395,RAIN,Precipitación,2026-06-24,media,
+75,GUIATH,395,RAIN,Precipitación,2026-06-24,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-06-24,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-06-25,total,0.8
+75,GUIATH,395,RAIN,Precipitación,2026-06-25,media,
+75,GUIATH,395,RAIN,Precipitación,2026-06-25,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-06-25,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-08-17,total,0.6
+75,GUIATH,395,RAIN,Precipitación,2026-08-17,media,
+75,GUIATH,395,RAIN,Precipitación,2026-08-17,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-08-17,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-08-18,total,0.1
+75,GUIATH,395,RAIN,Precipitación,2026-08-18,media,
+75,GUIATH,395,RAIN,Precipitación,2026-08-18,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-08-18,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-08-27,total,0.3
+75,GUIATH,395,RAIN,Precipitación,2026-08-27,media,
+75,GUIATH,395,RAIN,Precipitación,2026-08-27,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-08-27,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-08-28,total,0.1
+75,GUIATH,395,RAIN,Precipitación,2026-08-28,media,
+75,GUIATH,395,RAIN,Precipitación,2026-08-28,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-08-28,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-09-11,total,0.3
+75,GUIATH,395,RAIN,Precipitación,2026-09-11,media,
+75,GUIATH,395,RAIN,Precipitación,2026-09-11,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-09-11,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-09-27,total,2.5
+75,GUIATH,395,RAIN,Precipitación,2026-09-27,media,
+75,GUIATH,395,RAIN,Precipitación,2026-09-27,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-09-27,maximo,
+75,GUIATH,395,RAIN,Precipitación,2026-11-11,total,1.7
+75,GUIATH,395,RAIN,Precipitación,2026-11-11,media,
+75,GUIATH,395,RAIN,Precipitación,2026-11-11,minimo,
+75,GUIATH,395,RAIN,Precipitación,2026-11-11,maximo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-01,total,3674.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-01,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-01,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-01,maximo,279.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-02,total,5512.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-02,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-02,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-02,maximo,252.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-03,total,13338.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-03,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-03,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-03,maximo,641.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-04,total,22587.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-04,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-04,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-04,maximo,651.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-05,total,15304.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-05,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-05,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-05,maximo,766.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-06,total,10584.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-06,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-06,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-06,maximo,625.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-07,total,16600.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-07,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-07,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-07,maximo,654.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-08,total,23645.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-08,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-08,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-08,maximo,669.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-09,total,15237.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-09,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-09,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-09,maximo,803.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-10,total,11333.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-10,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-10,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-10,maximo,530.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-11,total,22179.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-11,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-11,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-11,maximo,640.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-12,total,19938.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-12,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-12,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-12,maximo,678.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-13,total,5344.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-13,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-13,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-13,maximo,531.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-14,total,9153.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-14,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-14,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-14,maximo,501.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-15,total,7796.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-15,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-15,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-15,maximo,302.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-16,total,24376.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-16,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-16,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-16,maximo,724.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-17,total,20768.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-17,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-17,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-17,maximo,799.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-18,total,20422.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-18,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-18,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-18,maximo,768.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-19,total,8193.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-19,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-19,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-19,maximo,492.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-20,total,17572.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-20,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-20,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-20,maximo,713.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-21,total,22861.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-21,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-21,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-21,maximo,704.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-22,total,22282.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-22,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-22,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-22,maximo,770.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-23,total,27052.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-23,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-23,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-23,maximo,916.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-24,total,14005.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-24,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-24,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-24,maximo,608.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-25,total,23668.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-25,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-25,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-25,maximo,790.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-26,total,29225.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-26,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-26,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-26,maximo,750.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-27,total,22237.0
+75,GUIATH,398,RAD,Radiación solar,2026-01-27,media,
+75,GUIATH,398,RAD,Radiación solar,2026-01-27,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-01-27,maximo,769.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-02,total,34563.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-02,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-02,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-02,maximo,902.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-03,total,35573.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-03,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-03,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-03,maximo,957.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-04,total,31137.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-04,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-04,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-04,maximo,1059.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-05,total,11876.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-05,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-05,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-05,maximo,791.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-06,total,10631.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-06,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-06,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-06,maximo,591.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-07,total,13326.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-07,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-07,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-07,maximo,548.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-08,total,20438.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-08,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-08,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-08,maximo,781.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-09,total,24388.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-09,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-09,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-09,maximo,879.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-10,total,18511.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-10,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-10,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-10,maximo,729.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-11,total,10780.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-11,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-11,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-11,maximo,560.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-12,total,17440.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-12,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-12,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-12,maximo,714.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-13,total,35115.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-13,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-13,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-13,maximo,859.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-14,total,36899.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-14,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-14,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-14,maximo,917.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-15,total,38435.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-15,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-15,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-15,maximo,940.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-16,total,27533.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-16,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-16,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-16,maximo,921.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-17,total,28015.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-17,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-17,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-17,maximo,1184.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-18,total,10411.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-18,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-18,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-18,maximo,767.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-19,total,12494.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-19,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-19,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-19,maximo,583.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-20,total,4796.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-20,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-20,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-20,maximo,237.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-21,total,9020.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-21,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-21,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-21,maximo,508.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-22,total,16616.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-22,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-22,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-22,maximo,724.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-23,total,12721.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-23,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-23,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-23,maximo,714.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-24,total,13493.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-24,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-24,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-24,maximo,742.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-25,total,27807.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-25,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-25,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-25,maximo,1272.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-26,total,31409.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-26,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-26,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-26,maximo,1085.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-27,total,10648.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-27,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-27,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-27,maximo,554.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-28,total,27077.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-28,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-28,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-28,maximo,1141.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-29,total,32456.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-29,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-29,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-29,maximo,957.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-30,total,44298.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-30,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-30,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-30,maximo,1004.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-31,total,41505.0
+75,GUIATH,398,RAD,Radiación solar,2026-03-31,media,
+75,GUIATH,398,RAD,Radiación solar,2026-03-31,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-03-31,maximo,961.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-01,total,33899.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-01,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-01,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-01,maximo,853.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-02,total,39959.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-02,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-02,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-02,maximo,951.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-03,total,39055.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-03,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-03,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-03,maximo,1001.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-04,total,31957.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-04,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-04,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-04,maximo,1003.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-05,total,39390.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-05,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-05,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-05,maximo,968.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-06,total,43602.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-06,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-06,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-06,maximo,991.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-07,total,23220.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-07,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-07,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-07,maximo,1018.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-08,total,19536.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-08,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-08,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-08,maximo,679.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-09,total,6375.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-09,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-09,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-09,maximo,858.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-10,total,11610.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-10,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-10,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-10,maximo,1105.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-11,total,12375.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-11,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-11,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-11,maximo,1040.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-12,total,2300.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-12,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-12,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-12,maximo,351.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-13,total,16798.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-13,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-13,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-13,maximo,1050.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-14,total,17568.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-14,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-14,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-14,maximo,1037.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-17,total,37966.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-17,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-17,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-17,maximo,987.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-18,total,32160.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-18,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-18,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-18,maximo,994.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-19,total,42975.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-19,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-19,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-19,maximo,997.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-20,total,46841.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-20,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-20,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-20,maximo,1024.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-21,total,28931.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-21,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-21,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-21,maximo,941.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-22,total,19299.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-22,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-22,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-22,maximo,1086.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-23,total,21844.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-23,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-23,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-23,maximo,1089.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-24,total,37312.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-24,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-24,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-24,maximo,1108.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-25,total,11685.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-25,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-25,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-25,maximo,694.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-26,total,8906.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-26,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-26,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-26,maximo,813.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-27,total,22398.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-27,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-27,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-27,maximo,1002.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-28,total,19422.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-28,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-28,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-28,maximo,902.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-29,total,15901.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-29,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-29,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-29,maximo,695.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-30,total,24391.0
+75,GUIATH,398,RAD,Radiación solar,2026-04-30,media,
+75,GUIATH,398,RAD,Radiación solar,2026-04-30,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-04-30,maximo,991.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-01,total,35937.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-01,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-01,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-01,maximo,1170.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-02,total,16098.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-02,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-02,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-02,maximo,893.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-03,total,34717.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-03,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-03,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-03,maximo,1089.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-04,total,47769.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-04,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-04,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-04,maximo,1021.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-05,total,29947.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-05,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-05,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-05,maximo,1120.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-06,total,12048.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-06,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-06,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-06,maximo,745.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-07,total,22486.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-07,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-07,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-07,maximo,1095.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-08,total,44467.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-08,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-08,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-08,maximo,1197.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-09,total,42619.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-09,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-09,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-09,maximo,1187.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-10,total,10159.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-10,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-10,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-10,maximo,257.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-11,total,49330.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-11,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-11,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-11,maximo,1181.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-12,total,32796.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-12,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-12,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-12,maximo,1102.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-13,total,20551.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-13,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-13,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-13,maximo,830.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-14,total,20722.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-14,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-14,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-14,maximo,949.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-15,total,20162.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-15,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-15,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-15,maximo,1086.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-16,total,15970.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-16,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-16,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-16,maximo,535.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-17,total,19039.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-17,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-17,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-17,maximo,853.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-18,total,25645.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-18,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-18,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-18,maximo,767.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-19,total,46279.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-19,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-19,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-19,maximo,1123.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-20,total,50512.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-20,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-20,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-20,maximo,1055.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-21,total,50518.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-21,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-21,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-21,maximo,1055.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-22,total,50688.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-22,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-22,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-22,maximo,1061.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-23,total,47852.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-23,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-23,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-23,maximo,1064.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-24,total,51282.0
+75,GUIATH,398,RAD,Radiación solar,2026-05-24,media,
+75,GUIATH,398,RAD,Radiación solar,2026-05-24,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-05-24,maximo,1059.0
+75,GUIATH,398,RAD,Radiación solar,2026-06-22,total,50825.0
+75,GUIATH,398,RAD,Radiación solar,2026-06-22,media,
+75,GUIATH,398,RAD,Radiación solar,2026-06-22,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-06-22,maximo,1064.0
+75,GUIATH,398,RAD,Radiación solar,2026-06-23,total,20188.0
+75,GUIATH,398,RAD,Radiación solar,2026-06-23,media,
+75,GUIATH,398,RAD,Radiación solar,2026-06-23,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-06-23,maximo,853.0
+75,GUIATH,398,RAD,Radiación solar,2026-06-24,total,20368.0
+75,GUIATH,398,RAD,Radiación solar,2026-06-24,media,
+75,GUIATH,398,RAD,Radiación solar,2026-06-24,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-06-24,maximo,798.0
+75,GUIATH,398,RAD,Radiación solar,2026-06-25,total,42748.0
+75,GUIATH,398,RAD,Radiación solar,2026-06-25,media,
+75,GUIATH,398,RAD,Radiación solar,2026-06-25,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-06-25,maximo,1094.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-13,total,34506.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-13,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-13,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-13,maximo,1185.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-14,total,49484.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-14,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-14,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-14,maximo,1022.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-15,total,47021.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-15,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-15,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-15,maximo,985.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-16,total,46807.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-16,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-16,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-16,maximo,988.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-17,total,46544.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-17,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-17,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-17,maximo,984.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-18,total,46030.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-18,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-18,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-18,maximo,985.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-19,total,46417.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-19,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-19,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-19,maximo,989.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-20,total,45464.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-20,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-20,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-20,maximo,974.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-21,total,46950.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-21,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-21,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-21,maximo,1000.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-22,total,45197.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-22,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-22,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-22,maximo,976.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-23,total,43433.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-23,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-23,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-23,maximo,1016.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-24,total,46166.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-24,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-24,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-24,maximo,982.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-25,total,49151.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-25,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-25,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-25,maximo,1029.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-26,total,49113.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-26,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-26,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-26,maximo,1033.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-27,total,40151.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-27,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-27,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-27,maximo,1059.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-28,total,46698.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-28,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-28,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-28,maximo,994.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-29,total,30994.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-29,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-29,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-29,maximo,955.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-30,total,40488.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-30,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-30,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-30,maximo,1028.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-31,total,43246.0
+75,GUIATH,398,RAD,Radiación solar,2026-07-31,media,
+75,GUIATH,398,RAD,Radiación solar,2026-07-31,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-07-31,maximo,933.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-01,total,37888.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-01,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-01,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-01,maximo,942.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-02,total,42071.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-02,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-02,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-02,maximo,960.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-03,total,43253.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-03,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-03,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-03,maximo,939.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-04,total,42990.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-04,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-04,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-04,maximo,933.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-05,total,43469.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-05,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-05,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-05,maximo,941.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-06,total,45855.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-06,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-06,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-06,maximo,983.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-07,total,46982.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-07,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-07,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-07,maximo,1006.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-08,total,44958.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-08,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-08,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-08,maximo,968.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-09,total,46453.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-09,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-09,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-09,maximo,994.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-10,total,45883.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-10,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-10,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-10,maximo,996.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-11,total,46851.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-11,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-11,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-11,maximo,999.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-12,total,46817.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-12,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-12,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-12,maximo,1012.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-13,total,43835.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-13,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-13,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-13,maximo,951.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-14,total,44113.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-14,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-14,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-14,maximo,957.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-15,total,41016.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-15,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-15,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-15,maximo,1019.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-16,total,13530.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-16,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-16,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-16,maximo,570.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-17,total,16247.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-17,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-17,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-17,maximo,790.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-18,total,43479.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-18,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-18,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-18,maximo,1050.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-19,total,40778.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-19,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-19,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-19,maximo,982.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-20,total,42581.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-20,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-20,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-20,maximo,959.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-21,total,38601.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-21,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-21,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-21,maximo,1014.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-22,total,20632.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-22,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-22,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-22,maximo,704.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-23,total,43410.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-23,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-23,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-23,maximo,1063.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-24,total,31938.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-24,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-24,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-24,maximo,1077.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-25,total,42018.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-25,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-25,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-25,maximo,978.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-26,total,31479.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-26,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-26,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-26,maximo,1053.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-27,total,15936.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-27,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-27,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-27,maximo,807.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-28,total,26073.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-28,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-28,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-28,maximo,943.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-29,total,44727.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-29,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-29,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-29,maximo,989.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-30,total,41137.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-30,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-30,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-30,maximo,1075.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-31,total,43654.0
+75,GUIATH,398,RAD,Radiación solar,2026-08-31,media,
+75,GUIATH,398,RAD,Radiación solar,2026-08-31,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-08-31,maximo,972.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-01,total,44111.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-01,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-01,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-01,maximo,982.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-02,total,44529.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-02,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-02,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-02,maximo,993.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-03,total,43193.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-03,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-03,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-03,maximo,968.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-04,total,37329.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-04,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-04,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-04,maximo,980.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-05,total,31536.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-05,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-05,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-05,maximo,989.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-06,total,41576.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-06,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-06,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-06,maximo,967.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-07,total,37852.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-07,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-07,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-07,maximo,878.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-08,total,37623.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-08,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-08,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-08,maximo,941.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-09,total,38343.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-09,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-09,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-09,maximo,894.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-10,total,36870.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-10,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-10,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-10,maximo,1048.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-11,total,12634.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-11,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-11,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-11,maximo,577.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-12,total,34547.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-12,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-12,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-12,maximo,882.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-13,total,37019.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-13,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-13,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-13,maximo,862.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-14,total,40092.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-14,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-14,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-14,maximo,923.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-15,total,37357.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-15,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-15,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-15,maximo,916.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-16,total,40006.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-16,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-16,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-16,maximo,921.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-17,total,13170.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-17,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-17,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-17,maximo,528.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-18,total,10538.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-18,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-18,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-18,maximo,543.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-19,total,19810.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-19,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-19,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-19,maximo,973.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-20,total,15764.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-20,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-20,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-20,maximo,753.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-21,total,33330.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-21,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-21,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-21,maximo,933.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-22,total,32241.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-22,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-22,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-22,maximo,931.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-23,total,38484.5
+75,GUIATH,398,RAD,Radiación solar,2026-09-23,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-23,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-23,maximo,1154.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-24,total,34120.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-24,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-24,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-24,maximo,838.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-25,total,18368.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-25,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-25,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-25,maximo,784.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-26,total,9479.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-26,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-26,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-26,maximo,300.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-27,total,8612.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-27,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-27,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-27,maximo,482.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-28,total,35548.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-28,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-28,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-28,maximo,986.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-29,total,3650.0
+75,GUIATH,398,RAD,Radiación solar,2026-09-29,media,
+75,GUIATH,398,RAD,Radiación solar,2026-09-29,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-09-29,maximo,625.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-10,total,19980.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-10,media,
+75,GUIATH,398,RAD,Radiación solar,2026-11-10,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-11-10,maximo,686.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-11,total,2567.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-11,media,
+75,GUIATH,398,RAD,Radiación solar,2026-11-11,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-11-11,maximo,240.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-12,total,9676.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-12,media,
+75,GUIATH,398,RAD,Radiación solar,2026-11-12,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-11-12,maximo,393.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-13,total,9458.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-13,media,
+75,GUIATH,398,RAD,Radiación solar,2026-11-13,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-11-13,maximo,500.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-14,total,18140.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-14,media,
+75,GUIATH,398,RAD,Radiación solar,2026-11-14,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-11-14,maximo,814.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-15,total,14490.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-15,media,
+75,GUIATH,398,RAD,Radiación solar,2026-11-15,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-11-15,maximo,715.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-16,total,22960.0
+75,GUIATH,398,RAD,Radiación solar,2026-11-16,media,
+75,GUIATH,398,RAD,Radiación solar,2026-11-16,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-11-16,maximo,931.0
+75,GUIATH,398,RAD,Radiación solar,2026-12-13,total,12955.0
+75,GUIATH,398,RAD,Radiación solar,2026-12-13,media,
+75,GUIATH,398,RAD,Radiación solar,2026-12-13,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-12-13,maximo,650.0
+75,GUIATH,398,RAD,Radiación solar,2026-12-14,total,14301.0
+75,GUIATH,398,RAD,Radiación solar,2026-12-14,media,
+75,GUIATH,398,RAD,Radiación solar,2026-12-14,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-12-14,maximo,521.0
+75,GUIATH,398,RAD,Radiación solar,2026-12-15,total,22888.0
+75,GUIATH,398,RAD,Radiación solar,2026-12-15,media,
+75,GUIATH,398,RAD,Radiación solar,2026-12-15,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-12-15,maximo,729.0
+75,GUIATH,398,RAD,Radiación solar,2026-12-16,total,22330.0
+75,GUIATH,398,RAD,Radiación solar,2026-12-16,media,
+75,GUIATH,398,RAD,Radiación solar,2026-12-16,minimo,
+75,GUIATH,398,RAD,Radiación solar,2026-12-16,maximo,639.0

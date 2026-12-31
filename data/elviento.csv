@@ -1,0 +1,1609 @@
+estacion_id,estacion_nombre,sensor_id,sensor_alias,sensor_nombre,fecha_observacion,metrica,valor
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-01,media,2.555
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-01,minimo,1.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-01,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-02,media,1.621519
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-02,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-02,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-03,media,1.4076389
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-03,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-03,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-04,media,1.2930555
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-04,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-04,maximo,2.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-05,media,1.9368056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-05,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-05,maximo,4.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-06,media,2.53125
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-06,minimo,1.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-06,maximo,5.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-07,media,3.1715279
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-07,minimo,1.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-07,maximo,6.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-08,media,2.1055555
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-08,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-08,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-09,media,2.007639
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-09,minimo,1.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-09,maximo,3.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-10,media,2.0958333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-10,minimo,0.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-10,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-11,media,2.0631945
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-11,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-11,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-12,media,2.0215278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-12,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-12,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-13,media,2.30625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-13,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-13,maximo,6.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-14,media,2.48125
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-14,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-14,maximo,6.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-15,media,2.1006944
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-15,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-15,maximo,4.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-16,media,1.8104167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-16,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-16,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-17,media,1.9055556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-17,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-17,maximo,5.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-18,media,2.2006946
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-18,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-18,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-19,media,3.1888888
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-19,minimo,1.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-19,maximo,6.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-20,media,2.2013888
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-20,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-20,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-21,media,2.0222223
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-21,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-21,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-22,media,1.9291667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-22,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-22,maximo,3.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-23,media,1.9486111
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-23,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-23,maximo,5.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-24,media,2.5027778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-24,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-24,maximo,5.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-25,media,2.354054
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-25,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-25,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-26,media,1.6709303
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-26,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-26,maximo,2.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-27,media,1.8548611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-27,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-27,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-28,media,1.5576389
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-28,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-28,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-29,media,1.6097223
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-29,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-29,maximo,2.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-30,media,1.9604167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-30,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-30,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-31,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-31,media,2.0368056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-31,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-01-31,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-01,media,1.675
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-01,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-01,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-02,media,1.6277778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-02,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-02,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-03,media,1.8652778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-03,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-03,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-04,media,1.8666667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-04,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-04,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-05,media,1.8402778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-05,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-05,maximo,3.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-06,media,1.6166667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-06,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-06,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-07,media,1.6791667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-07,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-07,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-08,media,2.1527777
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-08,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-08,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-09,media,2.1236112
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-09,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-09,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-10,media,1.8208333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-10,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-10,maximo,4.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-11,media,1.9319445
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-11,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-11,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-12,media,1.7708334
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-12,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-12,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-13,media,2.0465279
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-13,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-13,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-14,media,3.0618055
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-14,minimo,1.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-14,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-15,media,2.6305556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-15,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-15,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-16,media,2.3083334
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-16,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-16,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-17,media,1.5833334
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-17,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-17,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-18,media,1.8333334
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-18,minimo,0.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-18,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-19,media,2.5145833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-19,minimo,1.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-19,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-20,media,2.3305554
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-20,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-20,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-21,media,1.7847222
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-21,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-21,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-22,media,1.4847223
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-22,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-22,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-23,media,2.1493056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-23,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-23,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-24,media,2.0354166
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-24,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-24,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-25,media,2.1034722
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-25,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-25,maximo,5.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-26,media,4.370139
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-26,minimo,1.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-26,maximo,8.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-27,media,3.663889
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-27,minimo,0.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-27,maximo,7.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-28,media,3.7027779
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-28,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-02-28,maximo,6.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-01,media,4.640278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-01,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-01,maximo,9.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-02,media,1.9729167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-02,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-02,maximo,5.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-03,media,2.3152778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-03,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-03,maximo,6.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-04,media,1.4409722
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-04,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-04,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-05,media,2.6395833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-05,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-05,maximo,6.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-06,media,2.6590278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-06,minimo,0.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-06,maximo,6.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-07,media,2.9340277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-07,minimo,1.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-07,maximo,5.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-08,media,2.7854166
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-08,minimo,1.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-08,maximo,4.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-09,media,2.932639
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-09,minimo,1.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-09,maximo,5.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-10,media,2.9256945
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-10,minimo,1.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-10,maximo,4.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-11,media,2.723611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-11,minimo,1.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-11,maximo,5.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-12,media,2.7152777
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-12,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-12,maximo,5.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-13,media,2.223611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-13,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-13,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-14,media,1.8131944
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-14,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-14,maximo,4.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-15,media,2.495139
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-15,minimo,1.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-15,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-16,media,1.7583333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-16,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-16,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-17,media,1.7138889
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-17,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-17,maximo,2.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-18,media,2.1270833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-18,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-18,maximo,4.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-19,media,1.7729167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-19,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-19,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-20,media,1.8833333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-20,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-20,maximo,5.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-21,media,1.6756945
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-21,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-21,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-22,media,1.9222223
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-22,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-22,maximo,4.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-23,media,1.6222222
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-23,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-23,maximo,2.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-24,media,1.9083333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-24,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-24,maximo,4.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-25,media,1.8930556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-25,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-25,maximo,4.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-26,media,1.75
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-26,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-26,maximo,5.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-27,media,2.1125
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-27,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-27,maximo,5.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-28,media,2.604861
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-28,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-28,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-29,media,2.45
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-29,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-29,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-30,media,2.31875
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-30,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-30,maximo,4.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-31,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-31,media,2.2145834
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-31,minimo,1.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-03-31,maximo,4.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-01,media,2.10625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-01,minimo,0.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-01,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-02,media,1.9916667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-02,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-02,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-03,media,1.8152778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-03,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-03,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-04,media,1.2715278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-04,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-04,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-05,media,1.5027778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-05,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-05,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-06,media,1.7263889
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-06,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-06,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-07,media,1.7444445
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-07,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-07,maximo,6.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-08,media,1.9777777
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-08,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-08,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-09,media,2.2381945
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-09,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-09,maximo,7.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-10,media,1.55625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-10,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-10,maximo,3.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-11,media,1.975
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-11,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-11,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-12,media,3.075
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-12,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-12,maximo,6.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-13,media,3.0743055
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-13,minimo,1.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-13,maximo,5.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-14,media,2.5881944
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-14,minimo,1.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-14,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-15,media,2.2444444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-15,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-15,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-16,media,1.6229167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-16,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-16,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-17,media,1.4833333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-17,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-17,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-18,media,1.7861111
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-18,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-18,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-19,media,2.398611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-19,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-19,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-20,media,1.4458333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-20,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-20,maximo,2.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-21,media,1.2236111
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-21,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-21,maximo,2.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-22,media,1.2638888
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-22,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-22,maximo,2.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-23,media,1.7666667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-23,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-23,maximo,2.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-24,media,2.1583333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-24,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-24,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-25,media,1.9715278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-25,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-25,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-26,media,2.7125
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-26,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-26,maximo,6.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-27,media,1.8652778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-27,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-27,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-28,media,1.4958333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-28,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-28,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-29,media,0.85
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-29,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-29,maximo,2.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-30,media,1.8673611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-30,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-04-30,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-01,media,1.6965277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-01,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-01,maximo,2.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-02,media,1.5784723
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-02,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-02,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-03,media,1.5826389
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-03,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-03,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-04,media,1.8361111
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-04,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-04,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-05,media,1.7048612
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-05,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-05,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-06,media,1.6305555
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-06,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-06,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-07,media,1.7590277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-07,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-07,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-08,media,1.7333333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-08,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-08,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-09,media,1.5555556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-09,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-09,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-10,media,1.6722223
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-10,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-10,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-11,media,1.6430556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-11,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-11,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-12,media,1.9013889
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-12,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-12,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-13,media,2.3611112
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-13,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-13,maximo,4.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-14,media,2.0611112
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-14,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-14,maximo,5.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-15,media,2.5465279
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-15,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-15,maximo,6.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-16,media,2.4805555
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-16,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-16,maximo,6.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-17,media,3.0472221
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-17,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-17,maximo,6.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-18,media,2.6152778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-18,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-18,maximo,6.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-19,media,1.9625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-19,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-19,maximo,5.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-20,media,2.0069444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-20,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-20,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-21,media,1.9868056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-21,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-21,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-22,media,1.8125
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-22,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-22,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-23,media,1.8145833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-23,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-23,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-24,media,1.5868056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-24,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-24,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-25,media,1.6555556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-25,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-25,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-26,media,1.1791667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-26,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-26,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-27,media,1.5319444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-27,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-27,maximo,3.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-28,media,2.00625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-28,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-28,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-29,media,2.5145833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-29,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-29,maximo,5.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-30,media,2.495139
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-30,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-30,maximo,5.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-31,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-31,media,2.0402777
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-31,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-05-31,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-01,media,1.8743056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-01,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-01,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-02,media,2.3111112
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-02,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-02,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-03,media,2.2416666
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-03,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-03,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-04,media,2.067361
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-04,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-04,maximo,4.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-05,media,2.4743056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-05,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-05,maximo,5.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-06,media,2.8125
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-06,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-06,maximo,6.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-07,media,2.2194445
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-07,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-07,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-08,media,2.229861
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-08,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-08,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-09,media,2.4840279
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-09,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-09,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-10,media,2.323611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-10,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-10,maximo,5.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-11,media,1.8041667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-11,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-11,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-12,media,1.4923611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-12,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-12,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-13,media,1.7791667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-13,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-13,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-14,media,2.5333333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-14,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-14,maximo,5.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-15,media,2.2027779
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-15,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-15,maximo,5.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-16,media,2.1694446
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-16,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-16,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-17,media,1.7638888
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-17,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-17,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-18,media,1.9194444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-18,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-18,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-19,media,1.4979167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-19,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-19,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-20,media,1.85625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-20,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-20,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-21,media,1.6770834
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-21,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-21,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-22,media,1.9041667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-22,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-22,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-23,media,1.5444444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-23,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-23,maximo,4.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-24,media,1.7229167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-24,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-24,maximo,3.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-25,media,2.9159722
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-25,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-25,maximo,5.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-26,media,1.5673611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-26,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-26,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-27,media,2.098611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-27,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-27,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-28,media,2.05625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-28,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-28,maximo,4.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-29,media,1.3868055
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-29,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-29,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-30,media,1.6902778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-30,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-06-30,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-01,media,2.0402777
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-01,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-01,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-02,media,1.9743055
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-02,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-02,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-03,media,1.6333333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-03,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-03,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-04,media,1.4729167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-04,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-04,maximo,2.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-05,media,1.7944444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-05,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-05,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-06,media,1.8569444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-06,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-06,maximo,5.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-07,media,1.3590277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-07,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-07,maximo,3.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-08,media,1.3729167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-08,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-08,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-09,media,1.7513889
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-09,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-09,maximo,4.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-10,media,1.8520833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-10,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-10,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-11,media,1.6201389
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-11,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-11,maximo,2.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-12,media,1.6875
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-12,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-12,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-13,media,1.6263889
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-13,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-13,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-14,media,1.9416667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-14,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-14,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-15,media,1.9875
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-15,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-15,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-16,media,1.7604166
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-16,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-16,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-17,media,2.463889
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-17,minimo,0.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-17,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-18,media,2.4708333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-18,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-18,maximo,5.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-19,media,1.975
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-19,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-19,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-20,media,2.4631944
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-20,minimo,0.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-20,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-21,media,2.9180555
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-21,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-21,maximo,5.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-22,media,2.1840277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-22,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-22,maximo,4.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-23,media,2.120139
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-23,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-23,maximo,4.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-24,media,2.8298612
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-24,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-24,maximo,6.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-25,media,3.1291666
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-25,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-25,maximo,6.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-26,media,2.8243055
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-26,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-26,maximo,6.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-27,media,2.1701388
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-27,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-27,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-28,media,2.4458334
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-28,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-28,maximo,6.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-29,media,1.85625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-29,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-29,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-30,media,1.2777778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-30,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-30,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-31,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-31,media,2.05625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-31,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-07-31,maximo,4.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-01,media,1.5069444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-01,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-01,maximo,4.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-02,media,2.0465279
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-02,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-02,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-03,media,1.4583334
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-03,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-03,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-04,media,1.9923611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-04,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-04,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-05,media,1.9055556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-05,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-05,maximo,4.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-06,media,1.9895834
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-06,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-06,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-07,media,1.8604167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-07,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-07,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-08,media,1.4861112
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-08,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-08,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-09,media,2.1368055
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-09,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-09,maximo,4.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-10,media,2.2256944
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-10,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-10,maximo,5.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-11,media,2.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-11,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-11,maximo,6.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-12,media,2.3215277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-12,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-12,maximo,6.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-13,media,1.5611111
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-13,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-13,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-14,media,2.2673612
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-14,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-14,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-15,media,2.8097222
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-15,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-15,maximo,5.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-16,media,2.379861
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-16,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-16,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-17,media,2.4847221
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-17,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-17,maximo,5.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-18,media,1.9326389
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-18,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-18,maximo,4.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-19,media,1.9340278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-19,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-19,maximo,4.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-20,media,2.1819444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-20,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-20,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-21,media,2.6034722
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-21,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-21,maximo,5.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-22,media,2.1305556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-22,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-22,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-23,media,1.7680556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-23,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-23,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-24,media,2.4569445
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-24,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-24,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-25,media,2.6495495
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-25,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-25,maximo,5.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-26,media,2.0481927
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-26,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-26,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-27,media,3.0541666
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-27,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-27,maximo,5.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-28,media,3.336111
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-28,minimo,0.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-28,maximo,6.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-29,media,2.542361
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-29,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-29,maximo,5.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-30,media,2.3090277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-30,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-30,maximo,6.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-31,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-31,media,2.3923612
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-31,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-08-31,maximo,6.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-01,media,2.3145833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-01,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-01,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-02,media,2.8243055
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-02,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-02,maximo,5.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-03,media,1.9395833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-03,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-03,maximo,4.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-04,media,1.6090277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-04,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-04,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-05,media,1.6354166
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-05,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-05,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-06,media,2.2125
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-06,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-06,maximo,4.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-07,media,2.0270834
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-07,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-07,maximo,4.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-08,media,1.8229166
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-08,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-08,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-09,media,1.8090278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-09,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-09,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-10,media,2.3930554
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-10,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-10,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-11,media,2.332639
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-11,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-11,maximo,6.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-12,media,2.663889
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-12,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-12,maximo,5.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-13,media,1.675
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-13,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-13,maximo,4.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-14,media,1.4305556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-14,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-14,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-15,media,2.1319444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-15,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-15,maximo,5.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-16,media,2.0409722
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-16,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-16,maximo,4.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-17,media,2.5840278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-17,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-17,maximo,6.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-18,media,2.88125
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-18,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-18,maximo,6.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-19,media,2.6006944
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-19,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-19,maximo,5.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-20,media,1.8930556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-20,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-20,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-21,media,1.6784723
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-21,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-21,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-22,media,1.275
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-22,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-22,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-23,media,1.9527777
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-23,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-23,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-24,media,2.1756945
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-24,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-24,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-25,media,1.8666667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-25,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-25,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-26,media,1.8104167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-26,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-26,maximo,4.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-27,media,1.375
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-27,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-27,maximo,3.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-28,media,1.6034722
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-28,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-28,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-29,media,1.4111111
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-29,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-29,maximo,2.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-30,media,1.5847223
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-30,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-09-30,maximo,2.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-01,media,1.7555555
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-01,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-01,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-02,media,2.0451388
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-02,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-02,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-03,media,2.9819446
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-03,minimo,0.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-03,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-04,media,2.5541666
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-04,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-04,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-05,media,1.5375
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-05,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-05,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-06,media,2.1256945
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-06,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-06,maximo,5.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-07,media,2.5611112
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-07,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-07,maximo,5.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-08,media,2.7569444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-08,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-08,maximo,6.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-09,media,2.4708333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-09,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-09,maximo,7.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-10,media,2.0194445
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-10,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-10,maximo,5.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-11,media,1.9354167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-11,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-11,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-12,media,2.120139
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-12,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-12,maximo,5.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-13,media,2.1131945
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-13,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-13,maximo,5.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-14,media,1.6576389
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-14,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-14,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-15,media,1.4194444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-15,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-15,maximo,5.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-16,media,1.1243056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-16,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-16,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-17,media,1.8979167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-17,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-17,maximo,5.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-18,media,2.1069446
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-18,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-18,maximo,6.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-19,media,1.6608392
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-19,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-19,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-20,media,1.5513889
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-20,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-20,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-21,media,1.6722223
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-21,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-21,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-22,media,1.8611112
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-22,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-22,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-23,media,1.9368056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-23,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-23,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-24,media,2.0791667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-24,minimo,1.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-24,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-25,media,2.0993056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-25,minimo,1.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-25,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-26,media,1.2368056
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-26,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-26,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-27,media,1.4444444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-27,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-27,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-28,media,1.03125
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-28,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-28,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-29,media,1.2340277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-29,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-29,maximo,2.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-30,media,0.9145833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-30,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-30,maximo,2.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-31,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-31,media,1.4694444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-31,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-10-31,maximo,2.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-01,media,1.59375
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-01,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-01,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-02,media,1.8708333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-02,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-02,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-03,media,2.2048612
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-03,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-03,maximo,4.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-04,media,1.9006945
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-04,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-04,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-05,media,2.0472221
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-05,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-05,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-06,media,1.8930556
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-06,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-06,maximo,2.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-07,media,2.1819444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-07,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-07,maximo,4.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-08,media,2.0430555
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-08,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-08,maximo,4.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-09,media,1.7284722
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-09,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-09,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-10,media,2.1041667
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-10,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-10,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-11,media,1.7715278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-11,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-11,maximo,4.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-12,media,0.95
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-12,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-12,maximo,2.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-13,media,1.6784723
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-13,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-13,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-14,media,2.0173612
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-14,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-14,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-15,media,2.098611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-15,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-15,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-16,media,2.129861
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-16,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-16,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-17,media,2.0909722
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-17,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-17,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-18,media,2.0541666
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-18,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-18,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-19,media,1.7527778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-19,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-19,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-20,media,1.7048612
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-20,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-20,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-21,media,1.6625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-21,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-21,maximo,2.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-22,media,1.9965278
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-22,minimo,1.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-22,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-23,media,1.8590277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-23,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-23,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-24,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-24,media,1.9256945
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-24,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-24,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-25,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-25,media,2.40625
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-25,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-25,maximo,4.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-26,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-26,media,2.6854167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-26,minimo,0.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-26,maximo,5.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-27,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-27,media,2.082639
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-27,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-27,maximo,4.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-28,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-28,media,1.9583334
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-28,minimo,0.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-28,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-29,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-29,media,1.9847223
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-29,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-29,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-30,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-30,media,2.1770833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-30,minimo,0.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-11-30,maximo,4.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-01,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-01,media,2.3770833
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-01,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-01,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-02,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-02,media,1.9479166
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-02,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-02,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-03,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-03,media,1.8958334
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-03,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-03,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-04,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-04,media,1.8798611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-04,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-04,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-05,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-05,media,2.4916666
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-05,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-05,maximo,3.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-06,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-06,media,2.4444444
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-06,minimo,0.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-06,maximo,3.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-07,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-07,media,1.8902777
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-07,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-07,maximo,3.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-08,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-08,media,1.9229167
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-08,minimo,0.8
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-08,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-09,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-09,media,1.8347223
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-09,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-09,maximo,3.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-10,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-10,media,2.1965277
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-10,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-10,maximo,3.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-11,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-11,media,2.3138888
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-11,minimo,0.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-11,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-12,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-12,media,1.8888888
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-12,minimo,0.4
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-12,maximo,3.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-13,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-13,media,1.16875
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-13,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-13,maximo,2.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-14,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-14,media,1.6597222
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-14,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-14,maximo,3.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-15,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-15,media,2.3451388
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-15,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-15,maximo,4.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-16,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-16,media,2.2944446
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-16,minimo,0.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-16,maximo,3.9
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-17,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-17,media,2.1777778
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-17,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-17,maximo,5.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-18,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-18,media,2.0798612
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-18,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-18,maximo,4.3
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-19,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-19,media,1.8201389
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-19,minimo,0.0
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-19,maximo,3.1
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-20,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-20,media,2.0944445
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-20,minimo,0.2
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-20,maximo,4.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-21,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-21,media,2.1708333
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-21,minimo,0.5
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-21,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-22,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-22,media,1.8423611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-22,minimo,0.6
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-22,maximo,3.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-23,total,
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-23,media,1.9173611
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-23,minimo,0.7
+60,ELVIENTO,1267,WSP,Velocidad del viento,2026-12-23,maximo,3.5
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-03,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-03,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-03,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-03,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-04,total,5.4
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-04,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-04,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-04,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-05,total,0.2
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-05,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-05,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-05,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-08,total,2.0
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-08,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-08,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-08,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-18,total,0.4
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-18,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-18,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-01-18,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-02-26,total,0.2
+60,ELVIENTO,1270,RAIN,Precipitación,2026-02-26,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-02-26,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-02-26,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-02,total,2.3
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-02,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-02,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-02,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-03,total,1.4
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-03,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-03,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-03,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-19,total,6.8
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-19,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-19,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-19,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-20,total,18.7
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-20,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-20,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-20,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-21,total,4.6
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-21,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-21,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-21,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-22,total,0.9
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-22,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-22,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-22,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-23,total,11.8
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-23,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-23,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-23,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-24,total,21.2
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-24,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-24,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-24,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-25,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-25,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-25,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-03-25,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-04,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-04,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-04,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-04,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-21,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-21,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-21,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-21,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-22,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-22,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-22,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-22,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-29,total,0.2
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-29,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-29,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-04-29,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-06,total,3.5
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-06,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-06,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-06,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-07,total,1.8
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-07,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-07,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-07,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-10,total,0.7
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-10,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-10,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-10,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-11,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-11,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-11,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-05-11,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-09-27,total,0.4
+60,ELVIENTO,1270,RAIN,Precipitación,2026-09-27,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-09-27,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-09-27,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-01,total,1.5
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-01,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-01,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-01,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-02,total,0.9
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-02,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-02,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-02,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-21,total,0.5
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-21,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-21,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-21,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-22,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-22,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-22,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-22,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-24,total,0.4
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-24,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-24,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-24,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-26,total,0.3
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-26,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-26,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-26,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-27,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-27,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-27,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-27,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-30,total,0.2
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-30,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-30,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-10-30,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-01,total,23.2
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-01,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-01,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-01,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-03,total,4.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-03,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-03,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-03,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-04,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-04,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-04,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-04,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-06,total,0.2
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-06,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-06,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-06,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-08,total,1.0
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-08,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-08,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-08,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-11,total,0.2
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-11,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-11,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-11,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-12,total,3.5
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-12,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-12,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-12,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-27,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-27,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-27,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-27,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-28,total,0.1
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-28,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-28,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-28,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-30,total,0.6
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-30,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-30,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-11-30,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-01,total,2.2
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-01,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-01,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-01,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-04,total,25.7
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-04,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-04,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-04,maximo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-07,total,3.9
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-07,media,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-07,minimo,
+60,ELVIENTO,1270,RAIN,Precipitación,2026-12-07,maximo,
